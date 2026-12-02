@@ -9,7 +9,7 @@ export interface ValidationMessageProps {
 }
 
 /**
- * Clementine ValidationMessage — Inline field validation feedback for error, warning, or success.
+ * Clementine ValidationMessage: Inline field validation feedback for error, warning, or success.
  * Tokens: validation-message.* . Spec: specs/validation-message/index.md
  */
 const VM: Record<ValidationStatus, { color: string; glyph: string }> = {

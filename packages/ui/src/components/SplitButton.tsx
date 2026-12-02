@@ -10,7 +10,7 @@ export interface SplitButtonProps {
 }
 
 /**
- * Clementine SplitButton — a primary action joined to a dropdown of related actions
+ * Clementine SplitButton: a primary action joined to a dropdown of related actions
  * (Save / Save as…). Tokens reuse `button.*`. Spec: specs/split-button/index.md
  */
 export const SplitButton = forwardRef<HTMLButtonElement, SplitButtonProps>(

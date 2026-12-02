@@ -49,7 +49,7 @@ pages_used_in: [assistant]
 
 > **Implementation:** [`packages/ui/src/components/ai/CostMeter.tsx`](../../packages/ui/src/components/ai/CostMeter.tsx).
 
-Usage transparency for a run — tokens, estimated cost, and elapsed latency. Enterprise-critical (usage is billable + audited).
+Usage transparency for a run. Tokens, estimated cost, and elapsed latency. Enterprise-critical (usage is billable + audited).
 
 | Token | Resolves through | Light |
 |---|---|---|

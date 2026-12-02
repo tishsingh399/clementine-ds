@@ -6,7 +6,7 @@ export interface CharacterCounterProps {
 }
 
 /**
- * Clementine CharacterCounter — A live character count for text inputs, with an over-limit state.
+ * Clementine CharacterCounter: A live character count for text inputs, with an over-limit state.
  * Tokens: character-counter.* . Spec: specs/character-counter/index.md
  */
 export const CharacterCounter = forwardRef<HTMLSpanElement, CharacterCounterProps>(

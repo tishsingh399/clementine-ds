@@ -32,7 +32,7 @@ Status: `AI-Ready`. Token contract closed at 3 component-tier tokens.
 
 ### Do
 - Mark the last item as current (not a link)
-- Keep labels short — match the page titles
+- Keep labels short: match the page titles
 - Truncate the middle with an ellipsis on small screens
 
 ### Don't
@@ -71,4 +71,4 @@ import { Breadcrumbs } from '@clementine-ds/ui';
 ## Related
 
 - [The 3-tier cascade](../tokens/the-cascade-rule.md)
-- [AGENTS.md — agentic contract](../../../AGENTS.md)
+- [AGENTS.md: agentic contract](../../../AGENTS.md)

@@ -8,7 +8,7 @@ export interface CodeBlockProps {
 }
 
 /**
- * Tray 4 · AI — a copyable code block for model-generated code, with a filename/language
+ * Tray 4 · AI: a copyable code block for model-generated code, with a filename/language
  * header and a copy button. For large/reusable output, wrap in an ArtifactFrame.
  * Tokens: code-block.* . Spec: specs/code-block/index.md
  */

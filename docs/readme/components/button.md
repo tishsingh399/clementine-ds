@@ -129,9 +129,9 @@ For destructive actions, name the consequence: "Delete project" not "Delete," "R
 | `button.border.hover` | `action.primary` | `#305eb7` |
 | `button.border.focus` | `focus.ring` | `#e86800` |
 | `button.radius` | `radius.md` | `6px` |
-| `button.height.sm` | — | `32px` |
-| `button.height.md` | — | `40px` |
-| `button.height.lg` | — | `48px` |
+| `button.height.sm` | None | `32px` |
+| `button.height.md` | None | `40px` |
+| `button.height.lg` | None | `48px` |
 
 ## Library notes
 

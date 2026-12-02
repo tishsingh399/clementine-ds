@@ -51,7 +51,7 @@ pages_used_in: [assistant]
 
 > **Implementation:** [`packages/ui/src/components/ai/RefusalState.tsx`](../../packages/ui/src/components/ai/RefusalState.tsx).
 
-A clear, non-dead-end refusal — "I can't do X; here's why, try Y." Styled NEUTRALLY, not as an error.
+A clear, non-dead-end refusal. "I can't do X; here's why, try Y." Styled NEUTRALLY, not as an error.
 
 | Token | Resolves through | Light |
 |---|---|---|

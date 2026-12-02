@@ -31,6 +31,6 @@ import { Composer } from '@clementine-ds/ui';
 
 ## Related
 
-- [Spec — full anatomy, ARIA, states](https://github.com/tishsingh399/clementine-ds/blob/main/specs/composer/index.md)
+- [Spec: full anatomy, ARIA, states](https://github.com/tishsingh399/clementine-ds/blob/main/specs/composer/index.md)
 - [The 3-tier cascade](../tokens/the-cascade-rule.md)
-- [AGENTS.md — agentic contract](../../../AGENTS.md)
+- [AGENTS.md: agentic contract](../../../AGENTS.md)

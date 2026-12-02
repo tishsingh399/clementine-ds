@@ -11,7 +11,7 @@ required_aria: [role=tree, role=treeitem, aria-level, aria-expanded, aria-select
 
 semantic_parts:
   root:     the tree (role=tree)
-  row:      one span (treeitem) — chevron, type badge, name, duration
+  row:      one span (treeitem). Chevron, type badge, name, duration
   type:     span kind badge (agent, llm, tool, retrieval)
   duration: formatted span duration
   track:    the shared time axis behind the bar

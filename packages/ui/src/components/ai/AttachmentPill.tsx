@@ -9,7 +9,7 @@ export interface AttachmentPillProps {
 }
 
 /**
- * Tray 4 · AI — a file attached to a prompt, shown as a removable pill in the Composer.
+ * Tray 4 · AI: a file attached to a prompt, shown as a removable pill in the Composer.
  * Tokens: attachment.* . Spec: specs/attachment-pill/index.md
  */
 export const AttachmentPill = forwardRef<HTMLDivElement, AttachmentPillProps>(

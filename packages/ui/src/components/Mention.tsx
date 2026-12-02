@@ -6,7 +6,7 @@ export interface MentionProps {
 }
 
 /**
- * Enterprise · Mention — an inline @reference to a user/entity. Tokens: mention.* .
+ * Enterprise · Mention: an inline @reference to a user/entity. Tokens: mention.* .
  * Spec: specs/mention/index.md
  */
 export const Mention = forwardRef<HTMLAnchorElement, MentionProps>(({ name, href }, ref) => {

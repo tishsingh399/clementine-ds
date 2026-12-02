@@ -51,9 +51,9 @@ pages_used_in: []
 
 # AGENTIC DOCUMENTATION: NOTIFICATION
 
-> **Implementation:** [`packages/ui/src/components/Notification.tsx`](../../packages/ui/src/components/Notification.tsx) — wraps Mantine `Notification`.
+> **Implementation:** [`packages/ui/src/components/Notification.tsx`](../../packages/ui/src/components/Notification.tsx). Wraps Mantine `Notification`.
 
-A self-contained status card for transient feedback — the visual a toast system renders. Distinct from Alert (inline, persistent).
+A self-contained status card for transient feedback. The visual a toast system renders. Distinct from Alert (inline, persistent).
 
 | Token | Resolves through | Light |
 |---|---|---|

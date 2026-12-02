@@ -63,4 +63,4 @@ import { IconButton } from '@clementine-ds/ui';
 ## Related
 
 - [The 3-tier cascade](../tokens/the-cascade-rule.md)
-- [AGENTS.md — agentic contract](../../../AGENTS.md)
+- [AGENTS.md: agentic contract](../../../AGENTS.md)

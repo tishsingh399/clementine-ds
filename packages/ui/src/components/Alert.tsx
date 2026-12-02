@@ -12,14 +12,14 @@ const intentColor: Record<AlertIntent, string> = {
 };
 
 export interface AlertProps extends Omit<MantineAlertProps, 'color'> {
-  /** Semantic intent — drives fill, border, and icon color via the alert.* tokens. */
+  /** Semantic intent: drives fill, border, and icon color via the alert.* tokens. */
   intent?: AlertIntent;
 }
 
 /**
- * Clementine Alert — inline contextual feedback (info / success / warning / error).
+ * Clementine Alert: inline contextual feedback (info / success / warning / error).
  *
- * Communicates with color AND an icon — never color alone (WCAG 1.4.1). Pass an `icon`
+ * Communicates with color AND an icon. Never color alone (WCAG 1.4.1). Pass an `icon`
  * for the intent; the default `variant="light"` produces the subtle feedback fills.
  * See specs/alert/index.md.
  */

@@ -4,7 +4,7 @@
 
 ## Overview
 
-The agent's current state — idle / thinking / calling tool / waiting on you / done / error / refused — shown with an indicator AND text.
+The agent's current state, idle / thinking / calling tool / waiting on you / done / error / refused, shown with an indicator AND text.
 
 Status: `AI-Ready` · Tray 4 (AI surface). Token contract closed at 5 component-tier tokens.
 
@@ -65,4 +65,4 @@ import { AgentStatus } from '@clementine-ds/ui';
 
 - [Behavior & state model](../../../behaviors/README.md)
 - [Content & language](../../../content/README.md)
-- [AGENTS.md — agentic contract](../../../AGENTS.md)
+- [AGENTS.md: agentic contract](../../../AGENTS.md)

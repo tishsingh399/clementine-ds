@@ -2,7 +2,7 @@ import { Table as MantineTable } from '@mantine/core';
 
 export type { TableProps } from '@mantine/core';
 
-/** Clementine Table — Display structured records in rows and columns; the workhorse of an enterprise console. Spec: specs/table/index.md */
+/** Clementine Table: Display structured records in rows and columns; the workhorse of an enterprise console. Spec: specs/table/index.md */
 export const Table: typeof MantineTable = MantineTable;
 export const TableThead: typeof MantineTable.Thead = MantineTable.Thead;
 export const TableTbody: typeof MantineTable.Tbody = MantineTable.Tbody;

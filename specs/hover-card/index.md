@@ -46,9 +46,9 @@ pages_used_in: []
 
 # AGENTIC DOCUMENTATION: HOVERCARD
 
-> **Implementation:** [`packages/ui/src/components/HoverCard.tsx`](../../packages/ui/src/components/HoverCard.tsx) — wraps Mantine `HoverCard`.
+> **Implementation:** [`packages/ui/src/components/HoverCard.tsx`](../../packages/ui/src/components/HoverCard.tsx). Wraps Mantine `HoverCard`.
 
-Reveal supplementary, non-interactive detail on hover/focus — a richer Tooltip (avatar preview, definition, stats).
+Reveal supplementary, non-interactive detail on hover/focus. A richer Tooltip (avatar preview, definition, stats).
 
 | Token | Resolves through | Light |
 |---|---|---|

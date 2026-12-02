@@ -11,11 +11,11 @@ import componentTokens from '@clementine-ds/tokens/components';
 // a semantic token references a primitive (`{color.blue.6}`); a primitive is
 // a literal (`#2563eb`). `resolveValue` walks that chain to a concrete value.
 // Non-color primitives (radius, motion durations) are referenced directly
-// because they have no semantic layer — the cascade lint (F2) allows that.
+// because they have no semantic layer. The cascade lint (F2) allows that.
 //
 // `primitives.json` is the single source of truth for the primitive layer:
 // the old hand-maintained `primitiveMap` is gone (F11). Add a primitive there
-// and it flows through automatically — no theme edit required.
+// and it flows through automatically. No theme edit required.
 
 type TokenObj = { $value: string; $type: string };
 // eslint-disable-next-line @typescript-eslint/no-explicit-any
@@ -36,7 +36,7 @@ function resolveValue(value: string, semantic: AnyTree, prims: AnyTree = primiti
   const match = /^\{(.+)\}$/.exec(value);
   if (!match) return value; // literal (hex, rgba, ms, dimension)
   const node = lookup(semantic, match[1]) ?? lookup(prims, match[1]);
-  if (!node || typeof node.$value !== 'string') return value; // unresolved — keep the ref
+  if (!node || typeof node.$value !== 'string') return value; // unresolved. Keep the ref
   // After one hop the value has left the semantic layer; resolve further hops
   // against primitives only (Figma reuses names like category/clementine in both).
   return resolveValue(node.$value, {}, prims);
@@ -267,7 +267,7 @@ export const clementineTheme = createTheme({
             },
           };
         }
-        // filled (default) — primary or destructive
+        // filled (default). Primary or destructive
         return {
           root: {
             ...height,

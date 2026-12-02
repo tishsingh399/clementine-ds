@@ -49,7 +49,7 @@ pages_used_in: []
 
 # AGENTIC DOCUMENTATION: NUMBERINPUT
 
-> **Implementation:** [`packages/ui/src/components/NumberInput.tsx`](../../packages/ui/src/components/NumberInput.tsx) — wraps Mantine `NumberInput`.
+> **Implementation:** [`packages/ui/src/components/NumberInput.tsx`](../../packages/ui/src/components/NumberInput.tsx). Wraps Mantine `NumberInput`.
 
 A numeric input with optional steppers, min/max, and formatting (seats, quotas, counts).
 

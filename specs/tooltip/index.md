@@ -58,7 +58,7 @@ Short, supplementary text revealed on hover or keyboard focus. Names an icon-onl
 
 **Tooltip must:**
 - expose `role="tooltip"` on the bubble
-- be linked to the trigger via `aria-describedby` (NOT `aria-label` — see §3)
+- be linked to the trigger via `aria-describedby` (NOT `aria-label`. See §3)
 - open on both hover AND focus, not just hover
 - close on Escape and on blur
 - delay opening by 200ms to avoid flicker on mouse pass-through
@@ -94,7 +94,7 @@ Tooltip text is **supplementary**. The interface must work without it. Three rul
 
 | Rule | Example |
 |---|---|
-| Keep it short — ideally under 6 words | "⌘+S", "Recent items", not full sentences |
+| Keep it short: ideally under 6 words | "⌘+S", "Recent items", not full sentences |
 | Don't repeat the visible label | Visible "Save" → don't tooltip "Save". Tooltip "⌘+S". |
 | Don't put interactive content inside | No links, no buttons, no inputs. Tooltips disappear; users can't reach those targets. |
 
@@ -105,7 +105,7 @@ Tooltip text is **supplementary**. The interface must work without it. Three rul
 | Mouse hover | Open after 200ms delay; close immediately on mouse-out |
 | Keyboard focus | Open immediately (no delay); close on blur |
 | Escape | Close, restore nothing (focus stays on trigger) |
-| Click | Does not affect tooltip — preserves the trigger's click behavior |
+| Click | Does not affect tooltip. Preserves the trigger's click behavior |
 | Touch | Open on first tap (replacing click); subsequent tap activates trigger |
 
 ## 5. Variants & positions
@@ -115,7 +115,7 @@ Position relative to trigger: `top` | `bottom` | `left` | `right`. Auto-flip to 
 | Variant | When |
 |---|---|
 | `default` | Most cases |
-| `multiline` | Text longer than 40 chars (rare — usually means tooltip should be a popover) |
+| `multiline` | Text longer than 40 chars (rare. Usually means tooltip should be a popover) |
 | `with-shortcut` | Visible kbd hint formatting (`⌘+S` styled as a key) |
 
 ## 6. Do / Don't
@@ -126,14 +126,14 @@ Position relative to trigger: `top` | `bottom` | `left` | `right`. Auto-flip to 
 - Use for truncated text (full text on hover)
 
 **Don't**
-- Put critical info in a tooltip — touch users and screen-reader users may not surface it
+- Put critical info in a tooltip. Touch users and screen-reader users may not surface it
 - Nest a tooltip inside another tooltip
-- Open on click — that's a Popover, different component (not yet specced)
-- Open without delay on hover — causes flicker
+- Open on click: that's a Popover, different component (not yet specced)
+- Open without delay on hover. Causes flicker
 
 ## 7. Agent notes
 
 1. If the agent is generating an icon-only button, pair it with a Tooltip automatically. This is non-negotiable.
 2. The trigger always keeps its own `aria-label`; the Tooltip adds `aria-describedby`.
 3. Default position is `top`. Override only when there's a clear reason (toolbar at top → `bottom`).
-4. Never use Tooltip text as the only carrier of meaning. If a user can't read the tooltip, can they still use the interface? If no, redesign — don't add a tooltip.
+4. Never use Tooltip text as the only carrier of meaning. If a user can't read the tooltip, can they still use the interface? If no, redesign. Don't add a tooltip.

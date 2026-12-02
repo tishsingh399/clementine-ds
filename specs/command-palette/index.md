@@ -10,7 +10,7 @@ category: Component
 required_aria: [role=combobox, aria-controls, aria-activedescendant, role=listbox, role=option, aria-selected]
 
 semantic_parts:
-  root:        the dialog (Clementine Modal) — owns focus trap, Esc, overlay
+  root:        the dialog (Clementine Modal). Owns focus trap, Esc, overlay
   input:       the search box; keeps focus while arrows move the highlight
   list:        the listbox of results
   group-label: heading above a group of commands

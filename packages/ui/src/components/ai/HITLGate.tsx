@@ -13,13 +13,13 @@ export interface HITLGateProps {
   onEdit?: () => void;
   approveLabel?: string;
   denyLabel?: string;
-  /** The gated action is destructive — approve button turns danger-colored. */
+  /** The gated action is destructive. Approve button turns danger-colored. */
   destructive?: boolean;
   status?: HITLStatus;
 }
 
 /**
- * Clementine HITLGate — a human-in-the-loop checkpoint that pauses an agent before a
+ * Clementine HITLGate: a human-in-the-loop checkpoint that pauses an agent before a
  * consequential action runs (write, delete, send, spend).
  *
  * Caution-styled (feedback.warning) with Approve / Deny / Edit. Destructive actions get a

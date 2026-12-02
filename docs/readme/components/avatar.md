@@ -4,7 +4,7 @@
 
 ## Overview
 
-A user or entity's visual identity — image, initials, or a neutral fallback — with an overlapping group variant.
+A user or entity's visual identity (image, initials, or a neutral fallback) with an overlapping group variant.
 
 Status: `AI-Ready`. Token contract closed at 5 component-tier tokens. Full contract, parts, ARIA, and interaction states are in the [spec](https://github.com/tishsingh399/clementine-ds/blob/main/specs/avatar/index.md).
 
@@ -28,6 +28,6 @@ import { Avatar } from '@clementine-ds/ui';
 
 ## Related
 
-- [Spec — full anatomy, ARIA, states](https://github.com/tishsingh399/clementine-ds/blob/main/specs/avatar/index.md)
+- [Spec: full anatomy, ARIA, states](https://github.com/tishsingh399/clementine-ds/blob/main/specs/avatar/index.md)
 - [The 3-tier cascade](../tokens/the-cascade-rule.md)
-- [AGENTS.md — agentic contract](../../../AGENTS.md)
+- [AGENTS.md: agentic contract](../../../AGENTS.md)

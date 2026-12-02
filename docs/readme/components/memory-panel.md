@@ -4,7 +4,7 @@
 
 ## Overview
 
-The persistent facts an agent holds about the user/context — viewable and deletable (user control over memory).
+The persistent facts an agent holds about the user/context. Viewable and deletable (user control over memory).
 
 Status: `AI-Ready` · Tray 4 (AI surface). Token contract closed at 4 component-tier tokens.
 
@@ -65,4 +65,4 @@ import { MemoryPanel } from '@clementine-ds/ui';
 
 - [Behavior & state model](../../../behaviors/README.md)
 - [Content & language](../../../content/README.md)
-- [AGENTS.md — agentic contract](../../../AGENTS.md)
+- [AGENTS.md: agentic contract](../../../AGENTS.md)

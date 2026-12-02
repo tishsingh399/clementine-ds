@@ -50,9 +50,9 @@ pages_used_in: []
 
 # AGENTIC DOCUMENTATION: TIMELINE
 
-> **Implementation:** [`packages/ui/src/components/Timeline.tsx`](../../packages/ui/src/components/Timeline.tsx) — wraps Mantine `Timeline`.
+> **Implementation:** [`packages/ui/src/components/Timeline.tsx`](../../packages/ui/src/components/Timeline.tsx). Wraps Mantine `Timeline`.
 
-Show a sequence of events over time — an access request lifecycle, an activity log, a process trail.
+Show a sequence of events over time. An access request lifecycle, an activity log, a process trail.
 
 | Token | Resolves through | Light |
 |---|---|---|

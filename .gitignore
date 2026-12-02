@@ -5,7 +5,7 @@ storybook-static/
 .DS_Store
 *.log
 
-# Secrets — NEVER commit. Use .env.example as the safe template.
+# Secrets: NEVER commit. Use .env.example as the safe template.
 .env
 .env.local
 .env.*.local
@@ -14,7 +14,7 @@ storybook-static/
 .playwright-mcp/
 *.fig
 
-# Generated reports — produced by scripts/, regenerated in CI (don't commit stale snapshots)
+# Generated reports: produced by scripts/, regenerated in CI (don't commit stale snapshots)
 apps/observatory/parity-report.json
 apps/observatory/figma-expected-variables.json
 apps/observatory/parity-dom-report.json

@@ -4,7 +4,7 @@
 
 ## Overview
 
-Inline provenance — a superscript [n] marker that links to its source.
+Inline provenance. A superscript [n] marker that links to its source.
 
 Status: `AI-Ready`. Token contract closed at 4 component-tier tokens. Full contract, parts, ARIA, and interaction states are in the [spec](https://github.com/tishsingh399/clementine-ds/blob/main/specs/citation-chip/index.md).
 
@@ -27,6 +27,6 @@ import { CitationChip } from '@clementine-ds/ui';
 
 ## Related
 
-- [Spec — full anatomy, ARIA, states](https://github.com/tishsingh399/clementine-ds/blob/main/specs/citation-chip/index.md)
+- [Spec: full anatomy, ARIA, states](https://github.com/tishsingh399/clementine-ds/blob/main/specs/citation-chip/index.md)
 - [The 3-tier cascade](../tokens/the-cascade-rule.md)
-- [AGENTS.md — agentic contract](../../../AGENTS.md)
+- [AGENTS.md: agentic contract](../../../AGENTS.md)

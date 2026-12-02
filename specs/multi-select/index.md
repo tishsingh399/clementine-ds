@@ -54,7 +54,7 @@ pages_used_in: []
 
 # AGENTIC DOCUMENTATION: MULTISELECT
 
-> **Implementation:** [`packages/ui/src/components/MultiSelect.tsx`](../../packages/ui/src/components/MultiSelect.tsx) — wraps Mantine `MultiSelect`.
+> **Implementation:** [`packages/ui/src/components/MultiSelect.tsx`](../../packages/ui/src/components/MultiSelect.tsx). Wraps Mantine `MultiSelect`.
 
 Pick several values from a list; selections show as removable pills.
 

@@ -16,8 +16,8 @@ Status: `AI-Ready`. Token contract closed at 2 component-tier tokens.
 
 ## When not to use
 
-- Performing an action (submit, delete) — use Button
-- A primary call-to-action — use Button
+- Performing an action (submit, delete). Use Button
+- A primary call-to-action. Use Button
 
 ## Anatomy
 
@@ -29,7 +29,7 @@ Status: `AI-Ready`. Token contract closed at 2 component-tier tokens.
 ## Usage guidelines
 
 ### Do
-- Underline on hover/focus — never color alone (WCAG 1.4.1)
+- Underline on hover/focus: never color alone (WCAG 1.4.1)
 - Use descriptive link text ("access policy", not "click here")
 - Add rel="noopener" on target="_blank"
 
@@ -67,4 +67,4 @@ import { Anchor } from '@clementine-ds/ui';
 ## Related
 
 - [The 3-tier cascade](../tokens/the-cascade-rule.md)
-- [AGENTS.md — agentic contract](../../../AGENTS.md)
+- [AGENTS.md: agentic contract](../../../AGENTS.md)

@@ -8,7 +8,7 @@ export interface StreamingTextProps {
 }
 
 /**
- * Clementine StreamingText — renders progressively-revealed model output with a caret
+ * Clementine StreamingText: renders progressively-revealed model output with a caret
  * while streaming.
  *
  * `aria-live="polite"` so screen readers announce updates without interrupting; the caret

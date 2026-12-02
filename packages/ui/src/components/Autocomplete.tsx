@@ -4,7 +4,7 @@ import { forwardRef } from 'react';
 export interface AutocompleteProps extends MantineAutocompleteProps {}
 
 /**
- * Clementine Autocomplete — a text input that suggests matching options as you type,
+ * Clementine Autocomplete: a text input that suggests matching options as you type,
  * while still allowing free-text entry (combobox pattern).
  *
  * Exposes `role="combobox"` with `aria-expanded` / `aria-controls` on the input and

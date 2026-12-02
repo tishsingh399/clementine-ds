@@ -9,7 +9,7 @@ export interface UseInterruptibleResult {
 }
 
 /**
- * Tray 5 · Behavior — runs an interruptible async operation (generation, tool call).
+ * Tray 5 · Behavior: runs an interruptible async operation (generation, tool call).
  *
  * Wire `interrupt` to a Composer's Stop button. Starting a new run aborts the previous one.
  */

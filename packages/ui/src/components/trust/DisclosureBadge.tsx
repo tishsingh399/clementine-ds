@@ -7,7 +7,7 @@ export interface DisclosureBadgeProps extends Omit<MantineBadgeProps, 'children'
 }
 
 /**
- * Tray 7 · Trust — a small, consistent marker that content was produced or assisted by AI.
+ * Tray 7 · Trust: a small, consistent marker that content was produced or assisted by AI.
  *
  * Disclosure is non-negotiable for AI output; this gives it one reusable, recognizable form.
  * Tokens: disclosure.* . See specs/disclosure-badge/index.md.

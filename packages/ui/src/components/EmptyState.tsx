@@ -11,7 +11,7 @@ export interface EmptyStateProps {
 }
 
 /**
- * Clementine EmptyState — A centered placeholder for no-data or cleared-filter views, with an optional next action.
+ * Clementine EmptyState: A centered placeholder for no-data or cleared-filter views, with an optional next action.
  * Tokens: empty-state.* . Spec: specs/empty-state/index.md
  */
 export const EmptyState = forwardRef<HTMLDivElement, EmptyStateProps>(

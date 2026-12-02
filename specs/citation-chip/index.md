@@ -2,7 +2,7 @@
 component: citation-chip
 ds_version: clementine-ds@0.1.0 (2026-11-05 verified)
 status: AI-Ready
-last_verified: 2026-11-05
+last_verified: 2026-12-01
 verified_commit: 6685592e
 verified_by: [contract, honesty, token-parity, runtime-tokens]
 
@@ -51,7 +51,7 @@ pages_used_in: [assistant]
 
 > **Implementation:** [`packages/ui/src/components/ai/CitationChip.tsx`](../../packages/ui/src/components/ai/CitationChip.tsx).
 
-Inline provenance for an AI claim — a small superscript `[n]` that links to its source and reveals source + snippet on hover/focus. Accessible name is "Source N: <source>".
+Inline provenance for an AI claim. A small superscript `[n]` that links to its source and reveals source + snippet on hover/focus. Accessible name is "Source N: <source>".
 
 | Part | Token | Light |
 |---|---|---|

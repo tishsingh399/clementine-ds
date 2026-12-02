@@ -8,7 +8,7 @@ export interface UndoBarProps {
 }
 
 /**
- * Tray 4 · AI — a transient bar confirming an agent action and offering to reverse it.
+ * Tray 4 · AI: a transient bar confirming an agent action and offering to reverse it.
  * Reversibility is a core safety affordance. Tokens: undo.* . Spec: specs/undo-bar/index.md
  */
 export const UndoBar = forwardRef<HTMLDivElement, UndoBarProps>(({ message, onUndo }, ref) => (

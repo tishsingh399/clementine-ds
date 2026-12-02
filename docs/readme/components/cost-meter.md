@@ -4,7 +4,7 @@
 
 ## Overview
 
-Usage transparency for a run — tokens, estimated cost, and elapsed latency. Enterprise-critical (usage is billable + audited).
+Usage transparency for a run. Tokens, estimated cost, and elapsed latency. Enterprise-critical (usage is billable + audited).
 
 Status: `AI-Ready` · Tray 4 (AI surface). Token contract closed at 2 component-tier tokens.
 
@@ -61,4 +61,4 @@ import { CostMeter } from '@clementine-ds/ui';
 
 - [Behavior & state model](../../../behaviors/README.md)
 - [Content & language](../../../content/README.md)
-- [AGENTS.md — agentic contract](../../../AGENTS.md)
+- [AGENTS.md: agentic contract](../../../AGENTS.md)

@@ -4,7 +4,7 @@
 
 ## Overview
 
-A profile card for an agent — identity, what it does, capabilities, and owner. Used in rosters and pickers.
+A profile card for an agent. Identity, what it does, capabilities, and owner. Used in rosters and pickers.
 
 Status: `AI-Ready` · Tray 4 (AI surface). Token contract closed at 4 component-tier tokens.
 
@@ -65,4 +65,4 @@ import { AgentCard } from '@clementine-ds/ui';
 
 - [Behavior & state model](../../../behaviors/README.md)
 - [Content & language](../../../content/README.md)
-- [AGENTS.md — agentic contract](../../../AGENTS.md)
+- [AGENTS.md: agentic contract](../../../AGENTS.md)

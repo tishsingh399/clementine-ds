@@ -1,7 +1,7 @@
 // Build a single multi-stage eval that creates 3 collections with proper aliasing
-// Stage 1: primitives — literal hex/dimension values
-// Stage 2: semantic — references to primitives (Light + Dark modes)
-// Stage 3: components — references to semantics
+// Stage 1: primitives, literal hex/dimension values
+// Stage 2: semantic, references to primitives (Light + Dark modes)
+// Stage 3: components, references to semantics
 //
 // We POST one big script directly to the daemon /exec endpoint.
 
@@ -49,7 +49,7 @@ const flatComps    = flatten(components);
 
 const payload = { flatPrims, flatSemLight, flatSemDark, flatComps };
 
-// Script runs INSIDE the Figma plugin context — has `figma` global.
+// Script runs INSIDE the Figma plugin context. Has `figma` global.
 const script = `(async () => {
   const data = ${JSON.stringify(payload)};
 
@@ -122,7 +122,7 @@ const script = `(async () => {
   }
   log.push('Primitives: ' + primCount);
 
-  // ── STAGE 2: Semantic (2 modes: Light, Dark — references primitives) ───
+  // ── STAGE 2: Semantic (2 modes: Light, Dark. References primitives) ───
   const semCol = figma.variables.createVariableCollection('Clementine · Semantic');
   semCol.renameMode(semCol.modes[0].modeId, 'Light');
   const lightMode = semCol.modes[0].modeId;

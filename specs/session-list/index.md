@@ -50,7 +50,7 @@ pages_used_in: [assistant]
 
 > **Implementation:** [`packages/ui/src/components/ai/SessionList.tsx`](../../packages/ui/src/components/ai/SessionList.tsx).
 
-Past conversations — searchable and resumable, with the active one marked.
+Past conversations. Searchable and resumable, with the active one marked.
 
 | Token | Resolves through | Light |
 |---|---|---|

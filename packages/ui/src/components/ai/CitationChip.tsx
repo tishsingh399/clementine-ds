@@ -11,7 +11,7 @@ export interface CitationChipProps {
 }
 
 /**
- * Clementine CitationChip — inline provenance for an AI claim. A small superscript
+ * Clementine CitationChip: inline provenance for an AI claim. A small superscript
  * reference that links to its source and reveals source + snippet on hover/focus.
  *
  * Tokens: citation.* . Always provide a real `source`; the chip's accessible name is
@@ -48,7 +48,7 @@ export const CitationChip = forwardRef<HTMLAnchorElement, CitationChipProps>(
       </a>
     );
     return (
-      <Tooltip label={snippet ? `${source} — ${snippet}` : source} multiline w={240} withArrow openDelay={150} position="top">
+      <Tooltip label={snippet ? `${source}: ${snippet}` : source} multiline w={240} withArrow openDelay={150} position="top">
         {chip}
       </Tooltip>
     );

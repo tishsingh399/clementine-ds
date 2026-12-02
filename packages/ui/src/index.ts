@@ -43,7 +43,7 @@ export { ConfidenceMeter, type ConfidenceMeterProps, type ConfidenceLevel } from
 export { ModelSelector, type ModelSelectorProps } from './components/ai/ModelSelector';
 export { CodeBlock, type CodeBlockProps } from './components/ai/CodeBlock';
 export { AttachmentPill, type AttachmentPillProps } from './components/ai/AttachmentPill';
-// AI surfaces — long tail (Wave F)
+// AI surfaces: long tail (Wave F)
 export { ConversationThread, type ConversationThreadProps } from './components/ai/ConversationThread';
 export { MessageActions, type MessageActionsProps } from './components/ai/MessageActions';
 export { ContextMeter, type ContextMeterProps } from './components/ai/ContextMeter';
@@ -157,7 +157,7 @@ export { AreaChart, LineChart, BarChart, type AreaChartProps, type LineChartProp
 export { Sparkline, type SparklineProps } from './components/Sparkline';
 export { Carousel, type CarouselProps } from './components/Carousel';
 
-// App studies (docs/worked-examples) — patterns common to trackers, dashboards, tracing tools, wikis and chat apps
+// App studies (docs/worked-examples). Patterns common to trackers, dashboards, tracing tools, wikis and chat apps
 export { CommandPalette, filterCommands, type CommandPaletteProps, type CommandItem } from './components/CommandPalette';
 export { KanbanBoard, KanbanColumn, type KanbanBoardProps, type KanbanColumnProps } from './components/KanbanBoard';
 export { TimeRangePicker, DEFAULT_QUICK_RANGES, type TimeRangePickerProps, type TimeRange, type QuickRange } from './components/TimeRangePicker';

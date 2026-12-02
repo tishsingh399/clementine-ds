@@ -50,7 +50,7 @@ pages_used_in: []
 
 > **Implementation:** [`packages/ui/src/components/Tree.tsx`](../../packages/ui/src/components/Tree.tsx).
 
-A hierarchical, expandable node list — file trees, org/permission hierarchies, nested resources.
+A hierarchical, expandable node list. File trees, org/permission hierarchies, nested resources.
 
 | Token | Resolves through | Light |
 |---|---|---|

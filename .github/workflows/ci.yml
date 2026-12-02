@@ -71,5 +71,5 @@ jobs:
 
   # a11y is a local check (`pnpm a11y`) rather than a CI gate. The runner
   # now serves Storybook and runs axe correctly (start-server-and-test), but
-  # ~74 of 276 story checks have real violations to remediate — tracked as
+  # ~74 of 276 story checks have real violations to remediate. Tracked as
   # WIP, run locally with `pnpm a11y`, not gated in CI yet.

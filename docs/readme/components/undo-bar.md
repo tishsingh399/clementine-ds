@@ -4,7 +4,7 @@
 
 ## Overview
 
-A transient bar confirming an agent action and offering to reverse it — reversibility as a core safety affordance.
+A transient bar confirming an agent action and offering to reverse it. Reversibility as a core safety affordance.
 
 Status: `AI-Ready` · Tray 4 (AI surface). Token contract closed at 2 component-tier tokens.
 
@@ -63,4 +63,4 @@ import { UndoBar } from '@clementine-ds/ui';
 
 - [Behavior & state model](../../../behaviors/README.md)
 - [Content & language](../../../content/README.md)
-- [AGENTS.md — agentic contract](../../../AGENTS.md)
+- [AGENTS.md: agentic contract](../../../AGENTS.md)

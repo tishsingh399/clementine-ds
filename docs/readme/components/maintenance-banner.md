@@ -58,11 +58,11 @@ Status: `AI-Ready` · Enterprise layer. Token contract closed at 4 component-tie
 ```tsx
 import { MaintenanceBanner } from '@clementine-ds/ui';
 
-<MaintenanceBanner severity="degraded" message="Audit export is delayed — investigating." />
+<MaintenanceBanner severity="degraded" message="Audit export is delayed. Investigating." />
 ```
 
 ## Related
 
 - [Data-table pattern](../../patterns/data-table/index.md)
 - [Trust, safety & governance](../../governance/README.md)
-- [AGENTS.md — agentic contract](../../../AGENTS.md)
+- [AGENTS.md: agentic contract](../../../AGENTS.md)

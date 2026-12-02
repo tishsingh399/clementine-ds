@@ -273,8 +273,8 @@
     }
   ],
   "exempt": {
-    "border.default|surface.elevated": "decorative divider — WCAG 1.4.11 exempts purely decorative borders (state is carried by border.strong / focus.ring)",
-    "focus.ring|action.primary": "offset-mitigated — the focus spec uses a 2px ring with a 2px surface gap, so the ring contrasts against the page (focus.ring|surface.elevated), never directly on the fill",
-    "text.tertiary|surface.subtle": "uncommon pairing + large-AA — muted text renders on white inputs (4.76:1 ✓); tertiary is supplementary/placeholder, and disabled text is WCAG-exempt"
+    "border.default|surface.elevated": "decorative divider. WCAG 1.4.11 exempts purely decorative borders (state is carried by border.strong / focus.ring)",
+    "focus.ring|action.primary": "offset-mitigated. The focus spec uses a 2px ring with a 2px surface gap, so the ring contrasts against the page (focus.ring|surface.elevated), never directly on the fill",
+    "text.tertiary|surface.subtle": "uncommon pairing + large-AA. Muted text renders on white inputs (4.76:1 ✓); tertiary is supplementary/placeholder, and disabled text is WCAG-exempt"
   }
 }

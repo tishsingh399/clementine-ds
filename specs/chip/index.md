@@ -50,9 +50,9 @@ pages_used_in: []
 
 # AGENTIC DOCUMENTATION: CHIP
 
-> **Implementation:** [`packages/ui/src/components/Chip.tsx`](../../packages/ui/src/components/Chip.tsx) — wraps Mantine `Chip`.
+> **Implementation:** [`packages/ui/src/components/Chip.tsx`](../../packages/ui/src/components/Chip.tsx). Wraps Mantine `Chip`.
 
-A compact, toggleable selection — filter chips and multi-choice pickers. Distinct from Badge (read-only status).
+A compact, toggleable selection. Filter chips and multi-choice pickers. Distinct from Badge (read-only status).
 
 | Token | Resolves through | Light |
 |---|---|---|
@@ -65,6 +65,6 @@ A compact, toggleable selection — filter chips and multi-choice pickers. Disti
 | `chip.radius` | `{radius.xl}` | `99px` |
 
 **Do:** Use ChipGroup for single/multi selection; Keep labels to 1-2 words; Show selected state with fill AND the checked affordance.
-**Don't:** Use chips for status (that is Badge); Rely on color alone for selected; Overflow a row with 20 chips — group or filter.
+**Don't:** Use chips for status (that is Badge); Rely on color alone for selected; Overflow a row with 20 chips. Group or filter.
 
 **Figma mapping (component set `84:69`, Checked × Removable × Size):** Checked and Size map to `checked` and `size`. Removable has no code equivalent; Mantine Chip is a toggle with no remove button. Decide whether Removable belongs in Figma or a removable chip belongs in code.

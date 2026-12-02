@@ -2,7 +2,7 @@
 component: button
 ds_version: clementine-ds@0.1.0 (2026-11-17 verified)
 status: AI-Ready
-last_verified: 2026-11-17
+last_verified: 2026-12-01
 verified_commit: 78fc74e8
 verified_by: [contract, honesty, token-parity, runtime-tokens, painted-dom]
 verified_gaps: 3
@@ -11,8 +11,8 @@ category: Component
 required_aria: [aria-label, aria-disabled, aria-busy]
 
 semantic_parts:
-  root:          The native <button> element — owns interactive state, focus ring, padding, sizing
-  icon-leading:  Optional leading icon (left of label) — replaces with spinner in loading state
+  root:          The native <button> element. Owns interactive state, focus ring, padding, sizing
+  icon-leading:  Optional leading icon (left of label). Replaces with spinner in loading state
   label:         The text content of the button
   icon-trailing: Optional trailing icon (right of label)
   spinner:       Loading-state indicator that replaces icon-leading
@@ -66,7 +66,7 @@ pages_used_in: [dashboard, settings, list-view]
 
 # AGENTIC DOCUMENTATION: BUTTON
 
-> **Implementation:** [`packages/ui/src/components/Button.tsx`](../../packages/ui/src/components/Button.tsx) — React wrapper over Mantine `Button`. Token bindings flow from `packages/tokens/src/semantic-light.json` (light) and `semantic-dark.json` (dark).
+> **Implementation:** [`packages/ui/src/components/Button.tsx`](../../packages/ui/src/components/Button.tsx). React wrapper over Mantine `Button`. Token bindings flow from `packages/tokens/src/semantic-light.json` (light) and `semantic-dark.json` (dark).
 
 ## 1. Purpose & Intent
 
@@ -76,7 +76,7 @@ Primary action trigger. Use to initiate actions like submit, save, cancel, or na
 
 - be a native `<button>` element (never `<div role="button">` or `<a>` styled as a button)
 - show the focus ring on `:focus-visible` using `focus.ring`
-- communicate state via colour AND a second visual cue (border, opacity, fill) — never colour alone
+- communicate state via colour AND a second visual cue (border, opacity, fill). Never colour alone
 - preserve hit area minimum 44 × 44 px (WCAG 2.5.5)
 - expose `aria-disabled` and `aria-busy` for AT when disabled or loading
 
@@ -140,7 +140,7 @@ In loading state, `icon-leading` is replaced by `spinner`; label and `aria-busy=
 | Size | Height | Use when |
 |---|---|---|
 | `sm` | 32px | Toolbar / dense table rows |
-| `md` | 40px | Default — form actions, page actions |
+| `md` | 40px | Default. Form actions, page actions |
 | `lg` | 48px | Marketing CTAs, mobile primary actions |
 
 ## 5. Do / Don't
@@ -152,17 +152,17 @@ In loading state, `icon-leading` is replaced by `spinner`; label and `aria-busy=
 - Use one filled-primary per visual region
 
 **Don't:**
-- Use `<div role="button">` — Mantine returns a `<button>`, keep it
+- Use `<div role="button">`. Mantine returns a `<button>`, keep it
 - Stack two filled-primary buttons next to each other
-- Communicate disabled state with colour alone — opacity + `aria-disabled` together
-- Invent new colour tokens — if a state is missing, extend `semantic-light.json` and `semantic-dark.json` and re-verify
+- Communicate disabled state with colour alone. Opacity + `aria-disabled` together
+- Invent new colour tokens: if a state is missing, extend `semantic-light.json` and `semantic-dark.json` and re-verify
 
 ## 6. Agent Notes
 
 What an AI agent must check before editing Button:
 
 1. Every token referenced in code MUST exist in `packages/tokens/src/semantic-*.json`. Run the token-contract lint after changes.
-2. Don't bypass Mantine's prop API — extend `MantineButtonProps` (see [`Button.tsx:4`](../../packages/ui/src/components/Button.tsx)).
+2. Don't bypass Mantine's prop API. Extend `MantineButtonProps` (see [`Button.tsx:4`](../../packages/ui/src/components/Button.tsx)).
 3. Storybook or painted-DOM evidence should map to entries in `interaction_states`. Add story coverage for new non-pseudo states, and keep any intentional gap visible in the state-coverage ledger.
 4. If you add a variant, update §4 (Variants), `tokens.json`, and add a Storybook story in the same commit.
 5. Dark-mode resolution: same token names, different primitive bindings in `semantic-dark.json`. Never hardcode a hex.

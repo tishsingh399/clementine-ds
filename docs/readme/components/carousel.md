@@ -10,12 +10,12 @@ Status: `AI-Ready`. Token contract closed at 7 component-tier tokens. Dependency
 
 ## When to use
 
-- Image galleries, template pickers, onboarding cards — browsable, equal-weight content in tight space
+- Image galleries, template pickers, onboarding cards. Browsable, equal-weight content in tight space
 
 ## When not to use
 
-- Critical content the user must see — everything past slide 1 is hidden
-- Long lists — a grid or Table scans better
+- Critical content the user must see. Everything past slide 1 is hidden
+- Long lists: a grid or Table scans better
 
 ## Accessibility
 

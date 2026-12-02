@@ -19,7 +19,7 @@
         "properties": {
           "name": { "type": "string", "description": "Friendly alias used in the spec" },
           "tier": { "enum": ["primitive", "semantic", "component"] },
-          "role": { "type": "string", "description": "What this token is FOR — e.g. default-fill-primary, focus-ring" },
+          "role": { "type": "string", "description": "What this token is FOR, e.g. default-fill-primary, focus-ring" },
           "path": { "type": "string", "description": "Dotted path in the token JSON" },
           "primitive": { "type": "string", "description": "Bound primitive reference, e.g. {color.blue.6}" },
           "light": { "type": "string", "description": "Resolved light-mode value" },

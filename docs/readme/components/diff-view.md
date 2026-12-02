@@ -4,7 +4,7 @@
 
 ## Overview
 
-A proposed change shown as added/removed lines with accept/reject — pairs with an agent suggesting an edit.
+A proposed change shown as added/removed lines with accept/reject. Pairs with an agent suggesting an edit.
 
 Status: `AI-Ready` · Tray 4 (AI surface). Token contract closed at 4 component-tier tokens.
 
@@ -63,4 +63,4 @@ import { DiffView } from '@clementine-ds/ui';
 
 - [Behavior & state model](../../../behaviors/README.md)
 - [Content & language](../../../content/README.md)
-- [AGENTS.md — agentic contract](../../../AGENTS.md)
+- [AGENTS.md: agentic contract](../../../AGENTS.md)

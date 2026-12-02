@@ -4,7 +4,7 @@
 
 ## Overview
 
-The action row on a Message — copy, edit, regenerate, branch. Only handlers you pass render.
+The action row on a Message. Copy, edit, regenerate, branch. Only handlers you pass render.
 
 Status: `AI-Ready` · Tray 4 (AI surface). Token contract closed at 2 component-tier tokens.
 
@@ -60,4 +60,4 @@ import { MessageActions } from '@clementine-ds/ui';
 
 - [Behavior & state model](../../../behaviors/README.md)
 - [Content & language](../../../content/README.md)
-- [AGENTS.md — agentic contract](../../../AGENTS.md)
+- [AGENTS.md: agentic contract](../../../AGENTS.md)

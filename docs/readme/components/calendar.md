@@ -4,7 +4,7 @@
 
 ## Overview
 
-Read-mostly month grid for displaying dates: availability, scheduled events, activity. Selection is deliberately not part of this contract — that's DatePicker.
+Read-mostly month grid for displaying dates: availability, scheduled events, activity. Selection is deliberately not part of this contract, that's DatePicker.
 
 Status: `AI-Ready`. Token contract closed at 7 component-tier tokens. Dependency-gated: `@mantine/dates`.
 
@@ -15,8 +15,8 @@ Status: `AI-Ready`. Token contract closed at 7 component-tier tokens. Dependency
 
 ## When not to use
 
-- The user picks a date — use DatePicker
-- The user types a date — use DateInput
+- The user picks a date. Use DatePicker
+- The user types a date. Use DateInput
 
 ## Accessibility
 

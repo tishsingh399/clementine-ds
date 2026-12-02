@@ -3,7 +3,7 @@
 > Tray 3 · composes Table primitives + `Checkbox`, `Badge`, `Menu`, `Pagination`, `Skeleton`, `Alert`.
 
 ## Intent
-Display many rows of structured records with sort, selection, row actions, and paging — the workhorse of an enterprise console.
+Display many rows of structured records with sort, selection, row actions, and paging. The workhorse of an enterprise console.
 
 ## Anatomy
 | Region | Built from |
@@ -21,5 +21,5 @@ Display many rows of structured records with sort, selection, row actions, and p
 1. One sort column at a time; reflect it with `aria-sort` AND a visible caret.
 2. Selection is keyboard-reachable; "select all" selects the **filtered** set, and says so.
 3. Destructive bulk actions route through a confirm ([confirm-dialog](../confirm-dialog/index.md)).
-4. Never block the whole table on one slow cell — skeleton the rows, stream them in.
+4. Never block the whole table on one slow cell. Skeleton the rows, stream them in.
 5. Keep row height stable between skeleton and loaded to avoid layout shift.

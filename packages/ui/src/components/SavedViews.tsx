@@ -13,7 +13,7 @@ export interface SavedViewsProps {
 }
 
 /**
- * Enterprise · SavedViews — switch between saved filter/column configurations, and save the
+ * Enterprise · SavedViews: switch between saved filter/column configurations, and save the
  * current one. Tokens: saved-views.* . Spec: specs/saved-views/index.md
  */
 export const SavedViews = forwardRef<HTMLDivElement, SavedViewsProps>(({ views, activeId, onSelect, onSave }, ref) => (

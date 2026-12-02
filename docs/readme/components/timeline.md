@@ -4,7 +4,7 @@
 
 ## Overview
 
-Show a sequence of events over time — an access request lifecycle, an activity log, a process trail.
+Show a sequence of events over time. An access request lifecycle, an activity log, a process trail.
 
 Status: `AI-Ready`. Token contract closed at 5 component-tier tokens.
 
@@ -71,4 +71,4 @@ import { Timeline } from '@clementine-ds/ui';
 ## Related
 
 - [The 3-tier cascade](../tokens/the-cascade-rule.md)
-- [AGENTS.md — agentic contract](../../../AGENTS.md)
+- [AGENTS.md: agentic contract](../../../AGENTS.md)

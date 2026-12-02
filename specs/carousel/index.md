@@ -52,7 +52,7 @@ pages_used_in: []
 
 # AGENTIC DOCUMENTATION: CAROUSEL
 
-> **Implementation:** [`packages/ui/src/components/Carousel.tsx`](../../packages/ui/src/components/Carousel.tsx) — `@mantine/carousel` (embla-backed). Compose slides with `Carousel.Slide`.
+> **Implementation:** [`packages/ui/src/components/Carousel.tsx`](../../packages/ui/src/components/Carousel.tsx). `@mantine/carousel` (embla-backed). Compose slides with `Carousel.Slide`.
 
 ## 1. Purpose & Intent
 
@@ -62,15 +62,15 @@ Horizontally swipeable panels where space is tight and content is browsable: ima
 - expose `role="region"` + `aria-roledescription="carousel"`; controls carry explicit labels ("Next slide")
 - be fully operable by keyboard (controls focusable, arrows scroll) and by drag/swipe
 - show position via indicators when slides > 2
-- NEVER auto-advance by default — auto-play requires a visible pause control (WCAG 2.2.2)
+- NEVER auto-advance by default. Auto-play requires a visible pause control (WCAG 2.2.2)
 
 ## 2. When not to use
 
-- Critical content the user must see — carousels hide everything past slide 1
+- Critical content the user must see. Carousels hide everything past slide 1
 - Long equal-weight lists → a grid or [Table](../table/index.md) scans better
 
 ## 3. Agent notes
 
-1. Slides are composition: `<Carousel><Carousel.Slide>…</Carousel.Slide></Carousel>` — any Clementine component can live inside.
+1. Slides are composition: `<Carousel><Carousel.Slide>…</Carousel.Slide></Carousel>`. Any Clementine component can live inside.
 2. `slideSize`/`slideGap` control density; gaps use spacing primitives via props, not custom CSS.
 3. If a PM asks for auto-play, wire `embla` autoplay plugin AND a pause button, or push back.

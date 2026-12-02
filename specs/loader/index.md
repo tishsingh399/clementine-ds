@@ -42,7 +42,7 @@ pages_used_in: []
 
 # AGENTIC DOCUMENTATION: LOADER
 
-> **Implementation:** [`packages/ui/src/components/Loader.tsx`](../../packages/ui/src/components/Loader.tsx) — wraps Mantine `Loader`.
+> **Implementation:** [`packages/ui/src/components/Loader.tsx`](../../packages/ui/src/components/Loader.tsx). Wraps Mantine `Loader`.
 
 An indeterminate spinner for work of unknown duration. For known progress, use Progress; for content placeholders, use Skeleton.
 

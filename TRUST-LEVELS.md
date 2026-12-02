@@ -19,9 +19,9 @@ When an AI agent operates against Clementine, it earns trust like a new hire ear
 
 In `.claude/settings.local.json` or `.claude/settings.json`, the agent's permissions effectively pin a trust level. As of 2026-06-10 the local settings in this repo grant the agent **Level 3**:
 
-- `Bash(git add:*)`, `Bash(git commit:*)`, `Bash(git push:*)` — unrestricted
-- `Bash(gh repo:*)`, `Bash(gh pr:*)` — full PR lifecycle
-- `Bash(npm install:*)`, `Bash(pnpm add:*)` — can install deps
+- `Bash(git add:*)`, `Bash(git commit:*)`, `Bash(git push:*)`, unrestricted
+- `Bash(gh repo:*)`, `Bash(gh pr:*)`. Full PR lifecycle
+- `Bash(npm install:*)`, `Bash(pnpm add:*)`. Can install deps
 - NOT permitted: `git push --force`, `git reset --hard`, `git rebase`, anything touching `.gitconfig`
 
 ## The risk × confidence matrix
@@ -64,10 +64,10 @@ LOW  RISK     │ Open Draft PR.                 │ Auto-merge when CI passes. 
 
 These rules from `agentic-spec validate` act as the floor regardless of trust level:
 
-- `ai-ready-gate` — agent cannot set `status: AI-Ready` while any check is false
-- `lying-check` — agent cannot set `checks.tokens_valid: true` if the contract has unresolved errors
-- `identity-mismatch` — agent cannot rename a component without updating both `index.md` and `tokens.json`
-- `bad-token-tier` — agent cannot bind a component token to a primitive (must go through semantic)
+- `ai-ready-gate`: agent cannot set `status: AI-Ready` while any check is false
+- `lying-check`: agent cannot set `checks.tokens_valid: true` if the contract has unresolved errors
+- `identity-mismatch`: agent cannot rename a component without updating both `index.md` and `tokens.json`
+- `bad-token-tier`: agent cannot bind a component token to a primitive (must go through semantic)
 
 These are pre-commit hooks of trust. Even a Level 5 agent cannot bypass them without human override.
 
@@ -84,10 +84,10 @@ A typical workflow for a Level 3 agent handed "add a Tooltip component":
 
 ## Why this matters for Clementine specifically
 
-The core principle — agents operate with autonomy proportional to demonstrated competence — fits Clementine's spec-driven model exactly. The spec IS the contract that pins what an agent is allowed to do. The validator IS the enforcer. The trust levels are the dial.
+The core principle, agents operate with autonomy proportional to demonstrated competence, fits Clementine's spec-driven model exactly. The spec IS the contract that pins what an agent is allowed to do. The validator IS the enforcer. The trust levels are the dial.
 
 ## Related
 
-- [AGENTS.md](./AGENTS.md) — how agents read the system
-- [CONTRIBUTING.md](./CONTRIBUTING.md) — the four CI gates every PR must hold
-- [docs/readme/architecture/contract-rules.md](./docs/readme/architecture/contract-rules.md) — the 14 validator rules
+- [AGENTS.md](./AGENTS.md): how agents read the system
+- [CONTRIBUTING.md](./CONTRIBUTING.md): the four CI gates every PR must hold
+- [docs/readme/architecture/contract-rules.md](./docs/readme/architecture/contract-rules.md): the 14 validator rules

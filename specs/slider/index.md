@@ -51,7 +51,7 @@ pages_used_in: []
 
 # AGENTIC DOCUMENTATION: SLIDER
 
-> **Implementation:** [`packages/ui/src/components/Slider.tsx`](../../packages/ui/src/components/Slider.tsx) — wraps Mantine `Slider`.
+> **Implementation:** [`packages/ui/src/components/Slider.tsx`](../../packages/ui/src/components/Slider.tsx). Wraps Mantine `Slider`.
 
 Select a value from a continuous range by dragging (thresholds, volume, sensitivity).
 

@@ -31,6 +31,6 @@ import { Autocomplete } from '@clementine-ds/ui';
 
 ## Related
 
-- [Spec — full anatomy, ARIA, states](https://github.com/tishsingh399/clementine-ds/blob/main/specs/autocomplete/index.md)
+- [Spec: full anatomy, ARIA, states](https://github.com/tishsingh399/clementine-ds/blob/main/specs/autocomplete/index.md)
 - [The 3-tier cascade](../tokens/the-cascade-rule.md)
-- [AGENTS.md — agentic contract](../../../AGENTS.md)
+- [AGENTS.md: agentic contract](../../../AGENTS.md)

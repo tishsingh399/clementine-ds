@@ -1,4 +1,4 @@
-# clementine-ds — an agentic design system
+# clementine-ds. An agentic design system
 
 [![Docs](https://img.shields.io/badge/Docs-Mintlify-22d3ee?logo=mintlify&logoColor=white)](https://clementineds.mintlify.app)
 [![Playground](https://img.shields.io/badge/Playground-Live-f97316)](https://clementine-ds-site.vercel.app)
@@ -13,7 +13,7 @@
 
 A small, opinionated React design system that ships with **machine-readable specs** for every component. Built so AI agents (Claude, Cursor, Copilot, MCP servers) can read the contract, validate against it, and extend the system without hallucinating tokens or breaking accessibility.
 
-> Most design systems ship code + Storybook and hope documentation keeps up. This one ships a third artifact — `/specs/<component>/` — that an agent can load and treat as the source of truth. See [AGENTS.md](./AGENTS.md) for the contract, and [AI-READY-ARCHITECTURE.md](./AI-READY-ARCHITECTURE.md) for the 9-tray AI-ready roadmap (foundations → components → AI surfaces → behavior → trust → eval loop).
+> Most design systems ship code + Storybook and hope documentation keeps up. This one ships a third artifact, `/specs/<component>/`, that an agent can load and treat as the source of truth. See [AGENTS.md](./AGENTS.md) for the contract, and [AI-READY-ARCHITECTURE.md](./AI-READY-ARCHITECTURE.md) for the 9-tray AI-ready roadmap (foundations → components → AI surfaces → behavior → trust → eval loop).
 
 ## Where this system lives
 
@@ -23,14 +23,14 @@ A small, opinionated React design system that ships with **machine-readable spec
 | 🍊 Live Playground | [clementine-ds-site.vercel.app](https://clementine-ds-site.vercel.app) | Marketing overview + interactive contract playground for the Clementine story: component preview, closed token contract, ARIA requirements, agent packet, verifier route |
 | 🚀 Live Storybook | [clementine-ds-storybook.vercel.app](https://clementine-ds-storybook.vercel.app) | <!-- COUNTS:components -->126<!-- /COUNTS --> components (UI + AI surfaces + enterprise) running live; component paint resolves through the 3-tier cascade (verified by `pnpm contract`), auto-deploys on `git push origin main` after CI passes |
 | 📘 Mintlify docs | [clementineds.mintlify.app](https://clementineds.mintlify.app) | Hosted docs site, auto-synced from this repo. Same content as `docs/readme/` and the Notion tree, with Mintlify's native search + nav. |
-| 📐 Figma | [Clementine DS Figma file](https://www.figma.com/design/w4JB0MOEIzOtSKx5Y3YSQR/Clementine-DS) | 3 variable collections; **all <!-- COUNTS:components -->126<!-- /COUNTS --> components' tokens synced as variables (<!-- COUNTS:component-tokens -->668<!-- /COUNTS --> component vars, cascade-aliased; diffed against code by [`scripts/figma-parity.mjs`](./scripts/figma-parity.mjs))** + rendered as real components across 7 category pages — Actions & Inputs · Containers & Navigation · Display & Feedback · AI Surfaces · Enterprise · Trust & Feedback · Dates, Charts, Toast & Carousel — plus a Cover page. Component paint resolves through the Tier-3 → semantic → primitive cascade at runtime; contract parity is checked and ratcheted by [`scripts/parity-report.mjs`](./scripts/parity-report.mjs). |
-| 📓 Notion | [Clementine DS](https://tinasingh.notion.site/Clementine-DS-379e72c9cf36806f9a5ce8fdb927b93f) | Architecture, Tokens, Components, Operations — the narrative version |
+| 📐 Figma | [Clementine DS Figma file](https://www.figma.com/design/w4JB0MOEIzOtSKx5Y3YSQR/Clementine-DS) | 3 variable collections; **all <!-- COUNTS:components -->126<!-- /COUNTS --> components' tokens synced as variables (<!-- COUNTS:component-tokens -->668<!-- /COUNTS --> component vars, cascade-aliased; diffed against code by [`scripts/figma-parity.mjs`](./scripts/figma-parity.mjs))** + rendered as real components across 7 category pages. Actions & Inputs · Containers & Navigation · Display & Feedback · AI Surfaces · Enterprise · Trust & Feedback · Dates, Charts, Toast & Carousel. Plus a Cover page. Component paint resolves through the Tier-3 → semantic → primitive cascade at runtime; contract parity is checked and ratcheted by [`scripts/parity-report.mjs`](./scripts/parity-report.mjs). |
+| 📓 Notion | [Clementine DS](https://tinasingh.notion.site/Clementine-DS-379e72c9cf36806f9a5ce8fdb927b93f) | Architecture, Tokens, Components, Operations. The narrative version |
 | 🛠 CLI | [`agentic-spec`](https://github.com/tishsingh399/agentic-spec) | Validates specs, scaffolds new ones, bridges Figma |
 | ✅ Governance proof | [`MILESTONE.md`](./MILESTONE.md) · [`docs/governance-proof.html`](./docs/governance-proof.html) | Live milestone proof: 7/7 seeded agent mistakes surfaced, 121 specs validate, 100% contract parity, Badge closed through the diagnose → fix → verify loop |
 | 🖼 Article assets | [`docs/article/`](./docs/article) · [`docs/marketing/`](./docs/marketing) | Diagrams, captions, and launch copy for explaining the token path, check-honesty problem, quiet failure modes, and governance loop |
 | 🧪 AI tool adapters | [`docs/AI-TOOL-ADAPTERS.md`](./docs/AI-TOOL-ADAPTERS.md) | Testing plan for how different AI tools consume Clementine: Git-native agents can read the repo directly, while Figma Make and Claude Design may need tool-specific kits |
-| 📄 Long-form docs (GitHub) | [`docs/readme/`](./docs/readme) | 20 source pages — getting-started, architecture, tokens, components. GitHub renders with TOC + syntax highlighting. |
-| 📓 Long-form docs (Notion) | [Documentation tree](https://tinasingh.notion.site/Documentation-37ae72c9cf36815792daccfb95906b2d) | Same 20 pages published as Notion sub-pages under Clementine DS — readable on any device, no clone needed. |
+| 📄 Long-form docs (GitHub) | [`docs/readme/`](./docs/readme) | 20 source pages. Getting-started, architecture, tokens, components. GitHub renders with TOC + syntax highlighting. |
+| 📓 Long-form docs (Notion) | [Documentation tree](https://tinasingh.notion.site/Documentation-37ae72c9cf36815792daccfb95906b2d) | Same 20 pages published as Notion sub-pages under Clementine DS. Readable on any device, no clone needed. |
 
 All five reference the same closed contract. Drift between them is mechanical to detect.
 
@@ -42,7 +42,7 @@ Clementine lives in code, in Figma, and as machine-readable specs. The cascade i
 
 ![Figma · 3-tier token cascade](./docs/figma/overview.png)
 
-The board above captured the initial snapshot — 52 primitives, 32 semantic tokens (Light + Dark modes), 102 component tokens. The system has since grown to **<!-- COUNTS:primitives -->370<!-- /COUNTS --> primitives, <!-- COUNTS:semantic -->96<!-- /COUNTS --> semantic tokens, and <!-- COUNTS:component-tokens -->668<!-- /COUNTS --> component tokens** — all three Figma variable collections still cross-reference exactly like the JSON source files. Switch the Semantic collection's mode and every paint on every component reflows.
+The board above captured the initial snapshot. 52 primitives, 32 semantic tokens (Light + Dark modes), 102 component tokens. The system has since grown to **<!-- COUNTS:primitives -->370<!-- /COUNTS --> primitives, <!-- COUNTS:semantic -->96<!-- /COUNTS --> semantic tokens, and <!-- COUNTS:component-tokens -->668<!-- /COUNTS --> component tokens**. All three Figma variable collections still cross-reference exactly like the JSON source files. Switch the Semantic collection's mode and every paint on every component reflows.
 
 ### Components board
 
@@ -71,13 +71,13 @@ The actual YAML frontmatter from [`specs/button/index.md`](./specs/button/index.
 
 ## Components
 
-**<!-- COUNTS:components -->126<!-- /COUNTS --> components across the trays** — full map + per-component specs in **[AI-READY-ARCHITECTURE.md](./AI-READY-ARCHITECTURE.md)** and [`specs/`](./specs). Every one ships tokens + spec + story + guidance.
+**<!-- COUNTS:components -->126<!-- /COUNTS --> components across the trays**. Full map + per-component specs in **[AI-READY-ARCHITECTURE.md](./AI-READY-ARCHITECTURE.md)** and [`specs/`](./specs). Every one ships tokens + spec + story + guidance.
 
 **Tray 2 · Components (77)**
 - *Actions & inputs (28):* Button · TextInput · Textarea · Select · Autocomplete · NumberInput · PasswordInput · PinInput · FileInput · MultiSelect · TagsInput · Checkbox · Radio · Switch · SegmentedControl · Slider · Rating · Fieldset · IconButton · ButtonGroup · SplitButton · ColorInput · SearchField · Fab · FieldLabel · HelperText · ValidationMessage · CharacterCounter
 - *Containers & nav (12):* Card · Accordion · Drawer · Modal · Tabs · Menu · Popover · HoverCard · Breadcrumbs · Pagination · Stepper · Divider
 - *Display & feedback (30):* Badge · Alert · Tooltip · Avatar · Chip · Indicator · Loader · Progress · Skeleton · Notification · Table · Timeline · Spoiler · ThemeIcon · Code · Kbd · Anchor · Pill · List · Tree · Image · StatusDot · Stat · DescriptionList · EmptyState · ErrorState · SuccessState · LoadingState · InlineMessage · ProgressCircle
-- *Dependency-gated (7):* DatePicker · DateInput · Calendar · Toast · Chart (Area/Line/Bar) · Sparkline · Carousel — built on `@mantine/{dates,notifications,charts,carousel}`
+- *Dependency-gated (7):* DatePicker · DateInput · Calendar · Toast · Chart (Area/Line/Bar) · Sparkline · Carousel. Built on `@mantine/{dates,notifications,charts,carousel}`
 
 **Enterprise layer (14):** BulkActionBar · FacetedFilter · SavedViews · ExportMenu · NotificationCenter · PresenceIndicator · ActivityFeed · CommentThread · Mention · RbacMatrix · AuditLogViewer · SessionDeviceList · RolePicker · MaintenanceBanner
 
@@ -85,9 +85,9 @@ The actual YAML frontmatter from [`specs/button/index.md`](./specs/button/index.
 
 **Tray 7 · Trust (1):** DisclosureBadge   ·   **Tray 8 · Feedback (1):** FeedbackControl   ·   **Tray 5 · Behavior hooks (3):** `useStreaming` · `useInterruptible` · `useRetry`
 
-**Patterns (22):** composed multi-component flows — action-bar, confirm-dialog, form-field, data-table, empty-state, wizard, + 16 agentic / governance patterns. See [`patterns/`](./patterns).
+**Patterns (22):** composed multi-component flows. Action-bar, confirm-dialog, form-field, data-table, empty-state, wizard, + 16 agentic / governance patterns. See [`patterns/`](./patterns).
 
-`AI-Ready` means all five `checks:` pass the validator (`pnpm validate`) **and** the spec holds 100% contract parity in [`scripts/parity-report.mjs`](./scripts/parity-report.mjs) without dropping below the committed ratchet baseline in [`governance/parity-baseline.json`](./governance/parity-baseline.json) — every declared token exists in the component-tier file and resolves through the cascade. Specs below that bar, or with a `last_verified` older than 90 days, are demoted to `In progress` until re-verified (see [`.agenticspec.config.json`](./.agenticspec.config.json)). Current per-spec parity: [`apps/observatory/parity-report.json`](./apps/observatory/parity-report.json).
+`AI-Ready` means all five `checks:` pass the validator (`pnpm validate`) **and** the spec holds 100% contract parity in [`scripts/parity-report.mjs`](./scripts/parity-report.mjs) without dropping below the committed ratchet baseline in [`governance/parity-baseline.json`](./governance/parity-baseline.json). Every declared token exists in the component-tier file and resolves through the cascade. Specs below that bar, or with a `last_verified` older than 90 days, are demoted to `In progress` until re-verified (see [`.agenticspec.config.json`](./.agenticspec.config.json)). Current per-spec parity: [`apps/observatory/parity-report.json`](./apps/observatory/parity-report.json).
 
 ## Quick start
 
@@ -107,7 +107,7 @@ The point of Clementine is the contract, so start there. Pick one component and 
 cat specs/button/index.md          # closed token list, states, named parts
 cat specs/button/tokens.json       # the exact tokens this component may use
 
-# 2. enforce it — the validator fails loudly if the spec and tokens disagree
+# 2. enforce it: the validator fails loudly if the spec and tokens disagree
 npx -y github:tishsingh399/agentic-spec validate specs/button
 
 # 3. see the same contract rendered live
@@ -127,10 +127,10 @@ When an AI agent (Claude Code, Cursor, an MCP server) is asked to build a screen
 
 The specs in `/specs/` are designed to eliminate those failures by making the contract explicit and closed:
 
-- **Closed token list** — `specs/<component>/tokens.json` is the complete set of tokens that component may use. Anything else is a lint failure.
-- **Named parts** — every token must target a declared region (`root`, `label`, `icon-leading`).
-- **Required states** — `interaction_states:` enumerates what must exist in code and be evidenced by a Storybook story, painted-DOM sampling, or the tracked state-coverage gap ledger.
-- **Source pointers** — the spec tells the agent exactly which file to open.
+- **Closed token list**: `specs/<component>/tokens.json` is the complete set of tokens that component may use. Anything else is a lint failure.
+- **Named parts**: every token must target a declared region (`root`, `label`, `icon-leading`).
+- **Required states**: `interaction_states:` enumerates what must exist in code and be evidenced by a Storybook story, painted-DOM sampling, or the tracked state-coverage gap ledger.
+- **Source pointers**: the spec tells the agent exactly which file to open.
 
 The agent reads the spec first, then writes the code. Reverse-engineering from a hex value or a screenshot is no longer needed.
 
@@ -142,14 +142,14 @@ Short version:
 
 1. Copy `_templates/component.md.template` → `specs/<name>/index.md`
 2. Fill `semantic_parts` + `interaction_states` first
-3. Build `tokens.json` from existing semantic tokens (extend `semantic-*.json` if you need new ones — never inline a hex)
+3. Build `tokens.json` from existing semantic tokens (extend `semantic-*.json` if you need new ones. Never inline a hex)
 4. Implement against the spec in `packages/ui/src/components/`
 5. Add Storybook coverage for each state, or make sure the state is covered by the painted-DOM sampler or tracked in the state-coverage ledger
 6. Flip `status: AI-Ready` when all `checks:` are `true`
 
 ## License
 
-MIT — see [LICENSE](./LICENSE).
+MIT, see [LICENSE](./LICENSE).
 
 ---
 

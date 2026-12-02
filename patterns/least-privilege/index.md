@@ -1,10 +1,10 @@
 # Pattern · Least-privilege agent permissions
 
-> Tray 3 · **Governance pattern.** Agent access is scoped, time-boxed, and explicitly granted — mapping directly to privileged-access principles.
+> Tray 3 · **Governance pattern.** Agent access is scoped, time-boxed, and explicitly granted. Mapping directly to privileged-access principles.
 
 ## Problem it solves
 
-Agent access is scoped, time-boxed, and explicitly granted — mapping directly to privileged-access principles.
+Agent access is scoped, time-boxed, and explicitly granted. Mapping directly to privileged-access principles.
 
 ## Approach
 

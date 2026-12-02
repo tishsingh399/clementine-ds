@@ -3,7 +3,7 @@ import { Skeleton as MantineSkeleton } from '@mantine/core';
 export type { SkeletonProps } from '@mantine/core';
 
 /**
- * Clementine Skeleton — a placeholder that mimics content shape while it loads.
+ * Clementine Skeleton: a placeholder that mimics content shape while it loads.
  *
  * Use for first-load of known layouts (cards, rows, avatars). Mark the live region
  * `aria-busy="true"` on the container while skeletons show, and respect

@@ -13,7 +13,7 @@ export interface MemoryPanelProps {
 }
 
 /**
- * Tray 4 · AI — the persistent facts an agent holds about the user/context: viewable and
+ * Tray 4 · AI: the persistent facts an agent holds about the user/context: viewable and
  * deletable (user control over memory). Tokens: memory.* . Spec: specs/memory-panel/index.md
  */
 export const MemoryPanel = forwardRef<HTMLDivElement, MemoryPanelProps>(

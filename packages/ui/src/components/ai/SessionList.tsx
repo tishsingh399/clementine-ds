@@ -14,7 +14,7 @@ export interface SessionListProps {
 }
 
 /**
- * Tray 4 · AI — past conversations, searchable and resumable. Tokens: session-list.* .
+ * Tray 4 · AI: past conversations, searchable and resumable. Tokens: session-list.* .
  * Spec: specs/session-list/index.md
  */
 export const SessionList = forwardRef<HTMLDivElement, SessionListProps>(({ sessions, activeId, onOpen }, ref) => (

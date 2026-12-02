@@ -2,13 +2,13 @@ name: Self-heal
 
 # The loop: Measure → Flag → Fix → Gate → Encode.
 #
-# This workflow is the automated inner cycle for the MECHANICAL drift class —
+# This workflow is the automated inner cycle for the MECHANICAL drift class:
 # files that are derivable from the source of truth (the generated component
 # index, typed token exports, the agentic knowledge indexes, the doc count markers). The fixers are
 # deterministic scripts, not an AI: same input, same output, reviewable diff.
 #
 # Judgment-class findings (a component off its contract, a stale spec) are NOT
-# auto-fixed — they're filed as a GitHub issue for a human/agent to close.
+# auto-fixed. They're filed as a GitHub issue for a human/agent to close.
 #
 # Guardrails:
 #  - kill switch: repo variable LOOP_PAUSED=true stops the loop entirely
@@ -104,7 +104,7 @@ jobs:
           git add -A
           if git diff --cached --quiet; then
             echo "changed=false" >> "$GITHUB_OUTPUT"
-            echo "Boring pass — nothing drifted. That's the loop working."
+            echo "Boring pass. Nothing drifted. That's the loop working."
           else
             echo "changed=true" >> "$GITHUB_OUTPUT"
             git diff --cached --stat
@@ -130,7 +130,7 @@ jobs:
             --description "Opened by the self-healing loop" >/dev/null 2>&1 || true
           PR_URL=$(gh pr create --base main --head "$BRANCH" --label self-heal \
             --title "loop: heal mechanical drift" \
-            --body "Opened automatically by the Self-heal workflow. The diff below is the output of deterministic fixers (tokens:index, tokens:types, agentic:indexes, counts, verify-specs) — no hand-written changes. The independent Contract gates check must pass on this exact commit before auto-merge completes. Reject this PR (close without merging) and the Loop encode workflow will file an 'encode the rule' task.")
+            --body "Opened automatically by the Self-heal workflow. The diff below is the output of deterministic fixers (tokens:index, tokens:types, agentic:indexes, counts, verify-specs). No hand-written changes. The independent Contract gates check must pass on this exact commit before auto-merge completes. Reject this PR (close without merging) and the Loop encode workflow will file an 'encode the rule' task.")
           # If LOOP_TOKEN authored the PR, normal pull_request checks run
           # natively. If the workflow token authored it, ask the independent
           # gate to inspect the branch because workflow-token PRs do not
@@ -152,7 +152,7 @@ jobs:
           node scripts/parity-report.mjs > /tmp/parity.txt 2>&1 || true
           node scripts/check-spec-honesty.mjs > /tmp/honesty.txt 2>&1 || true
           node scripts/verify-specs.mjs --dry-run ${DOM_REPORT:+--dom "$DOM_REPORT" --dom-commit "$DOM_COMMIT"} > /tmp/verify.txt 2>&1 || true
-          FAILING=$(grep -c 'not re-verified —' /tmp/verify.txt || true)
+          FAILING=$(grep -c 'not re-verified. ' /tmp/verify.txt || true)
           # The nightly health report, on every run, good nights included.
           {
             echo "## Nightly health"
@@ -167,7 +167,7 @@ jobs:
           if [ "${BELOW:-0}" -gt 0 ] || [ "${WARNS:-0}" -gt 0 ] || [ "${FAILING:-0}" -gt 0 ]; then
             TITLE="loop: judgment-class findings need a human or an agent"
             {
-              echo "Found by the nightly loop — these are NOT auto-fixed by design."
+              echo "Found by the nightly loop. These are NOT auto-fixed by design."
               echo ""
               echo '```'
               cat /tmp/parity.txt

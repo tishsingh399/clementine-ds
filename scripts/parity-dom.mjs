@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 /**
- * parity-dom.mjs — the painted-DOM parity layer (followups Phase 4).
+ * parity-dom.mjs. The painted-DOM parity layer (followups Phase 4).
  *
  * parity-report.mjs proves the *contract* is internally honest (every declared
  * token resolves through the cascade). This proves the *painted pixel* matches:
@@ -14,7 +14,7 @@
  * interaction state sampling for hover/focus/active/disabled. With
  * --states-strict, new or changed state-wiring warnings fail unless explicitly
  * documented in governance/parity-dom-state-allowlist.json. Writes
- * apps/observatory/parity-dom-report.json. Heavy — run nightly, not per-PR.
+ * apps/observatory/parity-dom-report.json. Heavy, run nightly, not per-PR.
  */
 import { readFileSync, writeFileSync, readdirSync, statSync, mkdirSync, existsSync } from 'node:fs';
 import { join, dirname } from 'node:path';
@@ -102,7 +102,7 @@ function leaves(obj, path = [], out = []) {
 }
 // Resolved values of the whole semantic layer, per mode (cached). A component
 // that paints a semantic value (inherited body text, a shared surface) is still
-// bound to the token cascade — just at the semantic tier — so it counts.
+// bound to the token cascade, just at the semantic tier, so it counts.
 const semanticAllowed = { light: null, dark: null };
 function semanticSet(mode) {
   if (semanticAllowed[mode]) return semanticAllowed[mode];
@@ -482,9 +482,9 @@ const outDir = join(root, 'apps/observatory');
 mkdirSync(outDir, { recursive: true });
 writeFileSync(join(outDir, 'parity-dom-report.json'), JSON.stringify(report, null, 2) + '\n');
 
-console.log(`DOM parity: avg ${report.summary.averageParity}% across ${report.summary.measured} measured components (${report.summary.notMeasurable} not measurable in their default story) — ${report.summary.belowThreshold} below ${threshold}%`);
+console.log(`DOM parity: avg ${report.summary.averageParity}% across ${report.summary.measured} measured components (${report.summary.notMeasurable} not measurable in their default story). ${report.summary.belowThreshold} below ${threshold}%`);
 for (const c of report.components.filter((c) => c.measured && c.parity < threshold).slice(0, 15)) {
-  console.log(`  ⚠︎ ${c.component}: ${c.parity}% — ${c.misses.slice(0, 2).map((m) => m.prop ? `${m.prop}=${m.value} (${m.mode})` : m.error).join(', ')}`);
+  console.log(`  ⚠︎ ${c.component}: ${c.parity}%. ${c.misses.slice(0, 2).map((m) => m.prop ? `${m.prop}=${m.value} (${m.mode})` : m.error).join(', ')}`);
 }
 console.log(`state warnings: ${report.summary.stateWarnings} total, ${report.summary.allowedStateWarnings} allowed, ${report.summary.unallowedStateWarnings} unallowed`);
 for (const s of unallowedUnwiredStates.slice(0, 10)) {

@@ -104,7 +104,7 @@ for (const [key, e] of found) {
   const limit = allowed.get(key) ?? 0;
   if (e.count > limit) {
     const [file, prop, value] = key.split('|');
-    failures.push(`${file}:${e.lines.join(',')}  ${prop}: ${value} — use a token (var(--mantine-radius-*), var(--mantine-spacing-*), var(--mantine-font-size-*))`);
+    failures.push(`${file}:${e.lines.join(',')}  ${prop}: ${value}, use a token (var(--mantine-radius-*), var(--mantine-spacing-*), var(--mantine-font-size-*))`);
   }
 }
 const shrinkable = [...allowed].filter(([key, n]) => (found.get(key)?.count ?? 0) < n).length;
@@ -129,4 +129,4 @@ if (failures.length) {
   process.exit(1);
 }
 console.log(`✔︎ raw-sizes: no new raw sizes (${total} known, baselined in governance/raw-size-baseline.json)`);
-if (shrinkable && !update) console.log(`  ℹ ${shrinkable} baseline entr${shrinkable === 1 ? 'y has' : 'ies have'} been fixed — run with --update to shrink the baseline`);
+if (shrinkable && !update) console.log(`  ℹ ${shrinkable} baseline entr${shrinkable === 1 ? 'y has' : 'ies have'} been fixed. Run with --update to shrink the baseline`);

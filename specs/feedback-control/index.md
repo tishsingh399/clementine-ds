@@ -49,7 +49,7 @@ pages_used_in: [assistant]
 
 > **Implementation:** [`packages/ui/src/components/feedback/FeedbackControl.tsx`](../../packages/ui/src/components/feedback/FeedbackControl.tsx). The loop: [feedback/README.md](../../feedback/README.md).
 
-Thumbs up/down on an AI response — the first link in the evaluation loop. Toggleable, exposes `aria-pressed`, each button labelled for AT.
+Thumbs up/down on an AI response. The first link in the evaluation loop. Toggleable, exposes `aria-pressed`, each button labelled for AT.
 
 | State | Token | Light |
 |---|---|---|

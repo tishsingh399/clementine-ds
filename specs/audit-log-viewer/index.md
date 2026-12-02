@@ -51,7 +51,7 @@ pages_used_in: [console, settings]
 
 > **Implementation:** [`packages/ui/src/components/AuditLogViewer.tsx`](../../packages/ui/src/components/AuditLogViewer.tsx).
 
-A chronological, attributable record of actions — who did what to what, when.
+A chronological, attributable record of actions. Who did what to what, when.
 
 | Token | Resolves through | Light |
 |---|---|---|

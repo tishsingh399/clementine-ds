@@ -50,24 +50,24 @@ pages_used_in: [settings, dashboard]
 
 # AGENTIC DOCUMENTATION: PROGRESS
 
-> **Implementation:** [`packages/ui/src/components/Progress.tsx`](../../packages/ui/src/components/Progress.tsx) — wraps Mantine `Progress`.
+> **Implementation:** [`packages/ui/src/components/Progress.tsx`](../../packages/ui/src/components/Progress.tsx). Wraps Mantine `Progress`.
 
 ## 1. Purpose & Intent
 
 A determinate bar showing how far a known task has progressed (upload, import, quota used). For unknown-duration work, use Skeleton or a spinner instead.
 
-**Progress must:** expose `role="progressbar"` with `aria-valuenow/min/max` · carry an `aria-label` or a visible label · reinforce status color with text — never color alone (WCAG 1.4.1).
+**Progress must:** expose `role="progressbar"` with `aria-valuenow/min/max` · carry an `aria-label` or a visible label · reinforce status color with text. Never color alone (WCAG 1.4.1).
 
 ## 2. Token bindings
 
 | Part | State | Token | Resolves (light) |
 |---|---|---|---|
-| track | — | `progress.track` → `{surface.subtle}` | `#efeeec` |
+| track | None | `progress.track` → `{surface.subtle}` | `#efeeec` |
 | bar | default | `progress.bar` → `{action.primary}` | `#305eb7` |
 | bar | success | `progress.bar-success` → `{feedback.success}` | `#198044` |
 | bar | warning | `progress.bar-warning` → `{feedback.warning}` | `#855905` |
 | bar | error | `progress.bar-error` → `{feedback.error}` | `#c1332f` |
-| corners | — | `progress.radius` → `{radius.xl}` | `99px` |
+| corners | None | `progress.radius` → `{radius.xl}` | `99px` |
 
 ## 3. States
 `determinate` (0–100%) and `complete` (100%, often paired with a success cue). 

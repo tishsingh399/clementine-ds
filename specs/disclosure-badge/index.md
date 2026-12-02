@@ -56,4 +56,4 @@ A small, consistent marker that content was produced or assisted by AI. Disclosu
 | text | `disclosure.fg` → `{text.secondary}` | `#65635e` |
 | border | `disclosure.border` → `{border.default}` | `#d5d3d0` |
 
-**Do** keep disclosure visible, not hidden in a tooltip. **Don't** vary the wording per surface — use the canonical strings.
+**Do** keep disclosure visible, not hidden in a tooltip. **Don't** vary the wording per surface. Use the canonical strings.

@@ -4,7 +4,7 @@
 
 ## Overview
 
-Thumbs up/down on an AI response — the first link in the evaluation loop.
+Thumbs up/down on an AI response. The first link in the evaluation loop.
 
 Status: `AI-Ready`. Token contract closed at 3 component-tier tokens. Full contract, parts, ARIA, and interaction states are in the [spec](https://github.com/tishsingh399/clementine-ds/blob/main/specs/feedback-control/index.md).
 
@@ -26,6 +26,6 @@ import { FeedbackControl } from '@clementine-ds/ui';
 
 ## Related
 
-- [Spec — full anatomy, ARIA, states](https://github.com/tishsingh399/clementine-ds/blob/main/specs/feedback-control/index.md)
+- [Spec: full anatomy, ARIA, states](https://github.com/tishsingh399/clementine-ds/blob/main/specs/feedback-control/index.md)
 - [The 3-tier cascade](../tokens/the-cascade-rule.md)
-- [AGENTS.md — agentic contract](../../../AGENTS.md)
+- [AGENTS.md: agentic contract](../../../AGENTS.md)

@@ -24,7 +24,7 @@ export function ClementineDSProvider({
       cssVariablesResolver={cssVariablesResolver}
       defaultColorScheme={colorScheme}
     >
-      {/* Toast outlet — components fire via the `toast` helpers (see components/Toast.tsx) */}
+      {/* Toast outlet. Components fire via the `toast` helpers (see components/Toast.tsx) */}
       <Notifications position="bottom-right" limit={5} />
       {children}
     </MantineProvider>

@@ -10,7 +10,7 @@ export type {
 } from '@mantine/core';
 
 /**
- * Clementine Menu — a dropdown list of actions triggered by a control.
+ * Clementine Menu: a dropdown list of actions triggered by a control.
  *
  * Compose: `Menu` > `MenuTarget` (the trigger) + `MenuDropdown` (items, labels, dividers).
  * The dropdown is a `role="menu"` with arrow-key roving focus; use `color="red"` on a

@@ -8,7 +8,7 @@ export interface PromptSuggestionsProps {
 }
 
 /**
- * Tray 4 · AI — starter-prompt chips for an empty conversation. Each must reflect a real,
+ * Tray 4 · AI: starter-prompt chips for an empty conversation. Each must reflect a real,
  * supported capability (see content/prompt-scaffolding.md). Tokens: prompt-suggestions.* .
  * Spec: specs/prompt-suggestions/index.md
  */

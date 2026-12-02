@@ -10,8 +10,8 @@ category: Component
 required_aria: []
 
 semantic_parts:
-  root:    The surface container — owns border, radius, shadow, and padding
-  section: Full-bleed region (CardSection) — media, headers, footers that ignore root padding
+  root:    The surface container. Owns border, radius, shadow, and padding
+  section: Full-bleed region (CardSection). Media, headers, footers that ignore root padding
   title:   Optional heading inside the card
   body:    Supporting text / content
 
@@ -52,17 +52,17 @@ pages_used_in: [dashboard, settings, list-view]
 
 # AGENTIC DOCUMENTATION: CARD
 
-> **Implementation:** [`packages/ui/src/components/Card.tsx`](../../packages/ui/src/components/Card.tsx) — re-exports Mantine `Card` + `Card.Section` with house defaults set in `clementine-theme` (bordered, radius `lg`, shadow `sm`, padding `lg`).
+> **Implementation:** [`packages/ui/src/components/Card.tsx`](../../packages/ui/src/components/Card.tsx). Re-exports Mantine `Card` + `Card.Section` with house defaults set in `clementine-theme` (bordered, radius `lg`, shadow `sm`, padding `lg`).
 
 ## 1. Purpose & Intent
 
-A surface that groups related content into a single, scannable unit — a dashboard tile, a list row's detail, a settings block. The Card is **presentational by default**; it carries no interaction unless you make it one.
+A surface that groups related content into a single, scannable unit. A dashboard tile, a list row's detail, a settings block. The Card is **presentational by default**; it carries no interaction unless you make it one.
 
 **Card must:**
 
-- read as a single visual unit — one border, one radius, one shadow
+- read as a single visual unit. One border, one radius, one shadow
 - use `CardSection` for any region that should bleed to the edges (images, colored headers, footers)
-- get its surface, border, and shadow from `card.*` tokens — never an inline hex
+- get its surface, border, and shadow from `card.*` tokens. Never an inline hex
 - become a real interactive element (`role`, keyboard focus, `:focus-visible` ring) only when the whole card is clickable
 
 ## 2. Required Contract
@@ -74,7 +74,7 @@ A static Card needs **no** ARIA. A Card that is *entirely* clickable must expose
 | Case | Requirement |
 |---|---|
 | Static container | none |
-| Whole card is a link | render root as `<a href>` (Mantine `component="a"`) — do not wrap in a bare `onClick` div |
+| Whole card is a link | render root as `<a href>` (Mantine `component="a"`). Do not wrap in a bare `onClick` div |
 | Whole card is a button | `role="button"`, `tabIndex={0}`, key handler for Enter/Space, visible focus ring via `focus.ring` |
 | Card *contains* actions | leave the root inert; the inner Button/Link own their own semantics |
 
@@ -124,12 +124,12 @@ Driven by Mantine props (defaults in theme): `withBorder` (on), `shadow` (`sm`),
 - Make the *whole* card clickable only when there's a single obvious destination
 
 **Don't:**
-- Wrap a card in a bare `<div onClick>` — that's invisible to keyboards and AT
-- Nest cards more than one level — flatten the hierarchy
-- Inline a shadow or radius — extend `card.*` tokens instead
+- Wrap a card in a bare `<div onClick>`, that's invisible to keyboards and AT
+- Nest cards more than one level. Flatten the hierarchy
+- Inline a shadow or radius. Extend `card.*` tokens instead
 
 ## 6. Agent Notes
 
 1. Every value comes from `card.*` (component tier) → semantic → primitive. Never bind `card.*` straight to a primitive.
-2. If asked for a clickable card, add `role`/`tabIndex`/key handling AND the focus ring — don't ship a mouse-only card.
+2. If asked for a clickable card, add `role`/`tabIndex`/key handling AND the focus ring. Don't ship a mouse-only card.
 3. `CardSection` ignores root padding by design; don't fight it with negative margins.

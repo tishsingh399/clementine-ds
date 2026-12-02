@@ -4,7 +4,7 @@ import { forwardRef } from 'react';
 export interface SearchFieldProps extends TextInputProps {}
 
 /**
- * Clementine SearchField — a TextInput preset for search: `type="search"`, a leading search
+ * Clementine SearchField: a TextInput preset for search: `type="search"`, a leading search
  * affordance, and a clearable value. Pair with typeahead/faceted results. Spec: specs/search-field/index.md
  */
 export const SearchField = forwardRef<HTMLInputElement, SearchFieldProps>(

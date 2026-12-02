@@ -11,7 +11,7 @@ required_aria: [role=group, aria-label, aria-labelledby]
 
 semantic_parts:
   root:    the board (horizontal scroller, role=group, named by aria-label)
-  column:  one stage — a section labelled by its header
+  column:  one stage. A section labelled by its header
   header:  column title, optional icon, count and actions
   count:   item count, or "n / limit" with WIP limit
   card:    one work item inside a column

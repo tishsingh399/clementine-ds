@@ -46,16 +46,16 @@ pages_used_in: [dashboard]
 
 # AGENTIC DOCUMENTATION: SPARKLINE
 
-> **Implementation:** [`packages/ui/src/components/Sparkline.tsx`](../../packages/ui/src/components/Sparkline.tsx) — axis-less inline trend from `@mantine/charts`, sized for table cells and [Stat](../stat/index.md) cards.
+> **Implementation:** [`packages/ui/src/components/Sparkline.tsx`](../../packages/ui/src/components/Sparkline.tsx). Axis-less inline trend from `@mantine/charts`, sized for table cells and [Stat](../stat/index.md) cards.
 
 ## 1. Purpose & Intent
 
-Shape-of-the-trend at a glance — no axes, no labels, no tooltip. If the reader needs values, it's a [Chart](../chart/index.md).
+Shape-of-the-trend at a glance. No axes, no labels, no tooltip. If the reader needs values, it's a [Chart](../chart/index.md).
 
 **Sparkline must:**
-- carry an `aria-label` summarizing the trend ("Revenue up 12% over 30 days") — the SVG alone is invisible to AT
+- carry an `aria-label` summarizing the trend ("Revenue up 12% over 30 days"). The SVG alone is invisible to AT
 - default to `sparkline.stroke`; use `stroke-trend-up`/`stroke-trend-down` ONLY when the up/down judgment is part of the message
-- never exceed ~48px height — taller means you want a Chart
+- never exceed ~48px height. Taller means you want a Chart
 
 ## 2. Agent notes
 

@@ -2,7 +2,7 @@
 component: conversation-thread
 ds_version: clementine-ds@0.1.0 (2026-11-05 verified)
 status: AI-Ready
-last_verified: 2026-11-05
+last_verified: 2026-12-01
 verified_commit: 6685592e
 verified_by: [contract, honesty, token-parity, runtime-tokens, painted-dom]
 
@@ -48,7 +48,7 @@ pages_used_in: [assistant]
 
 > **Implementation:** [`packages/ui/src/components/ai/ConversationThread.tsx`](../../packages/ui/src/components/ai/ConversationThread.tsx).
 
-The scrollable container for a conversation — holds Message turns with consistent spacing and an aria-live log region.
+The scrollable container for a conversation. Holds Message turns with consistent spacing and an aria-live log region.
 
 | Token | Resolves through | Light |
 |---|---|---|

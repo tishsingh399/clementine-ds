@@ -44,9 +44,9 @@ pages_used_in: []
 
 # AGENTIC DOCUMENTATION: CODE
 
-> **Implementation:** [`packages/ui/src/components/Code.tsx`](../../packages/ui/src/components/Code.tsx) — wraps Mantine `Code`.
+> **Implementation:** [`packages/ui/src/components/Code.tsx`](../../packages/ui/src/components/Code.tsx). Wraps Mantine `Code`.
 
-Monospace formatting for code, commands, and literal values — inline or as a block.
+Monospace formatting for code, commands, and literal values. Inline or as a block.
 
 | Token | Resolves through | Light |
 |---|---|---|

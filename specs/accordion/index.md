@@ -11,9 +11,9 @@ category: Component
 required_aria: [aria-expanded, aria-controls, aria-labelledby]
 
 semantic_parts:
-  root:    The Accordion wrapper — owns variant and spacing
+  root:    The Accordion wrapper. Owns variant and spacing
   item:    A single collapsible section
-  control: The header — a native <button> that toggles the panel
+  control: The header. A native <button> that toggles the panel
   chevron: The rotation indicator on the control
   panel:   The collapsible region revealed by the control
   label:   The control's text content
@@ -56,23 +56,23 @@ pages_used_in: [settings, help, onboarding]
 
 # AGENTIC DOCUMENTATION: ACCORDION
 
-> **Implementation:** [`packages/ui/src/components/Accordion.tsx`](../../packages/ui/src/components/Accordion.tsx) — re-exports Mantine `Accordion` and its `Item` / `Control` / `Panel` parts. House default variant is `separated`.
+> **Implementation:** [`packages/ui/src/components/Accordion.tsx`](../../packages/ui/src/components/Accordion.tsx). Re-exports Mantine `Accordion` and its `Item` / `Control` / `Panel` parts. House default variant is `separated`.
 
 ## 1. Purpose & Intent
 
-Progressive disclosure for a stack of independent sections — FAQs, grouped settings, long forms. Lets users scan headers and open only what they need.
+Progressive disclosure for a stack of independent sections. FAQs, grouped settings, long forms. Lets users scan headers and open only what they need.
 
 **Accordion must:**
 
 - render each control as a native `<button>` exposing `aria-expanded`
 - link each control to its panel via `aria-controls`, and the panel back via `aria-labelledby`
 - be operable by keyboard: Enter/Space toggles, Tab moves between controls
-- communicate open/closed with the chevron rotation AND the revealed panel — never chevron color alone
+- communicate open/closed with the chevron rotation AND the revealed panel. Never chevron color alone
 - allow single-open (default) or `multiple` open sections, never silently both
 
 ## 2. Required Contract
 
-### 2.1 Required ARIA (Mantine wires these — keep them)
+### 2.1 Required ARIA (Mantine wires these. Keep them)
 
 | Attribute | Where | Value |
 |---|---|---|
@@ -107,7 +107,7 @@ Progressive disclosure for a stack of independent sections — FAQs, grouped set
 | panel text | default | `accordion.fg.content` → `{text.secondary}` | `#65635e` |
 | chevron | default | `accordion.fg.chevron` → `{text.secondary}` | `#65635e` |
 | control | focus | `accordion.border-focus` → `{focus.ring}` | `#e86800` |
-| corners | — | `accordion.radius` → `{radius.md}` | `6px` |
+| corners | None | `accordion.radius` → `{radius.md}` | `6px` |
 
 ## 3. Interaction States
 
@@ -131,12 +131,12 @@ Progressive disclosure for a stack of independent sections — FAQs, grouped set
 - Use `multiple` for independent settings groups
 
 **Don't:**
-- Put an accordion inside an accordion — flatten or use Tabs
+- Put an accordion inside an accordion. Flatten or use Tabs
 - Hide critical, always-needed content behind a collapsed panel
-- Animate the chevron only — the panel reveal is the real signal
+- Animate the chevron only: the panel reveal is the real signal
 
 ## 6. Agent Notes
 
-1. Don't replace the control `<button>` with a `<div onClick>` — you'll lose `aria-expanded` and keyboard support.
+1. Don't replace the control `<button>` with a `<div onClick>`. You'll lose `aria-expanded` and keyboard support.
 2. Story names map to `interaction_states` / variants; add one per new variant.
 3. All paint is `accordion.*` → semantic → primitive. No inline hex.

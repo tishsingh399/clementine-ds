@@ -17,7 +17,7 @@ export interface FacetedFilterProps {
 }
 
 /**
- * Enterprise · FacetedFilter — grouped, checkable facets (with counts) for narrowing a
+ * Enterprise · FacetedFilter: grouped, checkable facets (with counts) for narrowing a
  * result set. Tokens: faceted-filter.* . Spec: specs/faceted-filter/index.md
  */
 export const FacetedFilter = forwardRef<HTMLDivElement, FacetedFilterProps>(({ groups, selected = [], onChange }, ref) => (

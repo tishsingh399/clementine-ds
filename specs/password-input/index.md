@@ -49,7 +49,7 @@ pages_used_in: []
 
 # AGENTIC DOCUMENTATION: PASSWORDINPUT
 
-> **Implementation:** [`packages/ui/src/components/PasswordInput.tsx`](../../packages/ui/src/components/PasswordInput.tsx) — wraps Mantine `PasswordInput`.
+> **Implementation:** [`packages/ui/src/components/PasswordInput.tsx`](../../packages/ui/src/components/PasswordInput.tsx). Wraps Mantine `PasswordInput`.
 
 A masked text input with a visibility toggle, for passwords and secrets.
 

@@ -1,10 +1,10 @@
 # Pattern · Cost & latency transparency
 
-> Tray 3 · **Agentic pattern.** Surfaces token usage, cost, and elapsed time — especially where usage is billable and audited.
+> Tray 3 · **Agentic pattern.** Surfaces token usage, cost, and elapsed time. Especially where usage is billable and audited.
 
 ## Problem it solves
 
-Surfaces token usage, cost, and elapsed time — especially where usage is billable and audited.
+Surfaces token usage, cost, and elapsed time. Especially where usage is billable and audited.
 
 ## Approach
 

@@ -43,7 +43,7 @@ pages_used_in: []
 
 # AGENTIC DOCUMENTATION: SPOILER
 
-> **Implementation:** [`packages/ui/src/components/Spoiler.tsx`](../../packages/ui/src/components/Spoiler.tsx) — wraps Mantine `Spoiler`.
+> **Implementation:** [`packages/ui/src/components/Spoiler.tsx`](../../packages/ui/src/components/Spoiler.tsx). Wraps Mantine `Spoiler`.
 
 Truncate long content to a max height with a show-more/less toggle.
 

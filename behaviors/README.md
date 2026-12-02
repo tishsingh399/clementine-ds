@@ -19,11 +19,11 @@
 
 Don't show a blank pause. The order of reveal communicates that the system is working:
 
-1. **< 100ms** — no indicator (feels instant).
-2. **100ms–1s** — caret / typing affordance (`StreamingText`).
-3. **tool call** — `ToolCallCard status="running"` with the tool name (tells the user *what* it's doing).
-4. **long thinking** — `ReasoningTrace streaming` (collapsed by default).
-5. **always** — a reachable **Stop** (`useInterruptible`).
+1. **< 100ms**: no indicator (feels instant).
+2. **100ms–1s**: caret / typing affordance (`StreamingText`).
+3. **tool call**: `ToolCallCard status="running"` with the tool name (tells the user *what* it's doing).
+4. **long thinking**: `ReasoningTrace streaming` (collapsed by default).
+5. **always**: a reachable **Stop** (`useInterruptible`).
 
 ## Hooks (in `@clementine-ds/ui`)
 
@@ -42,4 +42,4 @@ behavior spec points at an existing hook file, exported hook, result type, state
 contract, and reset/guard story.
 
 ## Reduced motion
-Every "becoming" animation (caret, shimmer, slide) must degrade under `prefers-reduced-motion: reduce` — cross-fade or go static. Built into `StreamingText`, `Skeleton`, `Drawer`.
+Every "becoming" animation (caret, shimmer, slide) must degrade under `prefers-reduced-motion: reduce`, cross-fade or go static. Built into `StreamingText`, `Skeleton`, `Drawer`.

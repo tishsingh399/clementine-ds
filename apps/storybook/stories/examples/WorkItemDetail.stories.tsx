@@ -5,7 +5,7 @@ import {
   DescriptionList, Tabs, TabsList, TabsTab, TabsPanel, CommentThread, ActivityFeed, DateInput,
 } from '@clementine-ds/ui';
 
-// Worked example — docs/worked-examples/work-item-detail.md (pattern: issue tracker work item view)
+// Worked example: docs/worked-examples/work-item-detail.md (pattern: issue tracker work item view)
 function WorkItemDetailScreen() {
   const [status, setStatus] = useState<string | null>('In progress');
   const [priority, setPriority] = useState<string | null>('High');

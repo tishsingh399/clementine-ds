@@ -6,7 +6,7 @@ import {
   TabsTab, TabsPanel, Divider, formatDuration, type TraceSpan, type TimeRange,
 } from '@clementine-ds/ui';
 
-// Worked example — docs/worked-examples/trace-explorer.md (pattern: LLM tracing tools)
+// Worked example: docs/worked-examples/trace-explorer.md (pattern: LLM tracing tools)
 const trace: TraceSpan[] = [
   {
     id: 'run', name: 'answer_question', type: 'agent', start: 0, duration: 4120,

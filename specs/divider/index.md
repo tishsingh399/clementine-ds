@@ -44,7 +44,7 @@ pages_used_in: []
 
 # AGENTIC DOCUMENTATION: DIVIDER
 
-> **Implementation:** [`packages/ui/src/components/Divider.tsx`](../../packages/ui/src/components/Divider.tsx) — wraps Mantine `Divider`.
+> **Implementation:** [`packages/ui/src/components/Divider.tsx`](../../packages/ui/src/components/Divider.tsx). Wraps Mantine `Divider`.
 
 A thin rule that separates content groups, optionally with a centered or aligned label.
 

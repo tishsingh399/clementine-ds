@@ -16,7 +16,7 @@ These ran against [`silships/figma-cli`](https://github.com/silships/figma-cli) 
 
 | Script | What |
 |---|---|
-| [`push-clementine.mjs`](./push-clementine.mjs) | Builds 3 variable collections — Primitives (Value mode), Semantic (Light + Dark modes), Components (Value mode). Resolves the DTCG `$value` references through the cascade and uses Figma's `VARIABLE_ALIAS` so component tokens stay bound to semantic, semantic stays bound to primitives. |
+| [`push-clementine.mjs`](./push-clementine.mjs) | Builds 3 variable collections. Primitives (Value mode), Semantic (Light + Dark modes), Components (Value mode). Resolves the DTCG `$value` references through the cascade and uses Figma's `VARIABLE_ALIAS` so component tokens stay bound to semantic, semantic stays bound to primitives. |
 | [`build-canvas.mjs`](./build-canvas.mjs) | Renders the token overview board: hero header + 5 primitive color rows + grouped semantic swatches + per-component swatch grids. |
 | [`build-components.mjs`](./build-components.mjs) | Renders the components board: 5 button variants (including focused with the orange `button/border/focus` ring), 8 badge intents, checkbox/radio/switch states, text input / select / textarea with focus + error states, tabs + modal. Every paint bound to a `Clementine · Components` variable. |
 | [`build-spec.mjs`](./build-spec.mjs) | Renders the spec board: dark-mode YAML frontmatter card + live Button preview + validator-output card with all 5 checks green. |

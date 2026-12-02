@@ -11,7 +11,7 @@ required_aria: [role=group, aria-label]
 
 semantic_parts:
   root:        monospace container, named by aria-label
-  node:        an object or array — a native <details> disclosure
+  node:        an object or array. A native <details> disclosure
   key:         property name
   string:      string value (quoted)
   number:      number value

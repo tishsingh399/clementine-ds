@@ -4,7 +4,7 @@
 
 ## Overview
 
-Pick one of a small set of mutually-exclusive options — a compact, styled radio group.
+Pick one of a small set of mutually-exclusive options. A compact, styled radio group.
 
 Status: `AI-Ready`. Token contract closed at 5 component-tier tokens.
 
@@ -73,4 +73,4 @@ import { SegmentedControl } from '@clementine-ds/ui';
 ## Related
 
 - [The 3-tier cascade](../tokens/the-cascade-rule.md)
-- [AGENTS.md — agentic contract](../../../AGENTS.md)
+- [AGENTS.md: agentic contract](../../../AGENTS.md)

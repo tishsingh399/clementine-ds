@@ -4,7 +4,7 @@
 
 ## Overview
 
-A compact, toggleable selection — filter chips and multi-choice pickers. Distinct from Badge (read-only status).
+A compact, toggleable selection. Filter chips and multi-choice pickers. Distinct from Badge (read-only status).
 
 Status: `AI-Ready`. Token contract closed at 7 component-tier tokens.
 
@@ -38,7 +38,7 @@ Status: `AI-Ready`. Token contract closed at 7 component-tier tokens.
 ### Don't
 - Use chips for status (that is Badge)
 - Rely on color alone for selected
-- Overflow a row with 20 chips — group or filter
+- Overflow a row with 20 chips. Group or filter
 
 ## Accessibility
 
@@ -75,4 +75,4 @@ import { Chip } from '@clementine-ds/ui';
 ## Related
 
 - [The 3-tier cascade](../tokens/the-cascade-rule.md)
-- [AGENTS.md — agentic contract](../../../AGENTS.md)
+- [AGENTS.md: agentic contract](../../../AGENTS.md)

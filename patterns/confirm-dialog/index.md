@@ -57,7 +57,7 @@ Required:
 
 Not required:
 - The action is reversible within the session (toggle, undo-able edit)
-- The action is reversible within seconds via a Toast Undo (the modern pattern — prefer this)
+- The action is reversible within seconds via a Toast Undo (the modern pattern. Prefer this)
 
 ## 2. Anatomy
 
@@ -73,7 +73,7 @@ Not required:
 
 ## 3. Copy rules
 
-The hardest part of this pattern isn't the structure — it's the writing. Three rules:
+The hardest part of this pattern isn't the structure. It's the writing. Three rules:
 
 ### 3.1 Title is a question or a verb phrase, not a statement
 
@@ -136,14 +136,14 @@ For very high-stakes actions (delete a workspace, transfer ownership), add a `Ch
 - Name the consequence in the confirm button so screen reader users hear it
 
 **Don't**
-- Use ConfirmDialog as a router (`Are you sure you want to continue to settings?`) — that's friction, not safety
+- Use ConfirmDialog as a router (`Are you sure you want to continue to settings?`), that's friction, not safety
 - Use destructive paint for non-destructive actions (no red Submit buttons)
 - Hide the consequence in the body and put `Confirm` in the button. The button must name the act.
 
 ## 7. Agent notes
 
 When generating a confirm flow:
-1. Determine: is the action irreversible? If no, **don't generate a ConfirmDialog** — use Toast Undo instead.
+1. Determine: is the action irreversible? If no, **don't generate a ConfirmDialog**. Use Toast Undo instead.
 2. Write copy in this order: confirm button → title → body. (The button is the most important; users skip the body.)
 3. Pair with destructive variant when the action removes data.
 4. Default focus to Cancel.

@@ -1,4 +1,4 @@
-// Wave J Figma sync — pushes the 7 dependency-gated components into the
+// Wave J Figma sync: pushes the 7 dependency-gated components into the
 // canonical Clementine DS file (w4JB0MOEIzOtSKx5Y3YSQR):
 //
 //   Phase 1  inspect: locate the three Clementine variable collections
@@ -49,14 +49,14 @@ async function exec(code) {
 
 // ── Phase 1+2: add missing component variables, aliased through the cascade ──
 const varsScript = `(async () => {
-  if (figma.root.children.length < 9) return 'ABORT: wrong file (' + figma.root.children.length + ' pages) — open FigCli in the 9+-page Clementine DS file';
+  if (figma.root.children.length < 9) return 'ABORT: wrong file (' + figma.root.children.length + ' pages). Open FigCli in the 9+-page Clementine DS file';
   const tokens = ${JSON.stringify(flat)};
   const cols = await figma.variables.getLocalVariableCollectionsAsync();
   const primCol = cols.find(c => /primitives/i.test(c.name));
   const semCol  = cols.find(c => /semantic/i.test(c.name));
   const compCol = cols.find(c => /components/i.test(c.name));
   if (!primCol || !semCol || !compCol) {
-    return 'MISSING COLLECTIONS — found: ' + cols.map(c => c.name).join(' | ');
+    return 'MISSING COLLECTIONS. Found: ' + cols.map(c => c.name).join(' | ');
   }
   const all = await figma.variables.getLocalVariablesAsync();
   const byCol = (col) => Object.fromEntries(all.filter(v => v.variableCollectionId === col.id).map(v => [v.name, v]));
@@ -101,7 +101,7 @@ const varsScript = `(async () => {
 // ── Phase 3: render the 7 components on a new page ──────────────────────────
 const renderScript = `(async () => {
   if (figma.root.children.length < 9) return 'ABORT: wrong file (' + figma.root.children.length + ' pages)';
-  // Remove stray wave pages left by earlier crashed runs — load only those pages
+  // Remove stray wave pages left by earlier crashed runs. Load only those pages
   for (const p of [...figma.root.children]) {
     if (p.name === 'Dates · Charts · Toast · Carousel' && figma.root.children.length > 1) {
       if (figma.currentPage === p) await figma.setCurrentPageAsync(figma.root.children.find(x => x !== p));
@@ -154,7 +154,7 @@ const renderScript = `(async () => {
   const page = figma.createPage();
   page.name = 'Dates · Charts · Toast · Carousel';
   await figma.setCurrentPageAsync(page);
-  const board = frame('Wave J — board', { layout: 'HORIZONTAL', p: 56, gap: 32 });
+  const board = frame('Wave J. Board', { layout: 'HORIZONTAL', p: 56, gap: 32 });
   board.fills = [{ type: 'SOLID', color: { r: 0.98, g: 0.98, b: 0.97 } }];
   board.layoutWrap = 'WRAP';
   board.counterAxisSizingMode = 'AUTO';
@@ -163,7 +163,7 @@ const renderScript = `(async () => {
   const label = text('Clementine · Dates, Charts, Toast & Carousel (Wave J)', { weight: 'Semi Bold', size: 20 });
   label.x = 0; label.y = -56; page.appendChild(label);
 
-  // DatePicker — mini month
+  // DatePicker: mini month
   const dp = card('DatePicker');
   const dpPanel = frame('panel', { layout: 'VERTICAL', p: 12, gap: 8, fill: 'date-picker/bg', stroke: 'date-picker/day-today-border', sw: 0, r: 8 });
   dpPanel.strokes = [];
@@ -230,7 +230,7 @@ const renderScript = `(async () => {
   };
   to.appendChild(mkToast('Changes saved', 'toast/icon-success'));
   to.appendChild(mkToast('Could not connect', 'toast/icon-error'));
-  to.appendChild(mkToast('Deleted 3 items — Undo', 'toast/icon-info'));
+  to.appendChild(mkToast('Deleted 3 items. Undo', 'toast/icon-info'));
   board.appendChild(to);
 
   // Chart
@@ -245,7 +245,7 @@ const renderScript = `(async () => {
     plot.appendChild(bar);
   });
   ch.appendChild(plot);
-  ch.appendChild(text('5-series palette · grid · axis · tooltip — one contract for Area/Line/Bar', { size: 10, v: 'chart/axis-fg' }));
+  ch.appendChild(text('5-series palette · grid · axis · tooltip. One contract for Area/Line/Bar', { size: 10, v: 'chart/axis-fg' }));
   board.appendChild(ch);
 
   // Sparkline
@@ -292,7 +292,7 @@ const renderScript = `(async () => {
 })()`;
 
 console.log(`tokens to sync: ${flat.length}`);
-console.log('— phase 1+2: variables —');
+console.log('. Phase 1+2: variables, ');
 console.log(await exec(varsScript));
-console.log('— phase 3: render —');
+console.log('. Phase 3: render, ');
 console.log(await exec(renderScript));

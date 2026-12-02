@@ -45,14 +45,23 @@ if (process.argv.includes('--check')) {
   try {
     mergeBase = git('merge-base', base, 'HEAD');
   } catch {
-    console.error(`✗ spec freshness: no merge-base with ${base} — fetch it (CI checkout needs fetch-depth: 0) or set SPEC_BASE_REF`);
+    console.error(`✗ spec freshness: no merge-base with ${base}. Fetch it (CI checkout needs fetch-depth: 0) or set SPEC_BASE_REF`);
     process.exit(1);
   }
   const changed = [
     ...git('diff', '--name-only', mergeBase).split('\n'),
     ...git('ls-files', '--others', '--exclude-standard').split('\n'),
   ].filter(Boolean);
-  const touches = (p) => changed.filter((f) => f === p || f.startsWith(`${p}/`));
+  // A change made only of comments (or token $description text) can't change behaviour, so it
+  // doesn't put a spec out of date. Any other changed line does.
+  const NON_BEHAVIOURAL = /^\s*(\/\/|\/\*|\*|\*\/|\{\s*\/\*|"\$?description"\s*:)/;
+  const behaviourChanged = (file) => {
+    let diff;
+    try { diff = git('diff', '-U0', mergeBase, '--', file); } catch { return true; }
+    if (!diff) return true; // untracked: new code
+    return diff.split('\n').some((l) => /^[+-](?![+-]{2})/.test(l) && l.slice(1).trim() !== '' && !NON_BEHAVIOURAL.test(l.slice(1)));
+  };
+  const touches = (p) => changed.filter((f) => (f === p || f.startsWith(`${p}/`)) && behaviourChanged(f));
 
   const errors = [];
   for (const spec of specs) {
@@ -61,7 +70,7 @@ if (process.argv.includes('--check')) {
     let before;
     try { before = String(meta(git('show', `${mergeBase}:${spec.file}`)).last_verified); } catch { continue; } // new spec
     if (before === spec.lastVerified) {
-      errors.push(`${spec.name}: ${touched.join(', ')} changed but last_verified is still ${before} — re-verify the spec and bump it`);
+      errors.push(`${spec.name}: ${touched.join(', ')} changed but last_verified is still ${before}. Re-verify the spec and bump it`);
     }
   }
   if (errors.length) {
@@ -84,7 +93,7 @@ for (const spec of specs) {
   for (const c of commits) byCommit.set(c, [...(byCommit.get(c) ?? []), spec.name]);
 }
 
-console.log(`Spec review queue — ${queue.length} of ${specs.length} AI-Ready spec(s) have code changes after last_verified\n`);
+console.log(`Spec review queue. ${queue.length} of ${specs.length} AI-Ready spec(s) have code changes after last_verified\n`);
 console.log('Commits touching the most specs (review once, then re-date every spec it lists):');
 for (const [commit, names] of [...byCommit].sort((a, b) => b[1].length - a[1].length).slice(0, 15)) {
   console.log(`  ${String(names.length).padStart(3)} specs  ${commit}`);

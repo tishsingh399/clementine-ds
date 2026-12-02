@@ -48,7 +48,7 @@ used_in: [login, signup, settings, profile-edit, password-reset]
 
 # PATTERN: FORM-FIELD
 
-> The atomic unit of every form in Clementine. Pairs a label, a control, optional helper text, and an error slot — with proper ARIA wiring and consistent spacing.
+> The atomic unit of every form in Clementine. Pairs a label, a control, optional helper text, and an error slot. With proper ARIA wiring and consistent spacing.
 
 ## 1. When to use
 
@@ -79,7 +79,7 @@ Vertical stack. `spacing.sm` (8px) between Label and Control. `spacing.md` (16px
 | `<Helper>` | `id` | referenced by `aria-describedby` |
 | `<Error>` | `id` | referenced by `aria-describedby` |
 
-The `aria-describedby` must include **both** Helper and Error ids (space-separated) when both are present. Many agents emit only one — the validator catches this.
+The `aria-describedby` must include **both** Helper and Error ids (space-separated) when both are present. Many agents emit only one. The validator catches this.
 
 ## 4. Visual states
 
@@ -95,7 +95,7 @@ The `aria-describedby` must include **both** Helper and Error ids (space-separat
 
 **Do**
 - Always include a `<Label>`. Visible by default; `aria-label` is a last resort for icon-only contexts (which don't exist in forms).
-- Mark required fields. Either `*` asterisk or "(required)" — be consistent within a form.
+- Mark required fields. Either `*` asterisk or "(required)". Be consistent within a form.
 - Pair every required field with client-side validation. Server errors flow into the same Error slot.
 
 **Don't**
@@ -110,11 +110,11 @@ Before generating a form, the agent must:
 2. Generate a stable `id` for each Control
 3. Wire `htmlFor` ↔ `id` ↔ `aria-describedby` deterministically
 4. Decide if Helper, Error, or both are needed up front (changes the `aria-describedby` value)
-5. Reference only the 5 tokens in `token_contract` — never invent layout values
+5. Reference only the 5 tokens in `token_contract`. Never invent layout values
 
 ## 7. Related
 
-- [Action Bar](../action-bar/index.md) — sits at the bottom of forms
-- [Confirm Dialog](../confirm-dialog/index.md) — destructive submit confirmations
+- [Action Bar](../action-bar/index.md): sits at the bottom of forms
+- [Confirm Dialog](../confirm-dialog/index.md): destructive submit confirmations
 - [TextInput spec](../../specs/text-input/index.md)
 - [Checkbox spec](../../specs/checkbox/index.md)

@@ -10,7 +10,7 @@ category: Component
 required_aria: [alt]
 
 semantic_parts:
-  root:           The circular container — owns size, radius, background
+  root:           The circular container. Owns size, radius, background
   image:          The user/entity photo when a src is provided
   placeholder:    Initials or fallback icon when no image
   group:          AvatarGroup wrapper that overlaps members
@@ -51,18 +51,18 @@ pages_used_in: [dashboard, list-view, profile]
 
 # AGENTIC DOCUMENTATION: AVATAR
 
-> **Implementation:** [`packages/ui/src/components/Avatar.tsx`](../../packages/ui/src/components/Avatar.tsx) — re-exports Mantine `Avatar` + `Avatar.Group`.
+> **Implementation:** [`packages/ui/src/components/Avatar.tsx`](../../packages/ui/src/components/Avatar.tsx). Re-exports Mantine `Avatar` + `Avatar.Group`.
 
 ## 1. Purpose & Intent
 
-A compact, recognizable stand-in for a person or entity — a photo, initials, or a fallback icon. Used in headers, tables, comment threads, and presence stacks.
+A compact, recognizable stand-in for a person or entity. A photo, initials, or a fallback icon. Used in headers, tables, comment threads, and presence stacks.
 
 **Avatar must:**
 
-- always carry a text alternative — `alt` for image avatars, an accessible `name` (initials) otherwise
+- always carry a text alternative. `alt` for image avatars, an accessible `name` (initials) otherwise
 - degrade gracefully: image → initials → neutral placeholder, never a broken-image icon
 - stay circular by default (`avatar.radius` = full); square only for brand/asset logos
-- never encode meaning in color alone — color is decorative, the name/initials carry identity
+- never encode meaning in color alone. Color is decorative, the name/initials carry identity
 
 ## 2. Required Contract
 
@@ -70,7 +70,7 @@ A compact, recognizable stand-in for a person or entity — a photo, initials, o
 
 | Case | Requirement |
 |---|---|
-| Image avatar | `alt` describing the person ("Tina Singh") — not "avatar" or "" |
+| Image avatar | `alt` describing the person ("Tina Singh"), not "avatar" or "" |
 | Initials avatar | `name` prop (Mantine derives initials + an accessible label) |
 | Decorative only (name shown adjacent) | `alt=""` so AT skips the duplicate |
 | Interactive (links to profile) | the wrapping link/button owns `aria-label` + focus |
@@ -112,12 +112,12 @@ A compact, recognizable stand-in for a person or entity — a photo, initials, o
 **Do:**
 - Provide a meaningful `alt` / `name` every time
 - Use `AvatarGroup` with a `+N` overflow rather than 12 raw avatars
-- Pair with a visible name in dense UIs — the avatar supplements, doesn't replace
+- Pair with a visible name in dense UIs. The avatar supplements, doesn't replace
 
 **Don't:**
-- Use `alt="avatar"` or `alt="user photo"` — describe the person
-- Convey status with avatar color alone — add a badge or label
-- Stretch non-square images — let the component crop to the circle
+- Use `alt="avatar"` or `alt="user photo"`. Describe the person
+- Convey status with avatar color alone. Add a badge or label
+- Stretch non-square images: let the component crop to the circle
 
 ## 6. Agent Notes
 

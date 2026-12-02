@@ -3,7 +3,7 @@ import { Popover as MantinePopover } from '@mantine/core';
 export type { PopoverProps } from '@mantine/core';
 
 /**
- * Clementine Popover — a floating panel anchored to a trigger, for rich content
+ * Clementine Popover: a floating panel anchored to a trigger, for rich content
  * (forms, details) that a Tooltip can't hold. Compose `Popover` > `PopoverTarget` +
  * `PopoverDropdown`. Manages focus + Escape. Spec: specs/popover/index.md
  */

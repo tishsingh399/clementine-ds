@@ -53,15 +53,15 @@ pages_used_in: [list-view, dashboard]
 
 # AGENTIC DOCUMENTATION: DRAWER
 
-> **Implementation:** [`packages/ui/src/components/Drawer.tsx`](../../packages/ui/src/components/Drawer.tsx) — wraps Mantine `Drawer`. House default position is `right`.
+> **Implementation:** [`packages/ui/src/components/Drawer.tsx`](../../packages/ui/src/components/Drawer.tsx). Wraps Mantine `Drawer`. House default position is `right`.
 
 ## 1. Purpose & Intent
 
-A panel that slides in from a screen edge for a secondary task — filters, record details, create/edit — while keeping the page behind it. Prefer a Drawer over a Modal when the task is *contextual* to that page.
+A panel that slides in from a screen edge for a secondary task (filters, record details, create/edit) while keeping the page behind it. Prefer a Drawer over a Modal when the task is *contextual* to that page.
 
 **Drawer must:** trap focus while open · close on Escape and overlay click · restore focus to the trigger on close · label itself via `aria-labelledby` (the title) · give the close button an `aria-label`.
 
-## 2. Required ARIA (Mantine wires these — keep them)
+## 2. Required ARIA (Mantine wires these. Keep them)
 
 | Attribute | Where | Value |
 |---|---|---|

@@ -10,7 +10,7 @@ export interface ProgressCircleProps {
 }
 
 /**
- * Clementine ProgressCircle — A circular determinate progress indicator with a center label.
+ * Clementine ProgressCircle: A circular determinate progress indicator with a center label.
  * Tokens: progress-circle.* . Spec: specs/progress-circle/index.md
  */
 export const ProgressCircle = forwardRef<HTMLDivElement, ProgressCircleProps>(

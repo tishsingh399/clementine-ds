@@ -1,10 +1,10 @@
 # Pattern · Graceful degradation / fallback
 
-> Tray 3 · **Agentic pattern.** When the model is down or degraded, route to a cached, simpler, or manual path — never a dead end.
+> Tray 3 · **Agentic pattern.** When the model is down or degraded, route to a cached, simpler, or manual path. Never a dead end.
 
 ## Problem it solves
 
-When the model is down or degraded, route to a cached, simpler, or manual path — never a dead end.
+When the model is down or degraded, route to a cached, simpler, or manual path. Never a dead end.
 
 ## Approach
 

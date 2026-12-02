@@ -14,7 +14,7 @@ const SEV: Record<MaintenanceSeverity, { bg: string; fg: string }> = {
 };
 
 /**
- * Enterprise · MaintenanceBanner — a full-width system banner for maintenance / degraded /
+ * Enterprise · MaintenanceBanner: a full-width system banner for maintenance / degraded /
  * down states. Severity carried by color + an icon + text, never color alone.
  * Tokens: maintenance-banner.* . Spec: specs/maintenance-banner/index.md
  */

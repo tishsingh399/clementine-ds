@@ -7,9 +7,9 @@ Patterns are **compositions of components** that solve recurring UX problems. Th
 | | Component | Pattern |
 |---|---|---|
 | What it is | A single UI element | A composition of 2+ components |
-| Owns tokens | Yes (`<component>.json` in `packages/tokens/src/components/`) | No — inherits from its children |
+| Owns tokens | Yes (`<component>.json` in `packages/tokens/src/components/`) | No. Inherits from its children |
 | Has a spec | Yes (`specs/<name>/`) | Yes (`patterns/<name>/index.md`) |
-| Validator runs | `agentic-spec validate specs/*` | `agentic-spec validate patterns/*` (future — same shape) |
+| Validator runs | `agentic-spec validate specs/*` | `agentic-spec validate patterns/*` (future. Same shape) |
 | Storybook location | `apps/storybook/stories/<Name>.stories.tsx` | `apps/storybook/stories/patterns/<Name>.stories.tsx` |
 
 ## Currently shipped
@@ -28,7 +28,7 @@ Patterns are **compositions of components** that solve recurring UX problems. Th
 | `empty-state` | Heading + Body + ActionBar | What to show when a list is empty |
 | `page-header` | Heading + Badge + ActionBar + Breadcrumb | Top-of-page layout |
 | `filter-bar` | TextInput + Select + Button + Badge | Sits above tables |
-| `nav-shell` | (TBD — needs Sidebar component) | App-wide chrome |
+| `nav-shell` | (TBD. Needs Sidebar component) | App-wide chrome |
 
 ## The pattern composition rule
 

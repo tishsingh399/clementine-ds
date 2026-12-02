@@ -33,7 +33,7 @@ Status: `AI-Ready`. Token contract closed at 4 component-tier tokens.
 ### Do
 - Move focus into the dropdown; close on Escape + outside click
 - Anchor near the trigger; flip when space is tight
-- Keep content scoped — escalate big content to a Modal/Drawer
+- Keep content scoped: escalate big content to a Modal/Drawer
 
 ### Don't
 - Put critical-only info inside (it is dismissible)
@@ -72,4 +72,4 @@ import { Popover } from '@clementine-ds/ui';
 ## Related
 
 - [The 3-tier cascade](../tokens/the-cascade-rule.md)
-- [AGENTS.md — agentic contract](../../../AGENTS.md)
+- [AGENTS.md: agentic contract](../../../AGENTS.md)

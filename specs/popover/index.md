@@ -47,7 +47,7 @@ pages_used_in: []
 
 # AGENTIC DOCUMENTATION: POPOVER
 
-> **Implementation:** [`packages/ui/src/components/Popover.tsx`](../../packages/ui/src/components/Popover.tsx) — wraps Mantine `Popover`.
+> **Implementation:** [`packages/ui/src/components/Popover.tsx`](../../packages/ui/src/components/Popover.tsx). Wraps Mantine `Popover`.
 
 A floating panel anchored to a trigger, for rich content a Tooltip cannot hold (mini-forms, details, pickers).
 
@@ -58,5 +58,5 @@ A floating panel anchored to a trigger, for rich content a Tooltip cannot hold (
 | `popover.shadow` | `{shadow.lg}` | `0 8px 24px rgba(0,0,0,0.16)` |
 | `popover.radius` | `{radius.md}` | `6px` |
 
-**Do:** Move focus into the dropdown; close on Escape + outside click; Anchor near the trigger; flip when space is tight; Keep content scoped — escalate big content to a Modal/Drawer.
+**Do:** Move focus into the dropdown; close on Escape + outside click; Anchor near the trigger; flip when space is tight; Keep content scoped. Escalate big content to a Modal/Drawer.
 **Don't:** Put critical-only info inside (it is dismissible); Nest popovers; Trap the user with no close path.

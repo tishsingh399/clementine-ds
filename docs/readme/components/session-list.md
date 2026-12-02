@@ -4,7 +4,7 @@
 
 ## Overview
 
-Past conversations — searchable and resumable, with the active one marked.
+Past conversations. Searchable and resumable, with the active one marked.
 
 Status: `AI-Ready` · Tray 4 (AI surface). Token contract closed at 3 component-tier tokens.
 
@@ -64,4 +64,4 @@ import { SessionList } from '@clementine-ds/ui';
 
 - [Behavior & state model](../../../behaviors/README.md)
 - [Content & language](../../../content/README.md)
-- [AGENTS.md — agentic contract](../../../AGENTS.md)
+- [AGENTS.md: agentic contract](../../../AGENTS.md)

@@ -5,7 +5,7 @@
  * Makes the self-reported `checks:` keys and `last_verified` mechanically
  * verifiable, instead of trusting whatever the spec author typed.
  *
- * F4 — for each spec where a check is `true`, prove it against the code:
+ * F4: for each spec where a check is `true`, prove it against the code:
  *   - aria_correct        every `required_aria` attribute appears in the React source
  *   - tokens_valid        every `token_contract` entry exists as a leaf in the
  *                         component-tier token file (the runtime source of truth)
@@ -13,11 +13,11 @@
  *                         ms/s duration that isn't coming through a CSS var
  *   - states_complete     the referenced Storybook file exists and exports stories
  *
- * F5 — staleness: an `AI-Ready` spec older than `warnDays` is flagged for
+ * F5: staleness: an `AI-Ready` spec older than `warnDays` is flagged for
  *   demotion; older than `failDays` is a hard error.
  *
  * Mode (from .agenticspec.config.json or --strict):
- *   warn   → report findings, exit 0 (default — one release cycle to clean up)
+ *   warn   → report findings, exit 0 (default. One release cycle to clean up)
  *   strict → any honesty mismatch or staleness hard-fail exits 1
  *
  * Usage: node scripts/check-spec-honesty.mjs [--strict]
@@ -89,15 +89,15 @@ for (const file of specs) {
   const rp = reactPath(fm);
   const src = rp && existsSync(join(root, rp)) ? readFileSync(join(root, rp), 'utf8') : '';
 
-  // aria_correct — source-grep is only meaningful for components that own their
+  // aria_correct, source-grep is only meaningful for components that own their
   // accessibility tree. Anything backed by Mantine (`@mantine/core`) delegates
   // role/aria to Mantine and the consumer, so the rendered DOM is the only
-  // honest place to verify it — that's covered by the Storybook a11y (axe)
+  // honest place to verify it, that's covered by the Storybook a11y (axe)
   // addon at runtime, not by grepping the wrapper. We therefore only grep
   // purely-custom components (no Mantine import), and only for real ARIA tokens.
   if (checkVal(fm, 'aria_correct') && src) {
     // Any @mantine/* package (core, dates, notifications, charts, carousel)
-    // owns its accessibility tree — ARIA is verified in the rendered DOM by the
+    // owns its accessibility tree. ARIA is verified in the rendered DOM by the
     // Storybook axe addon, not by grepping the wrapper source.
     const mantineBacked = /from '@mantine\//.test(src);
     if (!mantineBacked) {
@@ -113,7 +113,7 @@ for (const file of specs) {
     if (missing.length) warnings.push(`${name}: tokens_valid=true but contract token(s) not in component JSON: ${missing.slice(0, 4).join(', ')}${missing.length > 4 ? '…' : ''}`);
   }
 
-  // no_invented_styles — scan only real style contexts (style={{…}} objects and
+  // no_invented_styles, scan only real style contexts (style={{…}} objects and
   // inline <style> CSS), after stripping comments. This avoids false positives
   // on display copy ("Thought for 1.2s") and comments ("200ms open delay").
   if (checkVal(fm, 'no_invented_styles') && src) {
@@ -135,16 +135,16 @@ for (const file of specs) {
     if (sp && !existsSync(join(root, sp))) warnings.push(`${name}: states_complete=true but no story file at ${sp}`);
   }
 
-  // F5 — staleness
+  // F5: staleness
   const lv = field(fm, 'last_verified');
   if (status === 'AI-Ready' && lv) {
     const ageDays = (now - Date.parse(lv)) / 86_400_000;
-    if (ageDays > failDays) errors.push(`${name}: AI-Ready but last_verified ${lv} is ${Math.round(ageDays)}d old (> ${failDays}) — must re-verify or demote`);
-    else if (ageDays > warnDays) warnings.push(`${name}: AI-Ready but last_verified ${lv} is ${Math.round(ageDays)}d old (> ${warnDays}) — demote suggested`);
+    if (ageDays > failDays) errors.push(`${name}: AI-Ready but last_verified ${lv} is ${Math.round(ageDays)}d old (> ${failDays}). Must re-verify or demote`);
+    else if (ageDays > warnDays) warnings.push(`${name}: AI-Ready but last_verified ${lv} is ${Math.round(ageDays)}d old (> ${warnDays}). Demote suggested`);
   }
 }
 
-console.log(`Checked ${specs.length} specs — ${errors.length} error(s), ${warnings.length} warning(s) [mode: ${strict ? 'strict' : 'warn'}]\n`);
+console.log(`Checked ${specs.length} specs. ${errors.length} error(s), ${warnings.length} warning(s) [mode: ${strict ? 'strict' : 'warn'}]\n`);
 for (const e of errors) console.error('  ✗ ' + e);
 for (const w of warnings) console.warn('  ⚠︎ ' + w);
 

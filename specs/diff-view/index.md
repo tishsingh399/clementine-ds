@@ -50,7 +50,7 @@ pages_used_in: [assistant]
 
 > **Implementation:** [`packages/ui/src/components/ai/DiffView.tsx`](../../packages/ui/src/components/ai/DiffView.tsx).
 
-A proposed change shown as added/removed lines with accept/reject — pairs with an agent suggesting an edit.
+A proposed change shown as added/removed lines with accept/reject. Pairs with an agent suggesting an edit.
 
 | Token | Resolves through | Light |
 |---|---|---|

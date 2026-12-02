@@ -103,8 +103,8 @@ Three-button max. Primary always last.
 ## 5. Do / Don't
 
 **Do**
-- Match button sizes within an ActionBar (all `md` or all `sm` — never mixed)
-- Use `outline` for Cancel, NOT `subtle` — outline is the canonical secondary
+- Match button sizes within an ActionBar (all `md` or all `sm`. Never mixed)
+- Use `outline` for Cancel, NOT `subtle`. Outline is the canonical secondary
 - Show keyboard hints in a Tooltip on hover for primary actions (e.g. `⌘+Enter` for Submit)
 
 **Don't**
@@ -118,7 +118,7 @@ When generating an ActionBar:
 1. Count the buttons. >3 = restructure (move overflow into a Menu).
 2. Identify the primary action. Exactly one. Last in the row (LTR).
 3. If destructive coexists with primary, add a spacer between them.
-4. Use Button's `intent="primary"`, `intent="destructive"`, `variant="outline"` — never custom paints.
+4. Use Button's `intent="primary"`, `intent="destructive"`, `variant="outline"`. Never custom paints.
 
 ## 7. Related
 

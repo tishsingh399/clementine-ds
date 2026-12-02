@@ -18,7 +18,7 @@
 //
 // Why the v1 API: it is what the readme-docs CLI uses, it is stable, and
 // the docs are public (https://docs.readme.com/main/reference). For larger
-// pushes, swap to the bidirectional sync (rdme docs:sync) — this script
+// pushes, swap to the bidirectional sync (rdme docs:sync). This script
 // is meant as a "I want to ship one repo without a separate CLI" path.
 
 import { readFile, readdir, stat } from 'node:fs/promises';
@@ -139,7 +139,7 @@ async function upsertDoc(catId, doc) {
 
 async function main() {
   console.log(`Reading from ${relative(process.cwd(), DOCS_ROOT)}`);
-  if (dryRun) console.log('(dry run — no writes)\n');
+  if (dryRun) console.log('(dry run. No writes)\n');
   const docs = await readDocs();
   console.log(`Found ${docs.length} docs across ${new Set(docs.map((d) => d.category)).size} categories.\n`);
 

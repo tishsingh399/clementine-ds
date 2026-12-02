@@ -1,10 +1,10 @@
 # Pattern · Mixed-initiative / autonomy spectrum
 
-> Tray 3 · **Agentic pattern.** Lets the user dial how much the agent does alone — Suggest → Ask → Act — instead of a fixed level of autonomy.
+> Tray 3 · **Agentic pattern.** Lets the user dial how much the agent does alone, Suggest → Ask → Act, instead of a fixed level of autonomy.
 
 ## Problem it solves
 
-Lets the user dial how much the agent does alone — Suggest → Ask → Act — instead of a fixed level of autonomy.
+Lets the user dial how much the agent does alone, Suggest → Ask → Act, instead of a fixed level of autonomy.
 
 ## Approach
 

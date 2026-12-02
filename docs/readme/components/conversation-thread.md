@@ -4,7 +4,7 @@
 
 ## Overview
 
-The scrollable container for a conversation — holds Message turns with consistent spacing and an aria-live log region.
+The scrollable container for a conversation. Holds Message turns with consistent spacing and an aria-live log region.
 
 Status: `AI-Ready` · Tray 4 (AI surface). Token contract closed at 2 component-tier tokens.
 
@@ -62,4 +62,4 @@ import { ConversationThread } from '@clementine-ds/ui';
 
 - [Behavior & state model](../../../behaviors/README.md)
 - [Content & language](../../../content/README.md)
-- [AGENTS.md — agentic contract](../../../AGENTS.md)
+- [AGENTS.md: agentic contract](../../../AGENTS.md)

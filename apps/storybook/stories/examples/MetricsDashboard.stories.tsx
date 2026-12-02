@@ -6,7 +6,7 @@ import {
   TableTbody, TableTr, TableTh, TableTd, StatusDot, type TimeRange,
 } from '@clementine-ds/ui';
 
-// Worked example — docs/worked-examples/metrics-dashboard.md (pattern: observability dashboards)
+// Worked example: docs/worked-examples/metrics-dashboard.md (pattern: observability dashboards)
 const cpu = ['09:00', '09:10', '09:20', '09:30', '09:40', '09:50'].map((t, i) => ({ t, 'api-1': 32 + i * 4, 'api-2': 28 + ((i * 7) % 15) }));
 const series = [{ name: 'api-1', color: 'blue.6' }, { name: 'api-2', color: 'green.6' }];
 

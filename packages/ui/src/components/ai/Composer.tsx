@@ -9,14 +9,14 @@ export interface ComposerProps {
   /** Fires on the stop button while `busy`. */
   onStop?: () => void;
   placeholder?: string;
-  /** Generating/streaming — swaps Send for Stop and blocks Enter-submit. */
+  /** Generating/streaming: swaps Send for Stop and blocks Enter-submit. */
   busy?: boolean;
   disabled?: boolean;
   maxRows?: number;
 }
 
 /**
- * Clementine Composer — the prompt input for an AI surface.
+ * Clementine Composer: the prompt input for an AI surface.
  *
  * Autosizing textarea + a Send affordance that becomes Stop while `busy`. Enter submits,
  * Shift+Enter inserts a newline. Tokens: composer.* . See specs/composer/index.md.

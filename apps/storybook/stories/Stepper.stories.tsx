@@ -17,7 +17,7 @@ const meta: Meta<typeof Stepper> = {
         <Text size="sm" mt="sm">Step 3 content</Text>
       </StepperStep>
       <StepperCompleted>
-        <Text size="sm" mt="sm">All steps complete — access granted.</Text>
+        <Text size="sm" mt="sm">All steps complete. Access granted.</Text>
       </StepperCompleted>
     </Stepper>
   ),

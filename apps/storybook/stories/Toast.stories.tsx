@@ -6,7 +6,7 @@ function ToastDemo() {
   return (
     <Group>
       <Button onClick={() => toast.success('Changes saved')}>Success</Button>
-      <Button color="red" onClick={() => toast.error('Could not connect — retrying')}>Error</Button>
+      <Button color="red" onClick={() => toast.error('Couldn\'t connect. Trying again…')}>Error</Button>
       <Button color="orange" variant="outline" onClick={() => toast.warning('Session expires in 5 minutes')}>Warning</Button>
       <Button variant="outline" onClick={() => toast.info('A new version is available')}>Info</Button>
       <Button variant="subtle" onClick={() => toast.undo('Deleted 3 items', { title: 'Undo available' })}>Undo pattern</Button>

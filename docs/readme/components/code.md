@@ -4,7 +4,7 @@
 
 ## Overview
 
-Monospace formatting for code, commands, and literal values — inline or as a block.
+Monospace formatting for code, commands, and literal values. Inline or as a block.
 
 Status: `AI-Ready`. Token contract closed at 3 component-tier tokens.
 
@@ -65,4 +65,4 @@ Run <Code>pnpm install</Code>
 ## Related
 
 - [The 3-tier cascade](../tokens/the-cascade-rule.md)
-- [AGENTS.md — agentic contract](../../../AGENTS.md)
+- [AGENTS.md: agentic contract](../../../AGENTS.md)

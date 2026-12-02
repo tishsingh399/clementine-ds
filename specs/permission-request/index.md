@@ -51,7 +51,7 @@ pages_used_in: [assistant]
 
 > **Implementation:** [`packages/ui/src/components/ai/PermissionRequest.tsx`](../../packages/ui/src/components/ai/PermissionRequest.tsx).
 
-A least-privilege access request — "Agent wants to do X (scope Y)" → Allow / Deny. Central to privileged-access contexts.
+A least-privilege access request. "Agent wants to do X (scope Y)" → Allow / Deny. Central to privileged-access contexts.
 
 | Token | Resolves through | Light |
 |---|---|---|

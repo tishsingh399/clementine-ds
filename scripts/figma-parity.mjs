@@ -148,7 +148,7 @@ function report(expected, result) {
   console.log(`\nFigma parity: ${expected.length} expected · ${result.live} live in ${COLLECTION}`);
   console.log(`  missing in Figma (code has, Figma lacks): ${missing.length}`);
   console.log(`  value differs    (same name, other value): ${mismatched.length}`);
-  console.log(`  extra in Figma   (Figma has, code lacks): ${extra.length}  — reported, not failed`);
+  console.log(`  extra in Figma   (Figma has, code lacks): ${extra.length}. Reported, not failed`);
   if (missingModes.length) console.log(`  ✗ the collection has no ${missingModes.join(' / ')} mode`);
   for (const n of missing.slice(0, 20)) console.log(`    + ${n}`);
   for (const m of mismatched.slice(0, 30)) console.log(`    ≠ ${m.name} [${m.mode}]  code ${m.want} · Figma ${m.got}`);
@@ -205,7 +205,7 @@ function selftest() {
     if (good) ok++;
     console.log(`  ${good ? '✓' : '✗'} ${label}`);
   }
-  console.log(`\n  ${ok === cases.length ? 'GATE PASS' : 'GATE FAIL'} — ${ok}/${cases.length}\n`);
+  console.log(`\n  ${ok === cases.length ? 'GATE PASS' : 'GATE FAIL'}. ${ok}/${cases.length}\n`);
   process.exit(ok === cases.length ? 0 : 1);
 }
 

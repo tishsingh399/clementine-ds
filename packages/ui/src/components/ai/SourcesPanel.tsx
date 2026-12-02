@@ -14,7 +14,7 @@ export interface SourcesPanelProps {
 }
 
 /**
- * Tray 4 · AI — the provenance list behind a cited answer. Pairs with inline CitationChip
+ * Tray 4 · AI: the provenance list behind a cited answer. Pairs with inline CitationChip
  * [n] markers. Tokens: sources.* . Spec: specs/sources-panel/index.md
  */
 export const SourcesPanel = forwardRef<HTMLDivElement, SourcesPanelProps>(

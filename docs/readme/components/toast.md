@@ -4,7 +4,7 @@
 
 ## Overview
 
-Transient, non-blocking status messages fired imperatively: `toast.success('Saved')`. The `<Notifications />` outlet mounts once inside ClementineDSProvider — never mount a second one.
+Transient, non-blocking status messages fired imperatively: `toast.success('Saved')`. The `<Notifications />` outlet mounts once inside ClementineDSProvider. Never mount a second one.
 
 Status: `AI-Ready`. Token contract closed at 9 component-tier tokens. Dependency-gated: `@mantine/notifications`.
 
@@ -14,7 +14,7 @@ Status: `AI-Ready`. Token contract closed at 9 component-tier tokens. Dependency
 import { toast } from '@clementine-ds/ui';
 
 toast.success('Changes saved');
-toast.error('Could not connect — retrying');          // 8s, role=alert
+toast.error('Could not connect. Retrying');          // 8s, role=alert
 toast.undo('Deleted 3 items', { title: 'Undo available' }); // 10s, reversibility pattern
 ```
 
@@ -28,8 +28,8 @@ toast.undo('Deleted 3 items', { title: 'Undo available' }); // 10s, reversibilit
 
 ## Don't
 
-- Put a required decision in a toast — it disappears. Use ConfirmDialog.
-- Color the toast background per intent — intent lives in the icon tokens; backgrounds stay neutral so stacks don't become a rainbow.
+- Put a required decision in a toast. It disappears. Use ConfirmDialog.
+- Color the toast background per intent. Intent lives in the icon tokens; backgrounds stay neutral so stacks don't become a rainbow.
 
 ## Related
 

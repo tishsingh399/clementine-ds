@@ -6,7 +6,7 @@ export interface ConversationThreadProps {
 }
 
 /**
- * Tray 4 · AI — the scrollable container for a conversation: holds Message turns with
+ * Tray 4 · AI: the scrollable container for a conversation: holds Message turns with
  * consistent spacing. Tokens: thread.* . Spec: specs/conversation-thread/index.md
  */
 export const ConversationThread = forwardRef<HTMLDivElement, ConversationThreadProps>(({ children }, ref) => (

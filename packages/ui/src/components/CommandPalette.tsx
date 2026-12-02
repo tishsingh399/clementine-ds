@@ -9,7 +9,7 @@ export interface CommandItem {
   group?: string;
   /** Extra words that should match the query but aren't shown. */
   keywords?: string[];
-  /** Shown as a keyboard hint, e.g. "G I". Display only — the palette does not bind it. */
+  /** Shown as a keyboard hint, e.g. "G I". Display only. The palette does not bind it. */
   shortcut?: string;
   leftSection?: React.ReactNode;
   onSelect: () => void;
@@ -33,7 +33,7 @@ export function filterCommands(items: CommandItem[], query: string): CommandItem
 }
 
 /**
- * Clementine CommandPalette — a ⌘K launcher: a search box over a grouped list of
+ * Clementine CommandPalette: a ⌘K launcher: a search box over a grouped list of
  * actions. Combobox + listbox with aria-activedescendant, so focus stays in the
  * input while arrows move the highlight. Mantine Modal owns the focus trap and Esc.
  * Tokens: command-palette.* . Spec: specs/command-palette/index.md

@@ -4,7 +4,7 @@
 
 ## Overview
 
-Inline contextual feedback — info, success, warning, error — communicated with color AND an icon, never color alone.
+Inline contextual feedback (info, success, warning, error) communicated with color AND an icon, never color alone.
 
 Status: `AI-Ready`. Token contract closed at 15 component-tier tokens. Full contract, parts, ARIA, and interaction states are in the [spec](https://github.com/tishsingh399/clementine-ds/blob/main/specs/alert/index.md).
 
@@ -38,6 +38,6 @@ import { Alert } from '@clementine-ds/ui';
 
 ## Related
 
-- [Spec — full anatomy, ARIA, states](https://github.com/tishsingh399/clementine-ds/blob/main/specs/alert/index.md)
+- [Spec: full anatomy, ARIA, states](https://github.com/tishsingh399/clementine-ds/blob/main/specs/alert/index.md)
 - [The 3-tier cascade](../tokens/the-cascade-rule.md)
-- [AGENTS.md — agentic contract](../../../AGENTS.md)
+- [AGENTS.md: agentic contract](../../../AGENTS.md)

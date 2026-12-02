@@ -4,19 +4,19 @@
 
 ## Overview
 
-Inline calendar for choosing a single date, a range, or multiple dates. Always visible — for a form-field entry point use DateInput.
+Inline calendar for choosing a single date, a range, or multiple dates. Always visible. For a form-field entry point use DateInput.
 
 Status: `AI-Ready`. Token contract closed at 11 component-tier tokens. Dependency-gated: `@mantine/dates`.
 
 ## When to use
 
-- Booking flows, report ranges, scheduling — seeing the month grid helps the choice
+- Booking flows, report ranges, scheduling. Seeing the month grid helps the choice
 - Range selection (`type="range"`) and multi-select (`type="multiple"`)
 
 ## When not to use
 
-- A date the user can type faster (birthdate) — use DateInput
-- Display-only month view — use Calendar
+- A date the user can type faster (birthdate). Use DateInput
+- Display-only month view: use Calendar
 
 ## Accessibility
 
