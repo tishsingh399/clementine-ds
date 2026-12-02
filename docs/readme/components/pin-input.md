@@ -4,7 +4,7 @@
 
 ## Overview
 
-A segmented input for short codes — OTP / MFA / verification PINs.
+A segmented input for short codes. OTP / MFA / verification PINs.
 
 Status: `AI-Ready`. Token contract closed at 5 component-tier tokens.
 
@@ -69,4 +69,4 @@ import { PinInput } from '@clementine-ds/ui';
 ## Related
 
 - [The 3-tier cascade](../tokens/the-cascade-rule.md)
-- [AGENTS.md — agentic contract](../../../AGENTS.md)
+- [AGENTS.md: agentic contract](../../../AGENTS.md)

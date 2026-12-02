@@ -182,7 +182,7 @@ const script = `(async () => {
     wrap.appendChild(circle);
     if (selected) {
       const dot = mkCircle(8, { fill: comp('radio/dot/checked') });
-      // Position over the circle? Auto layout makes this hard. Skip — show state in label.
+      // Position over the circle? Auto layout makes this hard. Skip, show state in label.
       // Actually we'd need to position absolutely; use a containing frame.
     }
     wrap.appendChild(mkText(selected ? 'Selected' : 'Option', { size: 14, colorVar: comp('radio/fg/label') }));

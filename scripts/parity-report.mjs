@@ -7,7 +7,7 @@
  * the way through component → semantic → primitive to a concrete value. The
  * fraction that does is the spec's parity coverage.
  *
- * This is the runnable, no-browser layer of parity — it proves the *contract*
+ * This is the runnable, no-browser layer of parity. It proves the *contract*
  * is internally honest (every declared token is real and resolvable). The
  * painted-DOM layer (Playwright `getComputedStyle` per interaction_state) is
  * the next step and is documented in fixes/04-p3; this report is the gate that
@@ -44,7 +44,7 @@ const components = JSON.parse(readFileSync(join(root, 'packages/tokens/src/compo
 const lookup = (tree, path) => path.split('.').reduce((acc, k) => (acc == null ? acc : acc[k]), tree);
 function resolves(value, sem = semantic) {
   const m = /^\{(.+)\}$/.exec(value);
-  if (!m) return true; // literal — a concrete value
+  if (!m) return true; // literal. A concrete value
   const node = lookup(sem, m[1]) ?? lookup(primitives, m[1]);
   if (!node || typeof node.$value !== 'string') return false;
   return resolves(node.$value, {}); // later hops: primitives only
@@ -146,8 +146,8 @@ if (updateBaseline) {
   );
 }
 
-console.log(`parity: avg ${report.summary.averageParity}% across ${report.summary.count} specs — ${report.summary.belowThreshold} below ${threshold}%`);
-for (const d of demote) console.warn(`  ⚠︎ ${d.name}: ${d.parity}% (AI-Ready) — missing ${d.failed.slice(0, 3).join(', ')}${d.failed.length > 3 ? '…' : ''}`);
+console.log(`parity: avg ${report.summary.averageParity}% across ${report.summary.count} specs. ${report.summary.belowThreshold} below ${threshold}%`);
+for (const d of demote) console.warn(`  ⚠︎ ${d.name}: ${d.parity}% (AI-Ready). Missing ${d.failed.slice(0, 3).join(', ')}${d.failed.length > 3 ? '…' : ''}`);
 for (const d of baselineRegressions) console.warn(`  ⚠︎ ${d.name}: ${d.parity}% below committed baseline ${d.baseline}%`);
 if (baselineMissing) console.error(`  ✕ missing governance/parity-baseline.json; run node scripts/parity-report.mjs --update-baseline from a healthy tree`);
 console.log(`→ apps/observatory/parity-report.json`);

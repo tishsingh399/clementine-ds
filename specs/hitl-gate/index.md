@@ -66,4 +66,4 @@ A human-in-the-loop checkpoint that pauses an agent before a consequential actio
 | approve | `hitl.approve-bg` → `{action.primary}` | `#305eb7` |
 | approve (destructive) | `hitl.approve-destructive-bg` → `{action.destructive}` | `#c1332f` |
 
-**Do** require a gate for destructive/irreversible actions; show what will happen. **Don't** rely on color alone for "destructive" — set `destructive` AND use the verb ("Revoke").
+**Do** require a gate for destructive/irreversible actions; show what will happen. **Don't** rely on color alone for "destructive". Set `destructive` AND use the verb ("Revoke").

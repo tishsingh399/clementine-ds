@@ -9,7 +9,7 @@ export interface FeedbackControlProps {
 }
 
 /**
- * Tray 8 · Feedback — thumbs up/down on an AI response; the first link in the eval loop
+ * Tray 8 · Feedback: thumbs up/down on an AI response; the first link in the eval loop
  * (thumbs → telemetry → eval sets → iterate).
  *
  * Toggleable, exposes `aria-pressed`. Tokens: feedback-control.* .

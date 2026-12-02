@@ -6,7 +6,7 @@ AI involvement is **always disclosed**. Never let a user mistake generated conte
 |---|---|---|
 | Generated content marker | "AI-generated" | `DisclosureBadge` |
 | Assisted (human in loop) | "AI-assisted" | `DisclosureBadge label="AI-assisted"` |
-| May be wrong | "AI can make mistakes — verify important info." | footer line under `Composer` |
+| May be wrong | "AI can make mistakes. Verify important info." | footer line under `Composer` |
 | Sourced claim | inline `[n]` linking to source | `CitationChip` |
 | Action on your behalf | "I'll do X. Approve first?" | `HITLGate` |
 

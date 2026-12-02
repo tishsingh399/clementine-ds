@@ -55,7 +55,7 @@ pages_used_in: [settings, list-view]
 
 # AGENTIC DOCUMENTATION: AUTOCOMPLETE
 
-> **Implementation:** [`packages/ui/src/components/Autocomplete.tsx`](../../packages/ui/src/components/Autocomplete.tsx) — wraps Mantine `Autocomplete` (combobox pattern, free text allowed).
+> **Implementation:** [`packages/ui/src/components/Autocomplete.tsx`](../../packages/ui/src/components/Autocomplete.tsx). Wraps Mantine `Autocomplete` (combobox pattern, free text allowed).
 
 ## 1. Purpose & Intent
 
@@ -74,7 +74,7 @@ A text input that suggests matching options as you type but still allows free te
 | placeholder | default | `autocomplete.placeholder` → `{text.tertiary}` | `#6e6b65` |
 | listbox fill | open | `autocomplete.popover-bg` → `{surface.elevated}` | `#ffffff` |
 | option | hover/active | `autocomplete.option-bg-hover` → `{surface.subtle}` | `#efeeec` |
-| corners | — | `autocomplete.radius` → `{radius.md}` | `6px` |
+| corners | None | `autocomplete.radius` → `{radius.md}` | `6px` |
 
 ## 3. States
 `default` · `focus` (ring) · `typing` (filtering) · `open` (listbox shown) · `disabled` · `error` (message + red border).

@@ -10,10 +10,10 @@ category: Component
 required_aria: [aria-haspopup, aria-expanded, role]
 
 semantic_parts:
-  root:     The Menu controller — owns open state and positioning
+  root:     The Menu controller. Owns open state and positioning
   target:   The trigger element (button) that opens the dropdown
-  dropdown: The floating surface — role="menu"
-  item:     An action — role="menuitem"
+  dropdown: The floating surface. Role="menu"
+  item:     An action. Role="menuitem"
   label:    A non-interactive group heading inside the dropdown
   divider:  A separator between item groups
 
@@ -56,11 +56,11 @@ pages_used_in: [dashboard, list-view, settings]
 
 # AGENTIC DOCUMENTATION: MENU
 
-> **Implementation:** [`packages/ui/src/components/Menu.tsx`](../../packages/ui/src/components/Menu.tsx) — re-exports Mantine `Menu` and its `Target` / `Dropdown` / `Item` / `Label` / `Divider` parts.
+> **Implementation:** [`packages/ui/src/components/Menu.tsx`](../../packages/ui/src/components/Menu.tsx). Re-exports Mantine `Menu` and its `Target` / `Dropdown` / `Item` / `Label` / `Divider` parts.
 
 ## 1. Purpose & Intent
 
-A dropdown list of **actions** triggered by a control — row actions, an overflow "⋯" menu, an account menu. For *selecting a value*, use Select; Menu is for *doing things*.
+A dropdown list of **actions** triggered by a control. Row actions, an overflow "⋯" menu, an account menu. For *selecting a value*, use Select; Menu is for *doing things*.
 
 **Menu must:**
 
@@ -72,14 +72,14 @@ A dropdown list of **actions** triggered by a control — row actions, an overfl
 
 ## 2. Required Contract
 
-### 2.1 Required ARIA (Mantine wires these — keep them)
+### 2.1 Required ARIA (Mantine wires these. Keep them)
 
 | Attribute | Where | Value |
 |---|---|---|
 | `aria-haspopup` | target | `"menu"` |
 | `aria-expanded` | target | `true` / `false` |
-| `role="menu"` | dropdown | — |
-| `role="menuitem"` | item | — |
+| `role="menu"` | dropdown | None |
+| `role="menuitem"` | item | None |
 | `aria-disabled` | item | when disabled |
 
 ### 2.2 Required structure
@@ -101,7 +101,7 @@ A dropdown list of **actions** triggered by a control — row actions, an overfl
 | dropdown fill | default | `menu.bg` → `{surface.elevated}` | `#ffffff` |
 | dropdown border | default | `menu.border` → `{border.default}` | `#d5d3d0` |
 | dropdown elevation | default | `menu.shadow` → `{shadow.lg}` | `0 8px 24px rgba(0,0,0,0.16)` |
-| corners | — | `menu.radius` → `{radius.md}` | `6px` |
+| corners | None | `menu.radius` → `{radius.md}` | `6px` |
 | item text | default | `menu.item.fg` → `{text.primary}` | `#2a2926` |
 | destructive item | default | `menu.item.fg-danger` → `{feedback.error}` | `#c1332f` |
 | item | hover/focus | `menu.item.bg-hover` → `{surface.subtle}` | `#efeeec` |
@@ -112,7 +112,7 @@ A dropdown list of **actions** triggered by a control — row actions, an overfl
 
 | State | Visual change | Token |
 |---|---|---|
-| closed | dropdown hidden, trigger `aria-expanded="false"` | — |
+| closed | dropdown hidden, trigger `aria-expanded="false"` | None |
 | open | dropdown elevated over content | `menu.bg`, `menu.shadow` |
 | item-hover | item fill shifts | `menu.item.bg-hover` |
 | item-focus | same fill via keyboard roving focus | `menu.item.bg-hover` |
@@ -132,12 +132,12 @@ A dropdown list of **actions** triggered by a control — row actions, an overfl
 - Put destructive actions last, visually separated, in danger color
 
 **Don't:**
-- Put form fields or inputs inside a menu — that's a Popover
-- Rely on red alone for destructive — pair color with the verb ("Revoke", "Delete")
+- Put form fields or inputs inside a menu, that's a Popover
+- Rely on red alone for destructive. Pair color with the verb ("Revoke", "Delete")
 - Nest menus more than one level deep
 
 ## 6. Agent Notes
 
-1. Keep Mantine's `role="menu"` / `role="menuitem"` wiring — don't paint menu roles onto plain divs.
+1. Keep Mantine's `role="menu"` / `role="menuitem"` wiring. Don't paint menu roles onto plain divs.
 2. Destructive item = `color="red"` (token `menu.item.fg-danger`) AND explicit wording.
 3. Story names map to states; add `Opened` / position variants as needed. All paint is `menu.*` → semantic → primitive.

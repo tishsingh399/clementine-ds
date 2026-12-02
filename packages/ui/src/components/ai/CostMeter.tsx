@@ -8,7 +8,7 @@ export interface CostMeterProps {
 }
 
 /**
- * Tray 4 · AI — usage transparency for a run: tokens, estimated cost, and elapsed latency.
+ * Tray 4 · AI: usage transparency for a run: tokens, estimated cost, and elapsed latency.
  * Enterprise-critical (usage is billable + audited). Tokens: cost-meter.* .
  * Spec: specs/cost-meter/index.md
  */

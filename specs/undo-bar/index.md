@@ -49,7 +49,7 @@ pages_used_in: [assistant]
 
 > **Implementation:** [`packages/ui/src/components/ai/UndoBar.tsx`](../../packages/ui/src/components/ai/UndoBar.tsx).
 
-A transient bar confirming an agent action and offering to reverse it — reversibility as a core safety affordance.
+A transient bar confirming an agent action and offering to reverse it. Reversibility as a core safety affordance.
 
 | Token | Resolves through | Light |
 |---|---|---|

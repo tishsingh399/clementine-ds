@@ -2,7 +2,7 @@
 component: message
 ds_version: clementine-ds@0.1.0 (2026-11-05 verified)
 status: AI-Ready
-last_verified: 2026-11-05
+last_verified: 2026-12-01
 verified_commit: 6685592e
 verified_by: [contract, honesty, token-parity, runtime-tokens, painted-dom]
 
@@ -64,6 +64,6 @@ A single turn in a chat thread. User turns align right on `action.primary`; assi
 | bubble | user | `message.user.bg` / `.fg` | `#2563eb` / `#ffffff` |
 | bubble | assistant | `message.assistant.bg` / `.fg` | `#f3f3f0` / `#1a1a18` |
 | bubble | system | `message.system.bg` / `.fg` | `#fafaf8` / `#6b6b66` |
-| meta | — | `message.meta` | `#6e6b65` |
+| meta | None | `message.meta` | `#6e6b65` |
 
-**Do** keep each message one role/one author. **Don't** carry status by color alone — pair with the meta line ("Failed to send").
+**Do** keep each message one role/one author. **Don't** carry status by color alone. Pair with the meta line ("Failed to send").

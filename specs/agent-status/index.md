@@ -51,7 +51,7 @@ pages_used_in: [assistant]
 
 > **Implementation:** [`packages/ui/src/components/ai/AgentStatus.tsx`](../../packages/ui/src/components/ai/AgentStatus.tsx).
 
-The agent's current state — idle / thinking / calling tool / waiting on you / done / error / refused — shown with an indicator AND text.
+The agent's current state, idle / thinking / calling tool / waiting on you / done / error / refused, shown with an indicator AND text.
 
 | Token | Resolves through | Light |
 |---|---|---|

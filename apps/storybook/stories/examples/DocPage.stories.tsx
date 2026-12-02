@@ -4,7 +4,7 @@ import {
   Table, TableThead, TableTbody, TableTr, TableTh, TableTd, CommentThread, Button, List,
 } from '@clementine-ds/ui';
 
-// Worked example — docs/worked-examples/doc-page.md (pattern: team wiki pages)
+// Worked example: docs/worked-examples/doc-page.md (pattern: team wiki pages)
 const pages = [
   { value: 'eng', label: 'Engineering', children: [
     { value: 'runbooks', label: 'Runbooks', children: [{ value: 'keys', label: 'Rotating API keys' }, { value: 'oncall', label: 'On-call handover' }] },

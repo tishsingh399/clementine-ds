@@ -51,7 +51,7 @@ pages_used_in: [assistant]
 
 > **Implementation:** [`packages/ui/src/components/ai/MemoryPanel.tsx`](../../packages/ui/src/components/ai/MemoryPanel.tsx).
 
-The persistent facts an agent holds about the user/context — viewable and deletable (user control over memory).
+The persistent facts an agent holds about the user/context. Viewable and deletable (user control over memory).
 
 | Token | Resolves through | Light |
 |---|---|---|

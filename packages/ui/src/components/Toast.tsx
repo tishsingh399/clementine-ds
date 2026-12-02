@@ -5,7 +5,7 @@ export type ToastOptions = Omit<NotificationData, 'message'> & {
 };
 
 /**
- * Clementine Toast — transient, non-blocking status messages.
+ * Clementine Toast: transient, non-blocking status messages.
  * The outlet (`<Notifications />`) is mounted once inside ClementineDSProvider;
  * fire toasts from anywhere with these helpers. Spec: specs/toast/index.md
  *

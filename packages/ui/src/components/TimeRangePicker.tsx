@@ -2,7 +2,7 @@ import { Popover, Button, TextInput, UnstyledButton, Group, Stack, Text } from '
 import { useState } from 'react';
 
 export interface TimeRange {
-  /** Relative ("now-6h") or absolute ("2026-10-17 09:00") — the picker passes strings through; the app parses them. */
+  /** Relative ("now-6h") or absolute ("2026-10-17 09:00"). The picker passes strings through; the app parses them. */
   from: string;
   to: string;
 }
@@ -31,7 +31,7 @@ export const DEFAULT_QUICK_RANGES: QuickRange[] = [
 const same = (a: TimeRange, b: TimeRange) => a.from === b.from && a.to === b.to;
 
 /**
- * Clementine TimeRangePicker — the "Last 6 hours ▾" control on dashboards, log and
+ * Clementine TimeRangePicker: the "Last 6 hours ▾" control on dashboards, log and
  * trace explorers. A trigger opens quick ranges plus an absolute From/To form.
  * Tokens: time-range-picker.* . Spec: specs/time-range-picker/index.md
  */

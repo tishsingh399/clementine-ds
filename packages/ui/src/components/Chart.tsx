@@ -11,7 +11,7 @@ import {
 export type { AreaChartProps, LineChartProps, BarChartProps };
 
 /**
- * recharts 3 keeps `data` in an Immer store, which deep-freezes it — so the
+ * recharts 3 keeps `data` in an Immer store, which deep-freezes it, so the
  * caller's own array (and every row in it) would become read-only after the
  * first render. Hand recharts a copy instead.
  */
@@ -20,10 +20,10 @@ function useOwnCopy<T extends object>(data: T[]): T[] {
 }
 
 /**
- * Clementine Chart family — Area / Line / Bar over the shared series palette.
+ * Clementine Chart family: Area / Line / Bar over the shared series palette.
  * One spec (specs/chart/index.md) covers all three: same axes, grid, tooltip
  * and series tokens; only the mark geometry differs.
- * Series colors come from chart.series-1..5 (semantic-bound) — pass them via
+ * Series colors come from chart.series-1..5 (semantic-bound). Pass them via
  * the `series` prop, e.g. { name: 'Revenue', color: 'blue.6' }.
  */
 export const AreaChart = forwardRef<HTMLDivElement, AreaChartProps>(({ data, ...props }, ref) => (

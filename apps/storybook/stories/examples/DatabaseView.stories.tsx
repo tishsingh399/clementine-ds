@@ -5,7 +5,7 @@ import {
   TableTh, TableTd, Badge, Avatar, Checkbox, KanbanBoard, KanbanColumn, Card, Drawer, DescriptionList, Select,
 } from '@clementine-ds/ui';
 
-// Worked example — docs/worked-examples/database-view.md (pattern: docs + database workspaces)
+// Worked example: docs/worked-examples/database-view.md (pattern: docs + database workspaces)
 interface Row { id: string; title: string; status: string; owner: string; tags: string[]; shipped: boolean }
 const rows: Row[] = [
   { id: '1', title: 'Command palette', status: 'Shipped', owner: 'AL', tags: ['UI'], shipped: true },

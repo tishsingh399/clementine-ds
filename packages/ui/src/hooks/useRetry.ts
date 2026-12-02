@@ -10,7 +10,7 @@ export interface UseRetryResult {
 }
 
 /**
- * Tray 5 · Behavior — retry an async operation with a bounded attempt count.
+ * Tray 5 · Behavior: retry an async operation with a bounded attempt count.
  *
  * Surfaces `attempt`/`pending`/`error` so a surface can show "Retrying (2/3)…" and a
  * final error state. Caller adds any backoff.

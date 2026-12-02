@@ -3,7 +3,7 @@ import { Pagination as MantinePagination } from '@mantine/core';
 export type { PaginationProps } from '@mantine/core';
 
 /**
- * Clementine Pagination — page navigation for long, chunked result sets.
+ * Clementine Pagination: page navigation for long, chunked result sets.
  *
  * Renders a `navigation` landmark with accessible page-button labels and an
  * `aria-current="page"` marker on the active page (Mantine wires these). Pair with

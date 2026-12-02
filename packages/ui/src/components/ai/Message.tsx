@@ -5,7 +5,7 @@ export type MessageRole = 'user' | 'assistant' | 'system';
 export type MessageStatus = 'sending' | 'streaming' | 'complete' | 'error';
 
 export interface MessageProps {
-  /** Who authored the message — drives alignment, fill, and avatar. */
+  /** Who authored the message: drives alignment, fill, and avatar. */
   role: MessageRole;
   children: React.ReactNode;
   authorName?: string;
@@ -20,7 +20,7 @@ const roleStyle: Record<MessageRole, { bg: string; fg: string }> = {
 };
 
 /**
- * Clementine Message — a single turn in a chat thread (user / assistant / system).
+ * Clementine Message: a single turn in a chat thread (user / assistant / system).
  *
  * Tokens: message.* . User turns align right on `action.primary`; assistant/system align
  * left on a subtle surface. `status="streaming"` sets `aria-busy` for assistive tech.

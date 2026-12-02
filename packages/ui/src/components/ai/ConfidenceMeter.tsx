@@ -16,7 +16,7 @@ const LEVELS: Record<ConfidenceLevel, { fill: string; filled: number; text: stri
 };
 
 /**
- * Tray 4 · AI — communicates how confident the model is in an answer, with bars AND a label
+ * Tray 4 · AI: communicates how confident the model is in an answer, with bars AND a label
  * (never color alone). Tokens: confidence.* . Spec: specs/confidence-meter/index.md
  */
 export const ConfidenceMeter = forwardRef<HTMLDivElement, ConfidenceMeterProps>(

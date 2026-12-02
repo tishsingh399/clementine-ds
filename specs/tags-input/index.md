@@ -51,9 +51,9 @@ pages_used_in: []
 
 # AGENTIC DOCUMENTATION: TAGSINPUT
 
-> **Implementation:** [`packages/ui/src/components/TagsInput.tsx`](../../packages/ui/src/components/TagsInput.tsx) — wraps Mantine `TagsInput`.
+> **Implementation:** [`packages/ui/src/components/TagsInput.tsx`](../../packages/ui/src/components/TagsInput.tsx). Wraps Mantine `TagsInput`.
 
-Free-text entry of multiple values as pills (labels, keywords) — optionally with suggestions.
+Free-text entry of multiple values as pills (labels, keywords). Optionally with suggestions.
 
 | Token | Resolves through | Light |
 |---|---|---|

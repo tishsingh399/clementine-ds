@@ -14,7 +14,7 @@ export interface NotificationCenterProps {
 }
 
 /**
- * Enterprise · NotificationCenter — a panel of system/activity notifications, unread first,
+ * Enterprise · NotificationCenter: a panel of system/activity notifications, unread first,
  * each dismissable/markable. Tokens: notification-center.* . Spec: specs/notification-center/index.md
  */
 export const NotificationCenter = forwardRef<HTMLDivElement, NotificationCenterProps>(({ notifications, onMarkRead }, ref) => (

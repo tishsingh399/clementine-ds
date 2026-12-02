@@ -21,7 +21,7 @@ Pattern: **clear no → reason → path forward**. Never preachy, never a wall o
 |---|---|
 | Out of scope | "That's outside what I can do here. I can help with access and audit instead." |
 | Safety/policy | "I can't help with that. If this is a security incident, contact your admin." |
-| Needs a human | "This needs an admin to approve — I've flagged it." |
+| Needs a human | "This needs an admin to approve. I've flagged it." |
 | Low confidence | "I'm not confident enough to answer that. Here's what I do know: …" |
 
-A refusal is a **state** ([behaviors/](../behaviors/README.md)), not an error — style it neutrally, not as alarm.
+A refusal is a **state** ([behaviors/](../behaviors/README.md)), not an error. Style it neutrally, not as alarm.

@@ -18,7 +18,7 @@ const MAP: Record<StatusKind, { color: string; text: string }> = {
 };
 
 /**
- * Clementine StatusDot — a small colored dot + text label for presence/health state.
+ * Clementine StatusDot: a small colored dot + text label for presence/health state.
  * Status is carried by the dot AND the label, never color alone (WCAG 1.4.1).
  * Tokens: status-dot.* . Spec: specs/status-dot/index.md
  */

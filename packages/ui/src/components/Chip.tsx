@@ -3,7 +3,7 @@ import { Chip as MantineChip } from '@mantine/core';
 export type { ChipProps } from '@mantine/core';
 
 /**
- * Clementine Chip — a compact, toggleable selection (filter chip, choice). Distinct from
+ * Clementine Chip: a compact, toggleable selection (filter chip, choice). Distinct from
  * Badge (which is read-only status). Use `ChipGroup` for single/multi selection.
  * Spec: specs/chip/index.md
  */

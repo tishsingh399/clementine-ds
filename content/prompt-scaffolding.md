@@ -13,10 +13,10 @@ Offer 3–4 concrete, verb-first examples tied to the product's real jobs:
 Render as clickable chips above the `Composer` (an [empty-state pattern](../patterns/empty-state/index.md)).
 
 ## Rules
-1. Starter prompts must reflect **real, supported** capabilities — never suggest something the agent can't do.
+1. Starter prompts must reflect **real, supported** capabilities. Never suggest something the agent can't do.
 2. Keep them short and outcome-shaped ("Show…", "Summarize…", "Draft…").
 3. Rotate or personalize by context (current page, recent activity).
 4. Once a conversation starts, scaffolding gets out of the way.
 
 ## Composer placeholder
-One line, action-oriented, never cute: `"Message the assistant…"` — not `"Ask me anything! ✨"`.
+One line, action-oriented, never cute: `"Message the assistant…"`, not `"Ask me anything! ✨"`.

@@ -10,7 +10,7 @@ export interface StatProps {
 }
 
 /**
- * Clementine Stat — a KPI/metric tile: a label, a large value, and an optional trend delta.
+ * Clementine Stat: a KPI/metric tile: a label, a large value, and an optional trend delta.
  * Pair the trend arrow with text + color (not color alone). Tokens: stat.* . Spec: specs/stat/index.md
  */
 export const Stat = forwardRef<HTMLDivElement, StatProps>(({ label, value, delta, trend }, ref) => (

@@ -4,7 +4,7 @@
 
 ## Overview
 
-A filled container that gives an icon a consistent shape and background — for feature bullets, list leading icons, stat tiles.
+A filled container that gives an icon a consistent shape and background. For feature bullets, list leading icons, stat tiles.
 
 Status: `AI-Ready`. Token contract closed at 3 component-tier tokens.
 
@@ -29,7 +29,7 @@ Status: `AI-Ready`. Token contract closed at 3 component-tier tokens.
 ## Usage guidelines
 
 ### Do
-- Treat as decorative — put the meaning in adjacent text
+- Treat as decorative: put the meaning in adjacent text
 - Keep size in step with the text it accompanies
 
 ### Don't
@@ -66,4 +66,4 @@ import { ThemeIcon } from '@clementine-ds/ui';
 ## Related
 
 - [The 3-tier cascade](../tokens/the-cascade-rule.md)
-- [AGENTS.md — agentic contract](../../../AGENTS.md)
+- [AGENTS.md: agentic contract](../../../AGENTS.md)

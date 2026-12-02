@@ -48,11 +48,11 @@
 
 <rect x="20" y="374" width="200" height="86" rx="10" fill="#EEEDFE" stroke="#534AB7" stroke-width="1.5"/>
 <text x="120" y="404" text-anchor="middle" font-size="15" fill="#3C3489">agentic-spec</text>
-<text x="120" y="424" text-anchor="middle" font-size="12" fill="#534AB7">the tool — live on npm</text>
+<text x="120" y="424" text-anchor="middle" font-size="12" fill="#534AB7">the tool. Live on npm</text>
 <text x="120" y="442" text-anchor="middle" font-size="12" fill="#534AB7">CLI + MCP server</text>
 <rect x="240" y="374" width="200" height="86" rx="10" fill="#EEEDFE" stroke="#534AB7" stroke-width="1.5"/>
 <text x="340" y="404" text-anchor="middle" font-size="15" fill="#3C3489">Clementine DS</text>
-<text x="340" y="424" text-anchor="middle" font-size="12" fill="#534AB7">the proof — 121 components</text>
+<text x="340" y="424" text-anchor="middle" font-size="12" fill="#534AB7">the proof. 121 components</text>
 <text x="340" y="442" text-anchor="middle" font-size="12" fill="#534AB7">all pass the contract</text>
 <rect x="460" y="374" width="200" height="86" rx="10" fill="#EAF3DE" stroke="#3B6D11" stroke-width="1.5"/>
 <text x="560" y="404" text-anchor="middle" font-size="15" fill="#27500A">benchmark</text>

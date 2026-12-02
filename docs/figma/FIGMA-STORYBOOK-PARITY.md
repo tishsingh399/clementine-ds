@@ -1,7 +1,7 @@
 # Figma ↔ Storybook parity pass (2026-06-13)
 
 The Figma file (`w4JB0MOEIzOtSKx5Y3YSQR`) had drifted from Storybook on three
-axes — contrast, the primary-action color, and dark mode. This pass reconciled
+axes, contrast, the primary-action color, and dark mode. This pass reconciled
 all three, done via the **Figma Console MCP** (Desktop Bridge plugin). Every
 write script begins with the page-count guard (`if (figma.root.children.length
 < 9) return 'ABORT'`) so a stray connection to the 1-page draft can't take the
@@ -15,7 +15,7 @@ compositing alpha over white, resolving each bound variable to its Light-mode
 hex) and computed WCAG 2.1 contrast. Thresholds: 4.5:1 normal text, 3:1 large
 (≥24px, or ≥18.66px bold).
 
-**277 text nodes failed.** The dominant bug: text bound to `#d6d6d6` — a
+**277 text nodes failed.** The dominant bug: text bound to `#d6d6d6`, a
 near-invisible light gray (a generator had bound body copy, names, stats, and
 headings to a *border/gray* primitive instead of a text token). It was
 everywhere: Templates (106), Dates (40), Patterns (40), Organisms (39).
@@ -35,21 +35,21 @@ Re-audit after the pass: **0 real failures** across all 12 content pages.
 
 Storybook's primary button is **blue** (`primaryColor: 'blue'`,
 `action.primary = {color.blue.6}`). But dozens of Figma CTAs had been
-hand-built in **orange** — and worse, bound to `feedback/warning` used as a
+hand-built in **orange**, and worse, bound to `feedback/warning` used as a
 generic orange. White-on-orange (`#ea580c`) is only 3.56:1 (fails AA for
 normal text). Every such CTA, selected state, calendar-selected day, nav-active
 item, and avatar was re-bound to `action.primary` (blue, white-on-blue = 5.17:1
-✓). Real warning *alerts* were untouched — they use dark text on a subtle fill,
+✓). Real warning *alerts* were untouched. They use dark text on a subtle fill,
 so they never appeared in the white-on-color failure set.
 
-Orange remains the brand accent (logo, hero shapes, links) — it is no longer
+Orange remains the brand accent (logo, hero shapes, links). It is no longer
 misused as the primary-action fill.
 
 ### Secondary / cancel buttons
 
 The "Cancel / Clear filters / Contact support / Continue with SSO" buttons were
 rendering **muted gray text on a translucent-scrim fill** (`surface/overlay` +
-`color/gray/7`) — barely legible. Re-bound to the canonical outline-secondary
+`color/gray/7`): barely legible. Re-bound to the canonical outline-secondary
 recipe from `button.json`: `surface.elevated` fill + `border.strong` stroke +
 `text.primary` label.
 
@@ -61,7 +61,7 @@ duplicated the library. Instead, each page got a **dark companion frame** placed
 to the right, pinned to the Semantic collection's **Dark** mode
 (`setExplicitVariableModeForCollection`), filled with **instances** of that
 page's components mirrored to their light-side positions. Instances inherit the
-parent frame's mode, so every bound paint reflows to dark — no library
+parent frame's mode, so every bound paint reflows to dark. No library
 pollution, no token drift.
 
 Dark companions added to: Actions & Inputs, Containment & Navigation, Display &

@@ -9,7 +9,7 @@ export interface AgentCardProps {
 }
 
 /**
- * Tray 4 · AI — a profile card for an agent: identity, what it does, its capabilities, and
+ * Tray 4 · AI: a profile card for an agent: identity, what it does, its capabilities, and
  * owner. Used in rosters and pickers. Tokens: agent-card.* . Spec: specs/agent-card/index.md
  */
 export const AgentCard = forwardRef<HTMLDivElement, AgentCardProps>(

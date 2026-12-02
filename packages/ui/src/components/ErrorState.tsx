@@ -8,7 +8,7 @@ export interface ErrorStateProps {
 }
 
 /**
- * Clementine ErrorState — A centered failure state with a cause and an optional retry.
+ * Clementine ErrorState: A centered failure state with a cause and an optional retry.
  * Tokens: error-state.* . Spec: specs/error-state/index.md
  */
 export const ErrorState = forwardRef<HTMLDivElement, ErrorStateProps>(

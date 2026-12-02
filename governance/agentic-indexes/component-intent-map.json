@@ -1,14 +1,14 @@
 {
-  "generated_from_last_verified": "2026-11-18T00:00:00.000Z",
+  "generated_from_last_verified": "2026-11-19T00:00:00.000Z",
   "source": "specs/**/index.md",
   "purpose": "Clementine-native component intent map for agents. Generated from specs; do not hand-edit.",
   "components": {
     "accordion": {
       "status": "AI-Ready",
       "category": "Component",
-      "intent": "Progressive disclosure for a stack of independent sections — FAQs, grouped settings, long forms. Lets users scan headers and open only what they need.",
+      "intent": "Progressive disclosure for a stack of independent sections. FAQs, grouped settings, long forms. Lets users scan headers and open only what they need.",
       "use_when": "- Keep control labels to a scannable phrase",
-      "dont_use_when": "- Put an accordion inside an accordion — flatten or use Tabs",
+      "dont_use_when": "- Put an accordion inside an accordion. Flatten or use Tabs",
       "semantic_parts": [
         "root",
         "item",
@@ -129,7 +129,7 @@
     "agent-card": {
       "status": "AI-Ready",
       "category": "AI Surface",
-      "intent": "A profile card for an agent — identity, what it does, capabilities, and owner. Used in rosters and pickers.",
+      "intent": "A profile card for an agent. Identity, what it does, capabilities, and owner. Used in rosters and pickers.",
       "use_when": "State capabilities + scope + owner; Keep the description concrete.",
       "dont_use_when": "Overstate capabilities; Hide limits/scope.",
       "semantic_parts": [
@@ -228,7 +228,7 @@
     "agent-status": {
       "status": "AI-Ready",
       "category": "AI Surface",
-      "intent": "The agent's current state — idle / thinking / calling tool / waiting on you / done / error / refused — shown with an indicator AND text.",
+      "intent": "The agent's current state, idle / thinking / calling tool / waiting on you / done / error / refused, shown with an indicator AND text.",
       "use_when": "Pair the indicator with text; Announce changes politely; Distinguish waiting-on-you clearly.",
       "dont_use_when": "Use a bare color/spinner with no label; Conflate error with refusal.",
       "semantic_parts": [
@@ -356,7 +356,7 @@
       "status": "AI-Ready",
       "category": "Component",
       "intent": "A text link for navigation. Distinct from Button (which performs an action).",
-      "use_when": "Underline on hover/focus — never color alone (WCAG 1.4.1); Use descriptive link text (\"access policy\", not \"click here\"); Add rel=\"noopener\" on target=\"_blank\".",
+      "use_when": "Underline on hover/focus. Never color alone (WCAG 1.4.1); Use descriptive link text (\"access policy\", not \"click here\"); Add rel=\"noopener\" on target=\"_blank\".",
       "dont_use_when": "Style a Button as a link or vice versa; Use \"here\"/\"link\" as the text; Convey state with color only.",
       "semantic_parts": [
         "root",
@@ -500,7 +500,7 @@
     "audit-log-viewer": {
       "status": "AI-Ready",
       "category": "Enterprise",
-      "intent": "A chronological, attributable record of actions — who did what to what, when.",
+      "intent": "A chronological, attributable record of actions. Who did what to what, when.",
       "use_when": "Attribute every entry to a principal; Make it sortable/filterable + exportable; Keep timestamps precise.",
       "dont_use_when": "Allow unattributable entries; Mutate/hide log rows.",
       "semantic_parts": [
@@ -623,9 +623,9 @@
     "avatar": {
       "status": "AI-Ready",
       "category": "Component",
-      "intent": "A compact, recognizable stand-in for a person or entity — a photo, initials, or a fallback icon. Used in headers, tables, comment threads, and presence stacks.",
+      "intent": "A compact, recognizable stand-in for a person or entity. A photo, initials, or a fallback icon. Used in headers, tables, comment threads, and presence stacks.",
       "use_when": "- Provide a meaningful `alt` / `name` every time",
-      "dont_use_when": "- Use `alt=\"avatar\"` or `alt=\"user photo\"` — describe the person",
+      "dont_use_when": "- Use `alt=\"avatar\"` or `alt=\"user photo\"`. Describe the person",
       "semantic_parts": [
         "root",
         "image",
@@ -683,7 +683,7 @@
     "badge": {
       "status": "AI-Ready",
       "category": "Component",
-      "intent": "Non-interactive label that communicates status, severity, or count. Never clickable — if it needs to be tappable, use Button.",
+      "intent": "Non-interactive label that communicates status, severity, or count. Never clickable. If it needs to be tappable, use Button.",
       "use_when": "Use when the component spec and token contract match the product need.",
       "dont_use_when": "Do not use when another Clementine component has a more specific contract.",
       "semantic_parts": [
@@ -739,7 +739,7 @@
       "status": "AI-Ready",
       "category": "Component",
       "intent": "A hierarchical trail showing where the current page sits, with one-click jumps to ancestors.",
-      "use_when": "Mark the last item as current (not a link); Keep labels short — match the page titles; Truncate the middle with an ellipsis on small screens.",
+      "use_when": "Mark the last item as current (not a link); Keep labels short. Match the page titles; Truncate the middle with an ellipsis on small screens.",
       "dont_use_when": "Link the current page to itself; Use it as the only way back; Rely on the separator glyph alone for structure.",
       "semantic_parts": [
         "root",
@@ -839,7 +839,7 @@
       "category": "Component",
       "intent": "Primary action trigger. Use to initiate actions like submit, save, cancel, or navigate. Three intents (primary, secondary, destructive), three variations (filled, outline, subtle) across three sizes (sm, md, lg).",
       "use_when": "- Use the native `<button>` element",
-      "dont_use_when": "- Use `<div role=\"button\">` — Mantine returns a `<button>`, keep it",
+      "dont_use_when": "- Use `<div role=\"button\">`. Mantine returns a `<button>`, keep it",
       "semantic_parts": [
         "root",
         "icon-leading",
@@ -1012,9 +1012,9 @@
     "card": {
       "status": "AI-Ready",
       "category": "Component",
-      "intent": "A surface that groups related content into a single, scannable unit — a dashboard tile, a list row's detail, a settings block. The Card is **presentational by default**; it carries no interaction unless you make it one.",
+      "intent": "A surface that groups related content into a single, scannable unit. A dashboard tile, a list row's detail, a settings block. The Card is **presentational by default**; it carries no interaction unless you make it one.",
       "use_when": "- Use `CardSection` for media so images touch the card edges",
-      "dont_use_when": "- Wrap a card in a bare `<div onClick>` — that's invisible to keyboards and AT",
+      "dont_use_when": "- Wrap a card in a bare `<div onClick>`, that's invisible to keyboards and AT",
       "semantic_parts": [
         "root",
         "section",
@@ -1302,9 +1302,9 @@
     "chip": {
       "status": "AI-Ready",
       "category": "Component",
-      "intent": "A compact, toggleable selection — filter chips and multi-choice pickers. Distinct from Badge (read-only status).",
+      "intent": "A compact, toggleable selection. Filter chips and multi-choice pickers. Distinct from Badge (read-only status).",
       "use_when": "Use ChipGroup for single/multi selection; Keep labels to 1-2 words; Show selected state with fill AND the checked affordance.",
-      "dont_use_when": "Use chips for status (that is Badge); Rely on color alone for selected; Overflow a row with 20 chips — group or filter.",
+      "dont_use_when": "Use chips for status (that is Badge); Rely on color alone for selected; Overflow a row with 20 chips. Group or filter.",
       "semantic_parts": [
         "root",
         "label",
@@ -1356,7 +1356,7 @@
     "citation-chip": {
       "status": "AI-Ready",
       "category": "AI Surface",
-      "intent": "Inline provenance for an AI claim — a small superscript `[n]` that links to its source and reveals source + snippet on hover/focus. Accessible name is \"Source N: <source>\".",
+      "intent": "Inline provenance for an AI claim. A small superscript `[n]` that links to its source and reveals source + snippet on hover/focus. Accessible name is \"Source N: <source>\".",
       "use_when": "Use when the component spec and token contract match the product need.",
       "dont_use_when": "Do not use when another Clementine component has a more specific contract.",
       "semantic_parts": [
@@ -1406,7 +1406,7 @@
     "code": {
       "status": "AI-Ready",
       "category": "Component",
-      "intent": "Monospace formatting for code, commands, and literal values — inline or as a block.",
+      "intent": "Monospace formatting for code, commands, and literal values. Inline or as a block.",
       "use_when": "Use inline for short literals, block for multi-line; Keep blocks short; lift big output into an ArtifactFrame.",
       "dont_use_when": "Use for emphasis; Put paragraphs of prose in Code.",
       "semantic_parts": [
@@ -1830,7 +1830,7 @@
     "conversation-thread": {
       "status": "AI-Ready",
       "category": "AI Surface",
-      "intent": "The scrollable container for a conversation — holds Message turns with consistent spacing and an aria-live log region.",
+      "intent": "The scrollable container for a conversation. Holds Message turns with consistent spacing and an aria-live log region.",
       "use_when": "Announce new turns politely (aria-live); Group with day dividers for long histories; Keep newest in view.",
       "dont_use_when": "Steal focus on each new message; Reflow the whole thread on append.",
       "semantic_parts": [
@@ -1877,7 +1877,7 @@
     "cost-meter": {
       "status": "AI-Ready",
       "category": "AI Surface",
-      "intent": "Usage transparency for a run — tokens, estimated cost, and elapsed latency. Enterprise-critical (usage is billable + audited).",
+      "intent": "Usage transparency for a run. Tokens, estimated cost, and elapsed latency. Enterprise-critical (usage is billable + audited).",
       "use_when": "Show tokens + cost + latency plainly; Keep estimates honest/labeled.",
       "dont_use_when": "Hide cost where it is billed; Imply false precision.",
       "semantic_parts": [
@@ -1983,7 +1983,7 @@
     "date-picker": {
       "status": "AI-Ready",
       "category": "Component",
-      "intent": "Inline calendar for choosing a single date, a range (`type=\"range\"`), or multiple dates (`type=\"multiple\"`). Always visible — no popover of its own.",
+      "intent": "Inline calendar for choosing a single date, a range (`type=\"range\"`), or multiple dates (`type=\"multiple\"`). Always visible. No popover of its own.",
       "use_when": "Use when the component spec and token contract match the product need.",
       "dont_use_when": "Do not use when another Clementine component has a more specific contract.",
       "semantic_parts": [
@@ -2089,7 +2089,7 @@
     "diff-view": {
       "status": "AI-Ready",
       "category": "AI Surface",
-      "intent": "A proposed change shown as added/removed lines with accept/reject — pairs with an agent suggesting an edit.",
+      "intent": "A proposed change shown as added/removed lines with accept/reject. Pairs with an agent suggesting an edit.",
       "use_when": "Mark add/remove with sign + color (not color alone); Offer per-change accept/reject.",
       "dont_use_when": "Apply changes silently; Use color as the only signal.",
       "semantic_parts": [
@@ -2228,7 +2228,7 @@
     "drawer": {
       "status": "AI-Ready",
       "category": "Component",
-      "intent": "A panel that slides in from a screen edge for a secondary task — filters, record details, create/edit — while keeping the page behind it. Prefer a Drawer over a Modal when the task is *contextual* to that page.",
+      "intent": "A panel that slides in from a screen edge for a secondary task (filters, record details, create/edit) while keeping the page behind it. Prefer a Drawer over a Modal when the task is *contextual* to that page.",
       "use_when": "Use when the component spec and token contract match the product need.",
       "dont_use_when": "Do not use when another Clementine component has a more specific contract.",
       "semantic_parts": [
@@ -2536,7 +2536,7 @@
     "feedback-control": {
       "status": "AI-Ready",
       "category": "Feedback",
-      "intent": "Thumbs up/down on an AI response — the first link in the evaluation loop. Toggleable, exposes `aria-pressed`, each button labelled for AT.",
+      "intent": "Thumbs up/down on an AI response. The first link in the evaluation loop. Toggleable, exposes `aria-pressed`, each button labelled for AT.",
       "use_when": "Use when the component spec and token contract match the product need.",
       "dont_use_when": "Do not use when another Clementine component has a more specific contract.",
       "semantic_parts": [
@@ -2834,7 +2834,7 @@
     "hover-card": {
       "status": "AI-Ready",
       "category": "Component",
-      "intent": "Reveal supplementary, non-interactive detail on hover/focus — a richer Tooltip (avatar preview, definition, stats).",
+      "intent": "Reveal supplementary, non-interactive detail on hover/focus. A richer Tooltip (avatar preview, definition, stats).",
       "use_when": "Open on hover AND focus; small open delay; Keep content read-only and brief; Provide the same info elsewhere for touch/SR.",
       "dont_use_when": "Put buttons/links inside (use Popover); Rely on it as the only path to the info.",
       "semantic_parts": [
@@ -3408,7 +3408,7 @@
     "memory-panel": {
       "status": "AI-Ready",
       "category": "AI Surface",
-      "intent": "The persistent facts an agent holds about the user/context — viewable and deletable (user control over memory).",
+      "intent": "The persistent facts an agent holds about the user/context. Viewable and deletable (user control over memory).",
       "use_when": "Make every fact deletable; Show what is remembered plainly; Confirm destructive clears.",
       "dont_use_when": "Hide what the agent remembers; Make memory un-editable.",
       "semantic_parts": [
@@ -3503,9 +3503,9 @@
     "menu": {
       "status": "AI-Ready",
       "category": "Component",
-      "intent": "A dropdown list of **actions** triggered by a control — row actions, an overflow \"⋯\" menu, an account menu. For *selecting a value*, use Select; Menu is for *doing things*.",
+      "intent": "A dropdown list of **actions** triggered by a control. Row actions, an overflow \"⋯\" menu, an account menu. For *selecting a value*, use Select; Menu is for *doing things*.",
       "use_when": "- Use Menu for actions, Select for values",
-      "dont_use_when": "- Put form fields or inputs inside a menu — that's a Popover",
+      "dont_use_when": "- Put form fields or inputs inside a menu, that's a Popover",
       "semantic_parts": [
         "root",
         "target",
@@ -3640,7 +3640,7 @@
     "message-actions": {
       "status": "AI-Ready",
       "category": "AI Surface",
-      "intent": "The action row on a Message — copy, edit, regenerate, branch. Only handlers you pass render.",
+      "intent": "The action row on a Message. Copy, edit, regenerate, branch. Only handlers you pass render.",
       "use_when": "Label every icon; pair with Tooltip; Show on hover/focus, keep keyboard-reachable.",
       "dont_use_when": "Hide critical actions behind hover only; Ship unlabeled icons.",
       "semantic_parts": [
@@ -3687,7 +3687,7 @@
     "modal": {
       "status": "AI-Ready",
       "category": "Component",
-      "intent": "Blocking overlay that interrupts the page to demand a decision or show critical content. Use sparingly — most flows belong inline.",
+      "intent": "Blocking overlay that interrupts the page to demand a decision or show critical content. Use sparingly. Most flows belong inline.",
       "use_when": "Use when the component spec and token contract match the product need.",
       "dont_use_when": "Do not use when another Clementine component has a more specific contract.",
       "semantic_parts": [
@@ -3860,7 +3860,7 @@
     "notification": {
       "status": "AI-Ready",
       "category": "Component",
-      "intent": "A self-contained status card for transient feedback — the visual a toast system renders. Distinct from Alert (inline, persistent).",
+      "intent": "A self-contained status card for transient feedback. The visual a toast system renders. Distinct from Alert (inline, persistent).",
       "use_when": "Announce via aria-live (polite for info, assertive for errors); Auto-dismiss info; let errors persist; Pair color with an icon + text.",
       "dont_use_when": "Stack a wall of notifications; Auto-dismiss errors the user must act on; Carry critical-only info in a toast.",
       "semantic_parts": [
@@ -4136,7 +4136,7 @@
     "permission-request": {
       "status": "AI-Ready",
       "category": "AI Surface",
-      "intent": "A least-privilege access request — \"Agent wants to do X (scope Y)\" → Allow / Deny. Central to privileged-access contexts.",
+      "intent": "A least-privilege access request. \"Agent wants to do X (scope Y)\" → Allow / Deny. Central to privileged-access contexts.",
       "use_when": "State the exact action + scope; Default to least privilege; allow scoping down; Log the decision.",
       "dont_use_when": "Request broad access by default; Bundle unrelated permissions.",
       "semantic_parts": [
@@ -4235,7 +4235,7 @@
     "pin-input": {
       "status": "AI-Ready",
       "category": "Component",
-      "intent": "A segmented input for short codes — OTP / MFA / verification PINs.",
+      "intent": "A segmented input for short codes. OTP / MFA / verification PINs.",
       "use_when": "Auto-advance between cells; allow paste of the full code; Set inputmode/type for numeric codes; Label the whole group.",
       "dont_use_when": "Block paste; Use for long inputs.",
       "semantic_parts": [
@@ -4341,7 +4341,7 @@
       "status": "AI-Ready",
       "category": "Component",
       "intent": "A floating panel anchored to a trigger, for rich content a Tooltip cannot hold (mini-forms, details, pickers).",
-      "use_when": "Move focus into the dropdown; close on Escape + outside click; Anchor near the trigger; flip when space is tight; Keep content scoped — escalate big content to a Modal/Drawer.",
+      "use_when": "Move focus into the dropdown; close on Escape + outside click; Anchor near the trigger; flip when space is tight; Keep content scoped. Escalate big content to a Modal/Drawer.",
       "dont_use_when": "Put critical-only info inside (it is dismissible); Nest popovers; Trap the user with no close path.",
       "semantic_parts": [
         "target",
@@ -4815,7 +4815,7 @@
     "refusal-state": {
       "status": "AI-Ready",
       "category": "AI Surface",
-      "intent": "A clear, non-dead-end refusal — \"I can't do X; here's why, try Y.\" Styled NEUTRALLY, not as an error.",
+      "intent": "A clear, non-dead-end refusal. \"I can't do X; here's why, try Y.\" Styled NEUTRALLY, not as an error.",
       "use_when": "Give a clear reason + a forward path; Style neutrally (not alarming red); Keep it short and honest.",
       "dont_use_when": "Dead-end the user; Style a refusal as an error; Be preachy.",
       "semantic_parts": [
@@ -5016,7 +5016,7 @@
     "segmented-control": {
       "status": "AI-Ready",
       "category": "Component",
-      "intent": "Pick one of a small set of mutually-exclusive options — a compact, styled radio group.",
+      "intent": "Pick one of a small set of mutually-exclusive options. A compact, styled radio group.",
       "use_when": "Keep to 2-5 short options; Default to the most common choice; Use full-width inside narrow containers.",
       "dont_use_when": "Overflow with long labels; Use for more than ~5 options; Hide the active segment behind color alone.",
       "semantic_parts": [
@@ -5136,7 +5136,7 @@
     "session-device-list": {
       "status": "AI-Ready",
       "category": "Enterprise",
-      "intent": "Active sessions/devices for a principal, each revocable — a privileged-access staple.",
+      "intent": "Active sessions/devices for a principal, each revocable. A privileged-access staple.",
       "use_when": "Mark the current device; protect it from revoke; Show location + last-active; Confirm revoke.",
       "dont_use_when": "Let users revoke their current session by accident; Hide where/when a session was active.",
       "semantic_parts": [
@@ -5188,7 +5188,7 @@
     "session-list": {
       "status": "AI-Ready",
       "category": "AI Surface",
-      "intent": "Past conversations — searchable and resumable, with the active one marked.",
+      "intent": "Past conversations. Searchable and resumable, with the active one marked.",
       "use_when": "Mark the active session (aria-current); Truncate long titles; show recency; Make rows keyboard-activatable.",
       "dont_use_when": "Lose the active indicator; Hide timestamps for long histories.",
       "semantic_parts": [
@@ -5239,7 +5239,7 @@
     "skeleton": {
       "status": "AI-Ready",
       "category": "Component",
-      "intent": "A placeholder that mimics the shape of content while it loads — reduces layout shift and perceived wait. Use for first-load of *known* layouts (cards, rows, avatars), not for every async state.",
+      "intent": "A placeholder that mimics the shape of content while it loads. Reduces layout shift and perceived wait. Use for first-load of *known* layouts (cards, rows, avatars), not for every async state.",
       "use_when": "Use when the component spec and token contract match the product need.",
       "dont_use_when": "Do not use when another Clementine component has a more specific contract.",
       "semantic_parts": [
@@ -5402,7 +5402,7 @@
     "sparkline": {
       "status": "AI-Ready",
       "category": "Component",
-      "intent": "Shape-of-the-trend at a glance — no axes, no labels, no tooltip. If the reader needs values, it's a [Chart](../chart/index.md).",
+      "intent": "Shape-of-the-trend at a glance. No axes, no labels, no tooltip. If the reader needs values, it's a [Chart](../chart/index.md).",
       "use_when": "Use when the component spec and token contract match the product need.",
       "dont_use_when": "Do not use when another Clementine component has a more specific contract.",
       "semantic_parts": [
@@ -5959,7 +5959,7 @@
     "tags-input": {
       "status": "AI-Ready",
       "category": "Component",
-      "intent": "Free-text entry of multiple values as pills (labels, keywords) — optionally with suggestions.",
+      "intent": "Free-text entry of multiple values as pills (labels, keywords). Optionally with suggestions.",
       "use_when": "Confirm a tag on Enter/comma; make pills removable; De-duplicate; optionally validate each tag; Offer suggestions when a known set exists.",
       "dont_use_when": "Allow invalid/duplicate tags silently; Lose typed text on blur without adding.",
       "semantic_parts": [
@@ -6151,8 +6151,8 @@
     "theme-icon": {
       "status": "AI-Ready",
       "category": "Component",
-      "intent": "A filled container that gives an icon a consistent shape and background — for feature bullets, list leading icons, stat tiles.",
-      "use_when": "Treat as decorative — put the meaning in adjacent text; Keep size in step with the text it accompanies.",
+      "intent": "A filled container that gives an icon a consistent shape and background. For feature bullets, list leading icons, stat tiles.",
+      "use_when": "Treat as decorative. Put the meaning in adjacent text; Keep size in step with the text it accompanies.",
       "dont_use_when": "Make it the only carrier of meaning; Use as an interactive control.",
       "semantic_parts": [
         "root",
@@ -6257,7 +6257,7 @@
     "timeline": {
       "status": "AI-Ready",
       "category": "Component",
-      "intent": "Show a sequence of events over time — an access request lifecycle, an activity log, a process trail.",
+      "intent": "Show a sequence of events over time. An access request lifecycle, an activity log, a process trail.",
       "use_when": "Order newest- or oldest-first consistently; Mark completed vs upcoming with bullet AND label; Keep each item title scannable.",
       "dont_use_when": "Mix orderings; Encode state by bullet color alone.",
       "semantic_parts": [
@@ -6308,7 +6308,7 @@
     "toast": {
       "status": "AI-Ready",
       "category": "Component",
-      "intent": "Transient, non-blocking status: \"Saved\", \"Copied\", \"Deleted — Undo\". Self-dismissing, stacked bottom-right, max 5 visible.",
+      "intent": "Transient, non-blocking status: \"Saved\", \"Copied\", \"Deleted. Undo\". Self-dismissing, stacked bottom-right, max 5 visible.",
       "use_when": "Use when the component spec and token contract match the product need.",
       "dont_use_when": "Do not use when another Clementine component has a more specific contract.",
       "semantic_parts": [
@@ -6551,7 +6551,7 @@
     "tree": {
       "status": "AI-Ready",
       "category": "Component",
-      "intent": "A hierarchical, expandable node list — file trees, org/permission hierarchies, nested resources.",
+      "intent": "A hierarchical, expandable node list. File trees, org/permission hierarchies, nested resources.",
       "use_when": "Support keyboard nav (arrows expand/collapse/move); Show selection + expansion clearly.",
       "dont_use_when": "Hide deep nodes with no affordance; Rely on indentation alone.",
       "semantic_parts": [
@@ -6602,7 +6602,7 @@
     "undo-bar": {
       "status": "AI-Ready",
       "category": "AI Surface",
-      "intent": "A transient bar confirming an agent action and offering to reverse it — reversibility as a core safety affordance.",
+      "intent": "A transient bar confirming an agent action and offering to reverse it. Reversibility as a core safety affordance.",
       "use_when": "Name what happened + offer Undo; Auto-dismiss after a grace period; Make Undo keyboard-reachable.",
       "dont_use_when": "Offer Undo for irreversible actions; Dismiss before the user can react.",
       "semantic_parts": [

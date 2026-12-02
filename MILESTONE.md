@@ -95,7 +95,7 @@ Latest observed result:
 
 - workflow completed successfully
 - `LOOP_TOKEN` is present as an Actions secret
-- result: "Boring pass — nothing drifted. That's the loop working."
+- result: "Boring pass. Nothing drifted. That's the loop working."
 - judgment-class findings: none filed
 - run: `https://github.com/tishsingh399/clementine-ds/actions/runs/28733223186`
 

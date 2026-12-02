@@ -5,7 +5,7 @@ import {
   PermissionRequest, Composer, ModelSelector, ArtifactFrame, CodeBlock, ContextMeter, DisclosureBadge,
 } from '@clementine-ds/ui';
 
-// Worked example — docs/worked-examples/agent-chat.md (pattern: AI chat assistants)
+// Worked example: docs/worked-examples/agent-chat.md (pattern: AI chat assistants)
 const searchResult = { hits: [{ id: 'runbook-12', title: 'Rotating API keys', score: 0.82 }, { id: 'adr-40', title: 'Key storage', score: 0.77 }] };
 
 function AgentChatScreen() {

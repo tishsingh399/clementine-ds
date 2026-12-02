@@ -75,7 +75,7 @@ for (const file of files(runtimeDir)) {
       const contract = contractOf(hit.component);
       if (!contract) { noSpec.add(hit.component); continue; }
       if (!contract.has(hit.name)) {
-        violations.push(`${relative(root, file)}:${i + 1}  uses ${hit.name} — not in specs/${hit.component}/index.md token_contract`);
+        violations.push(`${relative(root, file)}:${i + 1}  uses ${hit.name}, not in specs/${hit.component}/index.md token_contract`);
       }
     }
   });

@@ -65,4 +65,4 @@ import { PromptSuggestions } from '@clementine-ds/ui';
 
 - [Behavior & state model](../../../behaviors/README.md)
 - [Content & language](../../../content/README.md)
-- [AGENTS.md — agentic contract](../../../AGENTS.md)
+- [AGENTS.md: agentic contract](../../../AGENTS.md)

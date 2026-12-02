@@ -1,7 +1,7 @@
 name: Contract checks
 
 # The independent gate. Runs on EVERY PR (no path filter) so it can be a
-# required status check on main — and it accepts workflow_dispatch so the
+# required status check on main, and it accepts workflow_dispatch so the
 # self-heal loop can ask it to inspect a loop branch (PRs opened by the
 # workflow token don't trigger pull_request workflows on their own).
 # The check reports on the exact commit; GitHub only lets auto-merge finish
@@ -53,10 +53,10 @@ jobs:
       - name: Changed specs re-dated (last_verified bumped with their code)
         run: pnpm validate:freshness
 
-      - name: Spec honesty — strict (F4/F5)
+      - name: Spec honesty. Strict (F4/F5)
         run: node scripts/check-spec-honesty.mjs --strict
 
-      - name: Contract parity — strict (F16)
+      - name: Contract parity. Strict (F16)
         run: node scripts/parity-report.mjs --strict
 
       - name: Doc counts in sync (F9/F10)

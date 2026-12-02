@@ -8,7 +8,7 @@ export interface SuccessStateProps {
 }
 
 /**
- * Clementine SuccessState — A centered confirmation state for a completed flow.
+ * Clementine SuccessState: A centered confirmation state for a completed flow.
  * Tokens: success-state.* . Spec: specs/success-state/index.md
  */
 export const SuccessState = forwardRef<HTMLDivElement, SuccessStateProps>(

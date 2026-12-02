@@ -16,7 +16,7 @@ Status: `AI-Ready`. Token contract closed at 2 component-tier tokens.
 
 ## When not to use
 
-- Add visual rhythm — use spacing
+- Add visual rhythm: use spacing
 - Between every single item (noise)
 
 ## Anatomy
@@ -65,4 +65,4 @@ import { Divider } from '@clementine-ds/ui';
 ## Related
 
 - [The 3-tier cascade](../tokens/the-cascade-rule.md)
-- [AGENTS.md — agentic contract](../../../AGENTS.md)
+- [AGENTS.md: agentic contract](../../../AGENTS.md)

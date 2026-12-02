@@ -46,11 +46,11 @@ pages_used_in: [dashboard, list-view, profile]
 
 # AGENTIC DOCUMENTATION: SKELETON
 
-> **Implementation:** [`packages/ui/src/components/Skeleton.tsx`](../../packages/ui/src/components/Skeleton.tsx) — wraps Mantine `Skeleton`. Shimmer cycle binds to `motion.duration-stream`.
+> **Implementation:** [`packages/ui/src/components/Skeleton.tsx`](../../packages/ui/src/components/Skeleton.tsx). Wraps Mantine `Skeleton`. Shimmer cycle binds to `motion.duration-stream`.
 
 ## 1. Purpose & Intent
 
-A placeholder that mimics the shape of content while it loads — reduces layout shift and perceived wait. Use for first-load of *known* layouts (cards, rows, avatars), not for every async state.
+A placeholder that mimics the shape of content while it loads. Reduces layout shift and perceived wait. Use for first-load of *known* layouts (cards, rows, avatars), not for every async state.
 
 **Skeleton must:** mark the loading container `aria-busy="true"` and the skeletons themselves `aria-hidden="true"` · match the real content's footprint so nothing jumps on swap · respect `prefers-reduced-motion` (drop the shimmer to a static tint).
 

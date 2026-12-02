@@ -7,7 +7,7 @@
  *
  *   - component → semantic → primitive, never component → primitive (for colors)
  *   - dimensional/motion tokens (radius, spacing, shadow, motion, typography)
- *     MAY reference primitives directly — they have no semantic layer
+ *     MAY reference primitives directly: they have no semantic layer
  *   - every reference must resolve to a real token (no dangling refs)
  *   - text-role tokens resolve through `text.*`, never feedback/risk/action,
  *     and never text.tertiary on a surface.subtle background (4.28:1)
@@ -26,7 +26,7 @@ const componentsDir = join(tokensDir, 'components');
 const primitives = JSON.parse(readFileSync(join(tokensDir, 'primitives.json'), 'utf8'));
 const semantic = JSON.parse(readFileSync(join(tokensDir, 'semantic-light.json'), 'utf8'));
 
-// Primitive groups that have no semantic layer — direct reference is allowed.
+// Primitive groups that have no semantic layer. Direct reference is allowed.
 const DIMENSIONAL_GROUPS = new Set(['radius', 'spacing', 'shadow', 'motion', 'typography']);
 
 const has = (tree, path) =>
@@ -52,7 +52,7 @@ function checkLeaf(file, name, leaf) {
   if (!match) {
     // Literal value. Colors must not be hardcoded at the component tier.
     if (isColor && /^#|^rgb/i.test(String(raw))) {
-      violations.push(`${file}: ${name} is a hardcoded color literal "${raw}" — bind through a semantic token`);
+      violations.push(`${file}: ${name} is a hardcoded color literal "${raw}". Bind through a semantic token`);
     }
     return;
   }
@@ -69,7 +69,7 @@ function checkLeaf(file, name, leaf) {
 
   if (isColor && !inSemantic) {
     // A color that points straight at a primitive (e.g. {color.blue.6}) skips the semantic tier.
-    violations.push(`${file}: ${name} → {${refPath}} binds a color directly to a primitive — must go through a semantic token`);
+    violations.push(`${file}: ${name} → {${refPath}} binds a color directly to a primitive. Must go through a semantic token`);
     return;
   }
 
@@ -80,7 +80,7 @@ function checkLeaf(file, name, leaf) {
 
 // Text-role intent. A token that colors text must resolve through `text.*`:
 // `feedback.*` / `risk.*` / `action.*` are tuned for fills, borders and icons
-// (3:1), not text (4.5:1) — feedback.success is 3.3:1 on white. Roles come
+// (3:1), not text (4.5:1). Feedback.success is 3.3:1 on white. Roles come
 // from the names specs give text parts (fg, label, title, count, delta-up…).
 const TEXT_SEGMENT = /^(fg|label|title|body|value|count|empty|duration|delta-up|delta-down|caption|description|meta|placeholder|helper|name|text)$|^fg-|-fg$|-label$|-title$/;
 // Text parts whose names don't say so (checked against the component source).
@@ -92,7 +92,7 @@ const isTextRole = (path) =>
 
 // The background a text token sits on, when the file names it: the same part's
 // bg (fg-pending ↔ bg-pending, fg.x ↔ bg.x) or the component container's bg.
-// shortcut: name pairing only — a text part on a differently named subtle area
+// shortcut: name pairing only. A text part on a differently named subtle area
 // (e.g. a meta line inside an unread row) is not caught; upgrade with a paints-on field in the spec.
 function backgroundsOf(path, colors) {
   const [comp, ...rest] = path;
@@ -115,13 +115,13 @@ function checkTextRoles(file, json) {
     const path = name.split('.');
     if (!isTextRole(path)) continue;
     if (NON_TEXT_GROUP.test(ref)) {
-      violations.push(`${file}: ${name} → ${ref} colors text with a non-text semantic — use a text.* token (text.error, text.success, text.warning, text.link…)`);
+      violations.push(`${file}: ${name} → ${ref} colors text with a non-text semantic. Use a text.* token (text.error, text.success, text.warning, text.link…)`);
     }
     // Disabled text is WCAG-exempt (1.4.3), so disabled tertiary-on-subtle is allowed.
     if (ref === '{text.tertiary}' && !path.includes('disabled') && !path.some((s) => s.endsWith('-disabled'))) {
       for (const [bg, bgRef] of backgroundsOf(path, colors)) {
         if (bgRef === '{surface.subtle}') {
-          violations.push(`${file}: ${name} → {text.tertiary} paints on ${bg} → {surface.subtle} (4.28:1, below AA) — use text.secondary`);
+          violations.push(`${file}: ${name} → {text.tertiary} paints on ${bg} → {surface.subtle} (4.28:1, below AA). Use text.secondary`);
         }
       }
     }

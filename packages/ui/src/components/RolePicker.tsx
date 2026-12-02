@@ -6,7 +6,7 @@ export interface RolePickerProps extends Omit<MultiSelectProps, 'data'> {
 }
 
 /**
- * Enterprise · RolePicker — assign one or more roles to a user/group (a MultiSelect preset
+ * Enterprise · RolePicker: assign one or more roles to a user/group (a MultiSelect preset
  * for RBAC). Tokens reuse `multi-select.*`. Spec: specs/role-picker/index.md
  */
 export const RolePicker = forwardRef<HTMLInputElement, RolePickerProps>(({ roles, ...props }, ref) => (

@@ -11,7 +11,7 @@ required_aria: [role, aria-modal, aria-labelledby, aria-describedby]
 
 semantic_parts:
   overlay:  Backdrop layer (dims the page underneath)
-  dialog:   The modal container — owns elevation, radius, focus trap
+  dialog:   The modal container. Owns elevation, radius, focus trap
   header:   Title row + close button
   body:     Main content
   description: Supporting text under the title (ModalDescription, modal.fg.secondary)
@@ -59,7 +59,7 @@ pages_used_in: []
 
 ## 1. Purpose & Intent
 
-Blocking overlay that interrupts the page to demand a decision or show critical content. Use sparingly — most flows belong inline.
+Blocking overlay that interrupts the page to demand a decision or show critical content. Use sparingly. Most flows belong inline.
 
 **Modal must:**
 - trap focus inside the dialog while open

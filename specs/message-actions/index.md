@@ -48,7 +48,7 @@ pages_used_in: [assistant]
 
 > **Implementation:** [`packages/ui/src/components/ai/MessageActions.tsx`](../../packages/ui/src/components/ai/MessageActions.tsx).
 
-The action row on a Message — copy, edit, regenerate, branch. Only handlers you pass render.
+The action row on a Message. Copy, edit, regenerate, branch. Only handlers you pass render.
 
 | Token | Resolves through | Light |
 |---|---|---|

@@ -13,7 +13,7 @@ export interface AuditLogViewerProps {
 }
 
 /**
- * Enterprise · AuditLogViewer — a chronological, attributable record of actions (who did
+ * Enterprise · AuditLogViewer: a chronological, attributable record of actions (who did
  * what to what, when). Core to attribution & auditability. Tokens: audit-log.* .
  * Spec: specs/audit-log-viewer/index.md
  */

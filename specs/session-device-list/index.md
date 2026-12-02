@@ -50,7 +50,7 @@ pages_used_in: [console, settings]
 
 > **Implementation:** [`packages/ui/src/components/SessionDeviceList.tsx`](../../packages/ui/src/components/SessionDeviceList.tsx).
 
-Active sessions/devices for a principal, each revocable — a privileged-access staple.
+Active sessions/devices for a principal, each revocable. A privileged-access staple.
 
 | Token | Resolves through | Light |
 |---|---|---|

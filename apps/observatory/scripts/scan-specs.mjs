@@ -2,7 +2,7 @@
 // and produces a single JSON snapshot the React app consumes at runtime.
 //
 // Runs as part of `pnpm dev` and `pnpm build`. No live filesystem reads
-// at runtime — the snapshot ships as a static asset.
+// at runtime. The snapshot ships as a static asset.
 
 import { readFile, readdir, writeFile, stat } from 'node:fs/promises';
 import { execSync } from 'node:child_process';
@@ -55,7 +55,7 @@ async function parseSpec(name, dir) {
 async function scanDir(dir, depth = 0) {
   // Specs can be flat (specs/button/) or grouped one level (specs/ai/composer/).
   // A directory without an index.md is treated as a category and recursed into.
-  // Each spec parses independently — one bad frontmatter must not sink the scan.
+  // Each spec parses independently: one bad frontmatter must not sink the scan.
   let entries;
   try {
     entries = await readdir(dir, { withFileTypes: true });
@@ -144,7 +144,7 @@ const patterns = await scanDir(PATTERNS_DIR);
 const tokens = await scanTokens();
 
 // Prose-only patterns (Tray 3 governance/agentic docs) carry no YAML contract
-// by design — count them separately so the dashboard reflects all of patterns/.
+// by design. Count them separately so the dashboard reflects all of patterns/.
 async function countProsePatterns() {
   try {
     const entries = await readdir(PATTERNS_DIR, { withFileTypes: true });
@@ -164,7 +164,7 @@ async function countProsePatterns() {
 }
 const prosePatterns = await countProsePatterns();
 
-// Recent activity from git log — last 20 changes touching specs/tokens/patterns
+// Recent activity from git log. Last 20 changes touching specs/tokens/patterns
 function gitLog(paths, limit = 20) {
   try {
     const out = execSync(
@@ -173,7 +173,8 @@ function gitLog(paths, limit = 20) {
     );
     return out.split('\n').filter(Boolean).map((line) => {
       const [hash, when, ...rest] = line.split('|');
-      return { hash, when, subject: rest.join('|') };
+      // Old commit subjects use em dashes; the site never shows one.
+      return { hash, when, subject: rest.join('|').replace(/\s*\u2014\s*/g, ': ') };
     });
   } catch {
     return [];
@@ -217,7 +218,7 @@ const enrichedPatterns = patterns.map((p) => ({
 // quality:   mean health score across all specs (0-100)
 // drift:     % of specs where the spec's token_contract still matches tokens.json
 //            (every entry referenced, no orphans). This is what `agentic-spec
-//            validate` enforces — currently 100% because all 12 specs PASS.
+//            validate` enforces. Currently 100% because all 12 specs PASS.
 // coverage:  % of components that have a Tier-3 token file in
 //            packages/tokens/src/components/
 const quality = Math.round(enrichedSpecs.reduce((s, x) => s + x.health_score, 0) / enrichedSpecs.length);
@@ -279,7 +280,7 @@ const snapshot = {
 };
 
 function countNeedsInput(specs) {
-  // A proxy for "open decisions" — count of specs whose ARIA/state coverage
+  // A proxy for "open decisions". Count of specs whose ARIA/state coverage
   // shows the spec is calling out an open question. We use checks.aria_correct=false
   // as the signal since those are the specs that explicitly need input.
   return specs.filter((s) => s.checks && (!s.checks.aria_correct || !s.checks.states_complete)).length;
@@ -295,7 +296,7 @@ function isAllChecksGreen(spec) {
 // If the scan found nothing (e.g. running from a scoped build context that
 // can't see the parent ../../ specs directory), keep the committed snapshot.
 if (snapshot.totals.specs === 0) {
-  console.warn(`⚠ scan found 0 specs at ${SPECS_DIR} — keeping the committed snapshot intact.`);
+  console.warn(`⚠ scan found 0 specs at ${SPECS_DIR}. Keeping the committed snapshot intact.`);
   process.exit(0);
 }
 

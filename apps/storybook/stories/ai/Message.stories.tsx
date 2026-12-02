@@ -23,7 +23,7 @@ export const Thread: Story = {
   render: () => (
     <Stack gap="md" w={520}>
       <Message role="user" timestamp="2:13 PM">Which sessions still have standing access?</Message>
-      <Message role="assistant" timestamp="2:14 PM">Three do — I can revoke them for you.</Message>
+      <Message role="assistant" timestamp="2:14 PM">Three do. I can revoke them for you.</Message>
     </Stack>
   ),
 };

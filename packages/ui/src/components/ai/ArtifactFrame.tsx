@@ -11,7 +11,7 @@ export interface ArtifactFrameProps {
 }
 
 /**
- * Clementine ArtifactFrame — a titled container for a substantial generated output
+ * Clementine ArtifactFrame: a titled container for a substantial generated output
  * (a document, a code file, a rendered preview) lifted out of the chat stream.
  *
  * Header carries the title, a kind badge, and actions; the body holds the artifact.

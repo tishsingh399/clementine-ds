@@ -14,7 +14,7 @@ export interface SessionDeviceListProps {
 }
 
 /**
- * Enterprise · SessionDeviceList — active sessions/devices for a principal, each revocable.
+ * Enterprise · SessionDeviceList: active sessions/devices for a principal, each revocable.
  * Privileged-access staple. Tokens: session-device.* . Spec: specs/session-device-list/index.md
  */
 export const SessionDeviceList = forwardRef<HTMLDivElement, SessionDeviceListProps>(({ sessions, onRevoke }, ref) => (

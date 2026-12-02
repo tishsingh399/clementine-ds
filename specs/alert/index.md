@@ -121,7 +121,7 @@ Title is optional; body is required.
 **Do**
 - Pair icon + text so meaning isn't carried by color alone
 - Use `error` intent only for hard failures the user must address
-- Default to `info` when in doubt — escalating intent is cheap, downgrading is awkward
+- Default to `info` when in doubt. Escalating intent is cheap, downgrading is awkward
 
 **Don't**
 - Use Alert for toasts. Toasts (not yet specced) are transient; Alerts persist.

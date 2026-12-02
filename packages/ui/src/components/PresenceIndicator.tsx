@@ -18,7 +18,7 @@ const DOT: Record<Presence, string> = {
 };
 
 /**
- * Enterprise · PresenceIndicator — who's here, as a stack of avatars each with a presence
+ * Enterprise · PresenceIndicator: who's here, as a stack of avatars each with a presence
  * dot. Status by dot + accessible name, not color alone. Tokens: presence.* .
  * Spec: specs/presence-indicator/index.md
  */

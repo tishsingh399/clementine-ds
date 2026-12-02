@@ -19,7 +19,7 @@ const statusMeta: Record<ToolCallStatus, { color: string; label: string }> = {
 };
 
 /**
- * Clementine ToolCallCard — a transparent record of a tool/function the agent invoked.
+ * Clementine ToolCallCard: a transparent record of a tool/function the agent invoked.
  *
  * Header shows the tool name + a status badge (pending/running/success/error); the body
  * expands to reveal arguments (as code) and the result. Tokens: tool-call.* .

@@ -4,7 +4,7 @@
 
 ## Overview
 
-A least-privilege access request — "Agent wants to do X (scope Y)" → Allow / Deny. Central to privileged-access contexts.
+A least-privilege access request. "Agent wants to do X (scope Y)" → Allow / Deny. Central to privileged-access contexts.
 
 Status: `AI-Ready` · Tray 4 (AI surface). Token contract closed at 4 component-tier tokens.
 
@@ -65,4 +65,4 @@ import { PermissionRequest } from '@clementine-ds/ui';
 
 - [Behavior & state model](../../../behaviors/README.md)
 - [Content & language](../../../content/README.md)
-- [AGENTS.md — agentic contract](../../../AGENTS.md)
+- [AGENTS.md: agentic contract](../../../AGENTS.md)

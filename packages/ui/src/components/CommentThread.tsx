@@ -13,7 +13,7 @@ export interface CommentThreadProps {
 }
 
 /**
- * Enterprise · CommentThread — a list of comments plus a composer. Tokens: comment-thread.* .
+ * Enterprise · CommentThread: a list of comments plus a composer. Tokens: comment-thread.* .
  * Spec: specs/comment-thread/index.md
  */
 export const CommentThread = forwardRef<HTMLDivElement, CommentThreadProps>(({ comments, onSubmit }, ref) => {

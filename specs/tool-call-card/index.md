@@ -67,4 +67,4 @@ A transparent record of a tool/function the agent invoked: name + status badge i
 | success | `tool-call.status.success` → `{feedback.success}` | `#198044` |
 | error | `tool-call.status.error` → `{feedback.error}` | `#c1332f` |
 
-**Do** show the tool name so the user knows *what* is happening. **Don't** hide a destructive tool call — pair it with a [HITLGate](../hitl-gate/index.md).
+**Do** show the tool name so the user knows *what* is happening. **Don't** hide a destructive tool call. Pair it with a [HITLGate](../hitl-gate/index.md).

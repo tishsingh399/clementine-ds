@@ -8,7 +8,7 @@ export interface InlineMessageProps {
 }
 
 /**
- * Clementine InlineMessage — A compact inline status line (icon + text) for info, success, warning, or error.
+ * Clementine InlineMessage: A compact inline status line (icon + text) for info, success, warning, or error.
  * Tokens: inline-message.* . Spec: specs/inline-message/index.md
  */
 const IM: Record<InlineMessageStatus, { color: string; glyph: string }> = {

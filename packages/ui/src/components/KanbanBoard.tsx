@@ -20,10 +20,10 @@ export interface KanbanColumnProps {
 }
 
 /**
- * Clementine KanbanBoard — columns of cards for work moving through stages.
+ * Clementine KanbanBoard: columns of cards for work moving through stages.
  * Compose: KanbanBoard > KanbanColumn > Card. The board scrolls sideways; each
  * column is a labelled list, so a screen reader hears "Todo, list, 4 items".
- * shortcut: no drag-and-drop — move cards with a Menu ("Move to…") on the Card; add DnD once a keyboard-accessible library is chosen.
+ * shortcut: no drag-and-drop. Move cards with a Menu ("Move to…") on the Card; add DnD once a keyboard-accessible library is chosen.
  * Tokens: kanban-board.* . Spec: specs/kanban-board/index.md
  */
 export const KanbanBoard = forwardRef<HTMLDivElement, KanbanBoardProps>(({ children, ...props }, ref) => (

@@ -5,14 +5,14 @@ export interface ReasoningTraceProps {
   children: React.ReactNode;
   label?: string;
   defaultOpen?: boolean;
-  /** Currently producing thought — shows "Thinking…" and sets aria-busy. */
+  /** Currently producing thought: shows "Thinking…" and sets aria-busy. */
   streaming?: boolean;
-  /** Completed duration in ms — renders "Thought for 1.2s". */
+  /** Completed duration in ms: renders "Thought for 1.2s". */
   durationMs?: number;
 }
 
 /**
- * Clementine ReasoningTrace — a collapsible, de-emphasized view of the model's
+ * Clementine ReasoningTrace: a collapsible, de-emphasized view of the model's
  * intermediate "thinking".
  *
  * Collapsed by default; the toggle is a real button with `aria-expanded`. Content is

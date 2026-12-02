@@ -1,6 +1,6 @@
 // WCAG 2.1 contrast audit for the Clementine token system.
 //
-// Contrast is a property of token *pairs*, not individual nodes — so we resolve
+// Contrast is a property of token *pairs*, not individual nodes, so we resolve
 // every semantic token to hex (light + dark) and check the foreground-on-
 // background pairs the components actually use. Fixing a failing pair at the
 // token tier propagates to every component that binds it.
@@ -11,7 +11,7 @@
 // Thresholds (WCAG 2.1 AA):
 //   normal text  ≥ 4.5:1
 //   large text   ≥ 3.0:1   (≥18.66px bold or ≥24px)
-//   UI / graphic ≥ 3.0:1   (borders, focus rings, icons — 1.4.11)
+//   UI / graphic ≥ 3.0:1   (borders, focus rings, icons. 1.4.11)
 
 import { readFileSync, readdirSync } from 'node:fs';
 import { join, dirname } from 'node:path';

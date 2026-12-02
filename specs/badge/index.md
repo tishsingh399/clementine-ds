@@ -10,7 +10,7 @@ category: Component
 required_aria: []
 
 semantic_parts:
-  root:  Outer <span> — owns padding, radius, fill
+  root:  Outer <span>. Owns padding, radius, fill
   label: Text content
 
 token_contract:
@@ -62,13 +62,13 @@ pages_used_in: []
 
 ## 1. Purpose & Intent
 
-Non-interactive label that communicates status, severity, or count. Never clickable — if it needs to be tappable, use Button.
+Non-interactive label that communicates status, severity, or count. Never clickable. If it needs to be tappable, use Button.
 
 ## 2. Required Contract
 
 ### 2.1 Required ARIA
 
-None — Badge is presentational. If it conveys status critical to the surrounding context, the parent should expose that via its own label.
+None, Badge is presentational. If it conveys status critical to the surrounding context, the parent should expose that via its own label.
 
 ### 2.2 Token Bindings
 

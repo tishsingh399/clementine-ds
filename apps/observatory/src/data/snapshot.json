@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-07-01T05:08:08.336Z",
+  "generated_at": "2026-12-02T04:30:13.052Z",
   "repo": "tishsingh399/clementine-ds",
   "surfaces": {
     "storybook": "https://clementine-ds-storybook.vercel.app",
@@ -10,7 +10,7 @@
     "cli": "https://github.com/tishsingh399/agentic-spec"
   },
   "scoreboard": {
-    "quality": 79,
+    "quality": 82,
     "drift": 100,
     "coverage": 100
   },
@@ -60,13 +60,13 @@
   ],
   "composer": {
     "patterns": 22,
-    "needs_input": 8
+    "needs_input": 0
   },
   "evaluator": {
     "rules_passing": 15,
     "rules_total": 15,
-    "checks_passing": 113,
-    "checks_total": 121
+    "checks_passing": 126,
+    "checks_total": 126
   },
   "validators": [
     {
@@ -147,117 +147,117 @@
   ],
   "recent_changes": [
     {
-      "hash": "787bd72b",
-      "when": "10 hours ago",
-      "subject": "feat(theme): route Badge through component tokens (#48)"
+      "hash": "9ff0c3ca",
+      "when": "13 days ago",
+      "subject": "loop: heal mechanical drift (regenerated derivable files) (#160)"
     },
     {
-      "hash": "1e615e47",
-      "when": "2 days ago",
-      "subject": "Make the 3-tier token cascade real at runtime + honesty gates (P0–P3)"
+      "hash": "f35e1cbf",
+      "when": "2 weeks ago",
+      "subject": "loop: heal mechanical drift (regenerated derivable files) (#159)"
     },
     {
-      "hash": "0d1f8525",
-      "when": "3 weeks ago",
-      "subject": "fix(a11y): resolve all WCAG AA contrast failures at the token tier"
+      "hash": "915c98c8",
+      "when": "2 weeks ago",
+      "subject": "feat: brand remix, re-theme Clementine from one colour with contrast checks (#155)"
     },
     {
-      "hash": "fd888114",
-      "when": "3 weeks ago",
-      "subject": "HANDOFF Step 3: 7 dependency-gated components (114 → 121)"
+      "hash": "cdf3c52b",
+      "when": "2 weeks ago",
+      "subject": "feat(tabs): wire tabs.* tokens into the theme (#154)"
     },
     {
-      "hash": "5ff6266f",
-      "when": "3 weeks ago",
-      "subject": "Post-merge verification fixes: nested specs, YAML repair, fresh snapshot"
+      "hash": "5360ae4f",
+      "when": "2 weeks ago",
+      "subject": "feat(tabs): keep horizontal tabs on one row and scroll, with chevrons (#153)"
     },
     {
-      "hash": "a355f020",
-      "when": "3 weeks ago",
-      "subject": "Wave I — states & form glue (10 components)"
+      "hash": "055c7e60",
+      "when": "2 weeks ago",
+      "subject": "fix: Button, TextInput and Badge match Figma (and Figma matches code) (#145)"
     },
     {
-      "hash": "817ea235",
-      "when": "3 weeks ago",
-      "subject": "Wave H — 14 Part 2 enterprise components"
+      "hash": "d69b9887",
+      "when": "2 weeks ago",
+      "subject": "feat(tokens): spacing/gap/radius scale steps bound across the Figma library (#144)"
     },
     {
-      "hash": "320c4a3e",
-      "when": "3 weeks ago",
-      "subject": "Wave G — 16 Part 4 patterns (agentic + governance)"
+      "hash": "b54fb9bf",
+      "when": "2 weeks ago",
+      "subject": "feat(validate): spec freshness gate + review queue; Table nesting contract (#142)"
     },
     {
-      "hash": "bb313e94",
-      "when": "3 weeks ago",
-      "subject": "Wave F — 14 Part 3 AI long-tail components"
+      "hash": "07c6eadf",
+      "when": "2 weeks ago",
+      "subject": "loop: heal mechanical drift (regenerated derivable files) (#152)"
     },
     {
-      "hash": "e0fbac36",
-      "when": "3 weeks ago",
-      "subject": "Wave E — 13 Part 1 finishers (foundation ~complete)"
+      "hash": "78fc74e8",
+      "when": "2 weeks ago",
+      "subject": "loop: heal mechanical drift (regenerated derivable files) (#151)"
     },
     {
-      "hash": "71e5fe64",
-      "when": "3 weeks ago",
-      "subject": "Wave D (6 AI surfaces) + guidance backfill — 63 components, full parity"
+      "hash": "cb299743",
+      "when": "4 weeks ago",
+      "subject": "loop: heal mechanical drift (regenerated derivable files) (#150)"
     },
     {
-      "hash": "7082f088",
-      "when": "3 weeks ago",
-      "subject": "Wave C — 5 data display components (full pipeline)"
+      "hash": "5326a4d5",
+      "when": "6 weeks ago",
+      "subject": "feat(validate): text-role tokens must resolve through text.* (#136)"
     },
     {
-      "hash": "75264537",
-      "when": "3 weeks ago",
-      "subject": "Wave B — 9 form input components (full pipeline)"
+      "hash": "23811891",
+      "when": "6 weeks ago",
+      "subject": "loop: heal mechanical drift (regenerated derivable files) (#147)"
     },
     {
-      "hash": "bdb1ba8d",
-      "when": "3 weeks ago",
-      "subject": "Wave A — 12 core staple components (full pipeline)"
+      "hash": "a12ce8a6",
+      "when": "6 weeks ago",
+      "subject": "chore: neutral names in mock data (#137)"
     },
     {
-      "hash": "fb8f7577",
-      "when": "3 weeks ago",
-      "subject": "Build AI-ready design system: 9 trays, 31 components, hooks + system docs"
+      "hash": "5a91405f",
+      "when": "6 weeks ago",
+      "subject": "feat: worked examples for 7 app types, and the 5 components they needed (#135)"
     }
   ],
   "recent_scans": [
     {
-      "hash": "1ba8c481",
-      "when": "15 hours ago",
-      "subject": "build(deps): bump actions/upload-artifact from 4 to 7 (#45)"
-    },
-    {
-      "hash": "5fcfa902",
-      "when": "15 hours ago",
-      "subject": "build(deps): bump actions/checkout from 4 to 7 (#32)"
-    },
-    {
-      "hash": "84bd01ac",
-      "when": "2 days ago",
-      "subject": "Painted-DOM parity harness (Phase 4)"
-    },
-    {
-      "hash": "1e615e47",
-      "when": "2 days ago",
-      "subject": "Make the 3-tier token cascade real at runtime + honesty gates (P0–P3)"
-    },
-    {
-      "hash": "985c9482",
+      "hash": "b54fb9bf",
       "when": "2 weeks ago",
-      "subject": "ci: move a11y from a CI job to a local check (pnpm a11y)"
+      "subject": "feat(validate): spec freshness gate + review queue; Table nesting contract (#142)"
+    },
+    {
+      "hash": "354e0f1b",
+      "when": "7 weeks ago",
+      "subject": "ci: gate the checks the docs claim, drop unpinned validator job"
+    },
+    {
+      "hash": "4c5e7f52",
+      "when": "8 weeks ago",
+      "subject": "feat(loop): re-verify specs from evidence instead of typed dates"
+    },
+    {
+      "hash": "39586954",
+      "when": "5 months ago",
+      "subject": "feat: ratchet parity gates (#85)"
+    },
+    {
+      "hash": "e99dd5a9",
+      "when": "5 months ago",
+      "subject": "feat(tokens): generate typed token exports (#81)"
     }
   ],
   "totals": {
-    "specs": 121,
-    "ai_ready": 113,
+    "specs": 126,
+    "ai_ready": 126,
     "in_progress": 0,
-    "draft": 8,
+    "draft": 0,
     "patterns": 22,
     "tokens": {
-      "primitives": 89,
-      "semantic": 32,
+      "primitives": 370,
+      "semantic": 96,
       "components": {
         "accordion": 8,
         "activity-feed": 3,
@@ -271,11 +271,11 @@
         "audit-log-viewer": 5,
         "autocomplete": 8,
         "avatar": 5,
-        "badge": 10,
+        "badge": 13,
         "breadcrumbs": 3,
         "bulk-action-bar": 3,
         "button-group": 1,
-        "button": 16,
+        "button": 19,
         "calendar": 7,
         "card": 7,
         "carousel": 7,
@@ -287,6 +287,7 @@
         "code-block": 6,
         "code": 3,
         "color-input": 5,
+        "command-palette": 7,
         "comment-thread": 3,
         "composer": 8,
         "confidence-meter": 5,
@@ -316,6 +317,8 @@
         "image": 2,
         "indicator": 2,
         "inline-message": 5,
+        "json-viewer": 6,
+        "kanban-board": 6,
         "kbd": 4,
         "list": 2,
         "loader": 1,
@@ -370,26 +373,28 @@
         "table": 7,
         "tabs": 7,
         "tags-input": 8,
-        "text-input": 11,
+        "text-input": 14,
         "textarea": 10,
         "theme-icon": 3,
+        "time-range-picker": 5,
         "timeline": 5,
         "toast": 9,
         "tool-call-card": 9,
         "tooltip": 5,
+        "trace-tree": 7,
         "tree": 4,
         "undo-bar": 2,
         "validation-message": 4
       }
     },
-    "avg_health": 79
+    "avg_health": 82
   },
   "specs": [
     {
       "name": "button",
       "component": "button",
       "status": "AI-Ready",
-      "last_verified": "2026-06-08T00:00:00.000Z",
+      "last_verified": "2026-11-17T00:00:00.000Z",
       "category": "Component",
       "required_aria": [
         "aria-label",
@@ -397,8 +402,8 @@
         "aria-busy"
       ],
       "semantic_parts": {
-        "root": "The native <button> element — owns interactive state, focus ring, padding, sizing",
-        "icon-leading": "Optional leading icon (left of label) — replaces with spinner in loading state",
+        "root": "The native <button> element. Owns interactive state, focus ring, padding, sizing",
+        "icon-leading": "Optional leading icon (left of label). Replaces with spinner in loading state",
         "label": "The text content of the button",
         "icon-trailing": "Optional trailing icon (right of label)",
         "spinner": "Loading-state indicator that replaces icon-leading"
@@ -414,11 +419,15 @@
         "button.bg-outline.hover",
         "button.fg.on-filled",
         "button.fg.on-outline",
+        "button.fg.on-subtle",
         "button.fg.disabled",
         "button.border.default",
         "button.border.hover",
         "button.border.focus",
-        "button.radius"
+        "button.radius",
+        "button.height.sm",
+        "button.height.md",
+        "button.height.lg"
       ],
       "interaction_states": [
         "default",
@@ -465,7 +474,84 @@
         "settings",
         "list-view"
       ],
-      "tokens_count": 15,
+      "tokens_count": 19,
+      "components_used": [],
+      "trust_level": 4,
+      "health_score": 100
+    },
+    {
+      "name": "checkbox",
+      "component": "checkbox",
+      "status": "AI-Ready",
+      "last_verified": "2026-11-18T00:00:00.000Z",
+      "category": "Component",
+      "required_aria": [
+        "aria-checked",
+        "aria-disabled",
+        "aria-describedby"
+      ],
+      "semantic_parts": {
+        "root": "Native <input type=\"checkbox\"> wrapper",
+        "box": "The visible square that shows checked/indeterminate/unchecked",
+        "check": "The checkmark glyph",
+        "label": "The text label (clickable target)",
+        "description": "Optional helper text under the label"
+      },
+      "token_contract": [
+        "checkbox.bg.unchecked",
+        "checkbox.bg.checked",
+        "checkbox.bg.indeterminate",
+        "checkbox.bg.disabled",
+        "checkbox.check",
+        "checkbox.border.default",
+        "checkbox.border.focus",
+        "checkbox.border.error",
+        "checkbox.fg.label",
+        "checkbox.fg.description",
+        "checkbox.fg.error",
+        "checkbox.radius"
+      ],
+      "interaction_states": [
+        "default",
+        "hover",
+        "focus",
+        "checked",
+        "indeterminate",
+        "disabled",
+        "error"
+      ],
+      "checks": {
+        "aria_correct": true,
+        "structure_correct": true,
+        "states_complete": true,
+        "tokens_valid": true,
+        "no_invented_styles": true
+      },
+      "sources": {
+        "react": {
+          "path": "packages/ui/src/components/Checkbox.tsx",
+          "underlying_library": "mantine",
+          "exports": [
+            "Checkbox"
+          ]
+        },
+        "storybook": {
+          "path": "apps/storybook/stories/Checkbox.stories.tsx"
+        },
+        "tokens": {
+          "primitives": "packages/tokens/src/primitives.json",
+          "semantic_light": "packages/tokens/src/semantic-light.json",
+          "semantic_dark": "packages/tokens/src/semantic-dark.json",
+          "component": "packages/tokens/src/components/checkbox.json"
+        }
+      },
+      "patterns_used_in": [
+        "form",
+        "filter-list",
+        "settings-row"
+      ],
+      "pages_used_in": [],
+      "tokens_count": 12,
       "components_used": [],
       "trust_level": 4,
       "health_score": 100
@@ -474,7 +560,7 @@
       "name": "date-picker",
       "component": "date-picker",
       "status": "AI-Ready",
-      "last_verified": "2026-06-11T00:00:00.000Z",
+      "last_verified": "2026-11-05T00:00:00.000Z",
       "category": "Component",
       "required_aria": [
         "role",
@@ -545,10 +631,248 @@
       "health_score": 100
     },
     {
+      "name": "select",
+      "component": "select",
+      "status": "AI-Ready",
+      "last_verified": "2026-11-05T00:00:00.000Z",
+      "category": "Component",
+      "required_aria": [
+        "role",
+        "aria-expanded",
+        "aria-controls",
+        "aria-activedescendant"
+      ],
+      "semantic_parts": {
+        "root": "Trigger button that opens the popover",
+        "value": "Display of the current selection",
+        "caret": "Down chevron icon",
+        "popover": "Floating list of options",
+        "option": "Single option row",
+        "empty-state": "Shown when no options match"
+      },
+      "token_contract": [
+        "select.bg.trigger",
+        "select.bg.trigger-disabled",
+        "select.bg.popover",
+        "select.option.bg-default",
+        "select.option.bg-hover",
+        "select.option.bg-selected",
+        "select.option.fg-default",
+        "select.option.fg-selected",
+        "select.fg.value",
+        "select.fg.placeholder",
+        "select.border.default",
+        "select.border.focus",
+        "select.border.error",
+        "select.ring",
+        "select.radius"
+      ],
+      "interaction_states": [
+        "default",
+        "hover",
+        "focus",
+        "open",
+        "disabled",
+        "error"
+      ],
+      "checks": {
+        "aria_correct": true,
+        "structure_correct": true,
+        "states_complete": true,
+        "tokens_valid": true,
+        "no_invented_styles": true
+      },
+      "sources": {
+        "react": {
+          "path": "packages/ui/src/components/Select.tsx",
+          "underlying_library": "mantine",
+          "exports": [
+            "Select"
+          ]
+        },
+        "storybook": {
+          "path": "apps/storybook/stories/Select.stories.tsx"
+        },
+        "tokens": {
+          "primitives": "packages/tokens/src/primitives.json",
+          "semantic_light": "packages/tokens/src/semantic-light.json",
+          "semantic_dark": "packages/tokens/src/semantic-dark.json",
+          "component": "packages/tokens/src/components/select.json"
+        }
+      },
+      "patterns_used_in": [
+        "form",
+        "filter-bar",
+        "table-row-editor"
+      ],
+      "pages_used_in": [],
+      "tokens_count": 15,
+      "components_used": [],
+      "trust_level": 4,
+      "health_score": 100
+    },
+    {
+      "name": "text-input",
+      "component": "text-input",
+      "status": "AI-Ready",
+      "last_verified": "2026-11-05T00:00:00.000Z",
+      "category": "Component",
+      "required_aria": [
+        "aria-invalid",
+        "aria-describedby",
+        "aria-required",
+        "aria-disabled"
+      ],
+      "semantic_parts": {
+        "label": "<label> tied to the input via for/id",
+        "root": "Outer wrapper that owns the border + focus ring",
+        "input": "Native <input type=\"text\"> (or email, password, etc.)",
+        "icon-leading": "Optional leading icon",
+        "icon-trailing": "Optional trailing icon (clear button, status indicator)",
+        "helper": "Helper or error text under the input"
+      },
+      "token_contract": [
+        "text-input.bg.default",
+        "text-input.bg.disabled",
+        "text-input.fg.value",
+        "text-input.fg.placeholder",
+        "text-input.fg.disabled",
+        "text-input.border.default",
+        "text-input.border.hover",
+        "text-input.border.focus",
+        "text-input.border.error",
+        "text-input.ring",
+        "text-input.radius",
+        "text-input.height.sm",
+        "text-input.height.md",
+        "text-input.height.lg"
+      ],
+      "interaction_states": [
+        "default",
+        "hover",
+        "focus",
+        "filled",
+        "disabled",
+        "error",
+        "loading"
+      ],
+      "checks": {
+        "aria_correct": true,
+        "structure_correct": true,
+        "states_complete": true,
+        "tokens_valid": true,
+        "no_invented_styles": true
+      },
+      "sources": {
+        "react": {
+          "path": "packages/ui/src/components/TextInput.tsx",
+          "underlying_library": "mantine",
+          "exports": [
+            "TextInput"
+          ]
+        },
+        "storybook": {
+          "path": "apps/storybook/stories/TextInput.stories.tsx"
+        },
+        "tokens": {
+          "primitives": "packages/tokens/src/primitives.json",
+          "semantic_light": "packages/tokens/src/semantic-light.json",
+          "semantic_dark": "packages/tokens/src/semantic-dark.json",
+          "component": "packages/tokens/src/components/text-input.json"
+        }
+      },
+      "patterns_used_in": [
+        "form",
+        "search-bar",
+        "filter-bar",
+        "table-row-editor"
+      ],
+      "pages_used_in": [],
+      "tokens_count": 14,
+      "components_used": [],
+      "trust_level": 4,
+      "health_score": 100
+    },
+    {
+      "name": "textarea",
+      "component": "textarea",
+      "status": "AI-Ready",
+      "last_verified": "2026-11-05T00:00:00.000Z",
+      "category": "Component",
+      "required_aria": [
+        "aria-invalid",
+        "aria-describedby",
+        "aria-required",
+        "aria-disabled"
+      ],
+      "semantic_parts": {
+        "label": "<label> tied to the textarea via for/id",
+        "root": "Outer wrapper that owns border + focus ring",
+        "textarea": "Native <textarea>",
+        "counter": "Optional character counter (bottom right)",
+        "helper": "Helper or error text"
+      },
+      "token_contract": [
+        "textarea.bg.default",
+        "textarea.bg.disabled",
+        "textarea.fg.value",
+        "textarea.fg.placeholder",
+        "textarea.fg.disabled",
+        "textarea.border.default",
+        "textarea.border.focus",
+        "textarea.border.error",
+        "textarea.ring",
+        "textarea.radius"
+      ],
+      "interaction_states": [
+        "default",
+        "hover",
+        "focus",
+        "filled",
+        "disabled",
+        "error"
+      ],
+      "checks": {
+        "aria_correct": true,
+        "structure_correct": true,
+        "states_complete": true,
+        "tokens_valid": true,
+        "no_invented_styles": true
+      },
+      "sources": {
+        "react": {
+          "path": "packages/ui/src/components/Textarea.tsx",
+          "underlying_library": "mantine",
+          "exports": [
+            "Textarea"
+          ]
+        },
+        "storybook": {
+          "path": "apps/storybook/stories/Textarea.stories.tsx"
+        },
+        "tokens": {
+          "primitives": "packages/tokens/src/primitives.json",
+          "semantic_light": "packages/tokens/src/semantic-light.json",
+          "semantic_dark": "packages/tokens/src/semantic-dark.json",
+          "component": "packages/tokens/src/components/textarea.json"
+        }
+      },
+      "patterns_used_in": [
+        "form",
+        "comment-box",
+        "note-editor"
+      ],
+      "pages_used_in": [],
+      "tokens_count": 10,
+      "components_used": [],
+      "trust_level": 4,
+      "health_score": 100
+    },
+    {
       "name": "date-input",
       "component": "date-input",
       "status": "AI-Ready",
-      "last_verified": "2026-06-11T00:00:00.000Z",
+      "last_verified": "2026-11-05T00:00:00.000Z",
       "category": "Component",
       "required_aria": [
         "aria-invalid",
@@ -619,7 +943,7 @@
       "name": "menu",
       "component": "menu",
       "status": "AI-Ready",
-      "last_verified": "2026-06-10T00:00:00.000Z",
+      "last_verified": "2026-11-18T00:00:00.000Z",
       "category": "Component",
       "required_aria": [
         "aria-haspopup",
@@ -627,10 +951,10 @@
         "role"
       ],
       "semantic_parts": {
-        "root": "The Menu controller — owns open state and positioning",
+        "root": "The Menu controller. Owns open state and positioning",
         "target": "The trigger element (button) that opens the dropdown",
-        "dropdown": "The floating surface — role=\"menu\"",
-        "item": "An action — role=\"menuitem\"",
+        "dropdown": "The floating surface. Role=\"menu\"",
+        "item": "An action. Role=\"menuitem\"",
         "label": "A non-interactive group heading inside the dropdown",
         "divider": "A separator between item groups"
       },
@@ -707,7 +1031,7 @@
       "name": "multi-select",
       "component": "multi-select",
       "status": "AI-Ready",
-      "last_verified": "2026-06-10T00:00:00.000Z",
+      "last_verified": "2026-11-05T00:00:00.000Z",
       "category": "Component",
       "required_aria": [
         "role",
@@ -776,7 +1100,7 @@
       "name": "accordion",
       "component": "accordion",
       "status": "AI-Ready",
-      "last_verified": "2026-06-10T00:00:00.000Z",
+      "last_verified": "2026-11-05T00:00:00.000Z",
       "category": "Component",
       "required_aria": [
         "aria-expanded",
@@ -784,9 +1108,9 @@
         "aria-labelledby"
       ],
       "semantic_parts": {
-        "root": "The Accordion wrapper — owns variant and spacing",
+        "root": "The Accordion wrapper. Owns variant and spacing",
         "item": "A single collapsible section",
-        "control": "The header — a native <button> that toggles the panel",
+        "control": "The header. A native <button> that toggles the panel",
         "chevron": "The rotation indicator on the control",
         "panel": "The collapsible region revealed by the control",
         "label": "The control's text content"
@@ -859,7 +1183,7 @@
       "name": "autocomplete",
       "component": "autocomplete",
       "status": "AI-Ready",
-      "last_verified": "2026-06-10T00:00:00.000Z",
+      "last_verified": "2026-11-16T00:00:00.000Z",
       "category": "Component",
       "required_aria": [
         "role",
@@ -937,7 +1261,7 @@
       "name": "tool-call-card",
       "component": "tool-call-card",
       "status": "AI-Ready",
-      "last_verified": "2026-06-10T00:00:00.000Z",
+      "last_verified": "2026-11-05T00:00:00.000Z",
       "category": "AI Surface",
       "required_aria": [
         "aria-expanded"
@@ -1007,7 +1331,7 @@
       "name": "chart",
       "component": "chart",
       "status": "AI-Ready",
-      "last_verified": "2026-06-11T00:00:00.000Z",
+      "last_verified": "2026-11-05T00:00:00.000Z",
       "category": "Component",
       "required_aria": [
         "img role or table fallback",
@@ -1079,10 +1403,91 @@
       "health_score": 94
     },
     {
+      "name": "command-palette",
+      "component": "command-palette",
+      "status": "AI-Ready",
+      "last_verified": "2026-11-19T00:00:00.000Z",
+      "category": "Component",
+      "required_aria": [
+        "role=combobox",
+        "aria-controls",
+        "aria-activedescendant",
+        "role=listbox",
+        "role=option",
+        "aria-selected"
+      ],
+      "semantic_parts": {
+        "root": "the dialog (Clementine Modal). Owns focus trap, Esc, overlay",
+        "input": "the search box; keeps focus while arrows move the highlight",
+        "list": "the listbox of results",
+        "group-label": "heading above a group of commands",
+        "item": "one command row",
+        "shortcut": "keyboard hint at the end of a row (display only)",
+        "empty": "message when nothing matches"
+      },
+      "token_contract": [
+        "command-palette.bg",
+        "command-palette.border",
+        "command-palette.item-fg",
+        "command-palette.item-bg-active",
+        "command-palette.group-label",
+        "command-palette.shortcut",
+        "command-palette.empty"
+      ],
+      "interaction_states": [
+        "default",
+        "closed",
+        "open",
+        "empty",
+        "active-item"
+      ],
+      "checks": {
+        "aria_correct": true,
+        "structure_correct": true,
+        "states_complete": true,
+        "tokens_valid": true,
+        "no_invented_styles": true
+      },
+      "sources": {
+        "react": {
+          "path": "packages/ui/src/components/CommandPalette.tsx",
+          "underlying_library": "custom (Mantine primitives + tokens)",
+          "exports": [
+            "CommandPalette",
+            "CommandPaletteProps",
+            "CommandItem",
+            "filterCommands"
+          ]
+        },
+        "storybook": {
+          "path": "apps/storybook/stories/CommandPalette.stories.tsx"
+        },
+        "tokens": {
+          "component": "packages/tokens/src/components/command-palette.json",
+          "semantic_light": "packages/tokens/src/semantic-light.json",
+          "semantic_dark": "packages/tokens/src/semantic-dark.json"
+        }
+      },
+      "patterns_used_in": [
+        "command-launcher",
+        "global-search"
+      ],
+      "pages_used_in": [
+        "issue-board",
+        "dashboard",
+        "doc-page",
+        "trace-explorer"
+      ],
+      "tokens_count": 7,
+      "components_used": [],
+      "trust_level": 4,
+      "health_score": 94
+    },
+    {
       "name": "composer",
       "component": "composer",
       "status": "AI-Ready",
-      "last_verified": "2026-06-10T00:00:00.000Z",
+      "last_verified": "2026-11-05T00:00:00.000Z",
       "category": "AI Surface",
       "required_aria": [
         "aria-label"
@@ -1150,7 +1555,7 @@
       "name": "pagination",
       "component": "pagination",
       "status": "AI-Ready",
-      "last_verified": "2026-06-10T00:00:00.000Z",
+      "last_verified": "2026-11-05T00:00:00.000Z",
       "category": "Component",
       "required_aria": [
         "aria-label",
@@ -1220,10 +1625,232 @@
       "health_score": 94
     },
     {
+      "name": "radio",
+      "component": "radio",
+      "status": "AI-Ready",
+      "last_verified": "2026-11-05T00:00:00.000Z",
+      "category": "Component",
+      "required_aria": [
+        "role",
+        "aria-checked",
+        "aria-disabled"
+      ],
+      "semantic_parts": {
+        "group": "Outer wrapper that owns the role=\"radiogroup\"",
+        "root": "Native <input type=\"radio\">",
+        "circle": "Visible outer ring",
+        "dot": "Inner filled circle (checked state)",
+        "label": "Text label (clickable)"
+      },
+      "token_contract": [
+        "radio.bg.unchecked",
+        "radio.bg.disabled",
+        "radio.dot.checked",
+        "radio.border.default",
+        "radio.border.checked",
+        "radio.border.focus",
+        "radio.fg.label"
+      ],
+      "interaction_states": [
+        "default",
+        "hover",
+        "focus",
+        "checked",
+        "disabled"
+      ],
+      "checks": {
+        "aria_correct": true,
+        "structure_correct": true,
+        "states_complete": true,
+        "tokens_valid": true,
+        "no_invented_styles": true
+      },
+      "sources": {
+        "react": {
+          "path": "packages/ui/src/components/Radio.tsx",
+          "underlying_library": "mantine",
+          "exports": [
+            "Radio"
+          ]
+        },
+        "storybook": {
+          "path": "apps/storybook/stories/Radio.stories.tsx"
+        },
+        "tokens": {
+          "primitives": "packages/tokens/src/primitives.json",
+          "semantic_light": "packages/tokens/src/semantic-light.json",
+          "semantic_dark": "packages/tokens/src/semantic-dark.json",
+          "component": "packages/tokens/src/components/radio.json"
+        }
+      },
+      "patterns_used_in": [
+        "form",
+        "segmented-choice"
+      ],
+      "pages_used_in": [],
+      "tokens_count": 7,
+      "components_used": [],
+      "trust_level": 4,
+      "health_score": 94
+    },
+    {
+      "name": "tabs",
+      "component": "tabs",
+      "status": "AI-Ready",
+      "last_verified": "2026-11-17T00:00:00.000Z",
+      "category": "Component",
+      "required_aria": [
+        "role",
+        "aria-selected",
+        "aria-controls",
+        "aria-labelledby"
+      ],
+      "semantic_parts": {
+        "list": "Outer <div role=\"tablist\">",
+        "tab": "Single <button role=\"tab\">",
+        "indicator": "Active-tab underline / pill",
+        "panel": "<div role=\"tabpanel\"> revealed by the active tab",
+        "scroll-control": "Pointer-only chevron shown on a side of an overflowing horizontal list that has hidden tabs"
+      },
+      "token_contract": [
+        "tabs.indicator.active",
+        "tabs.fg.active",
+        "tabs.fg.inactive",
+        "tabs.fg.hover",
+        "tabs.fg.disabled",
+        "tabs.border.list",
+        "tabs.border.focus"
+      ],
+      "interaction_states": [
+        "default",
+        "hover",
+        "focus",
+        "selected",
+        "disabled"
+      ],
+      "checks": {
+        "aria_correct": true,
+        "structure_correct": true,
+        "states_complete": true,
+        "tokens_valid": true,
+        "no_invented_styles": true
+      },
+      "sources": {
+        "react": {
+          "path": "packages/ui/src/components/Tabs.tsx",
+          "underlying_library": "mantine",
+          "exports": [
+            "Tabs",
+            "TabsList",
+            "TabsTab",
+            "TabsPanel"
+          ]
+        },
+        "storybook": {
+          "path": "apps/storybook/stories/Tabs.stories.tsx"
+        },
+        "tokens": {
+          "primitives": "packages/tokens/src/primitives.json",
+          "semantic_light": "packages/tokens/src/semantic-light.json",
+          "semantic_dark": "packages/tokens/src/semantic-dark.json",
+          "component": "packages/tokens/src/components/tabs.json"
+        }
+      },
+      "patterns_used_in": [
+        "settings-page",
+        "object-details",
+        "dashboard"
+      ],
+      "pages_used_in": [],
+      "tokens_count": 7,
+      "components_used": [],
+      "trust_level": 4,
+      "health_score": 94
+    },
+    {
+      "name": "trace-tree",
+      "component": "trace-tree",
+      "status": "AI-Ready",
+      "last_verified": "2026-11-19T00:00:00.000Z",
+      "category": "Component",
+      "required_aria": [
+        "role=tree",
+        "role=treeitem",
+        "aria-level",
+        "aria-expanded",
+        "aria-selected"
+      ],
+      "semantic_parts": {
+        "root": "the tree (role=tree)",
+        "row": "one span (treeitem). Chevron, type badge, name, duration",
+        "type": "span kind badge (agent, llm, tool, retrieval)",
+        "duration": "formatted span duration",
+        "track": "the shared time axis behind the bar",
+        "bar": "the span's position and length on the axis",
+        "guide": "indent guide for leaf spans"
+      },
+      "token_contract": [
+        "trace-tree.fg",
+        "trace-tree.row-bg-selected",
+        "trace-tree.track",
+        "trace-tree.bar",
+        "trace-tree.bar-error",
+        "trace-tree.duration",
+        "trace-tree.guide"
+      ],
+      "interaction_states": [
+        "default",
+        "expanded",
+        "collapsed",
+        "selected",
+        "error"
+      ],
+      "checks": {
+        "aria_correct": true,
+        "structure_correct": true,
+        "states_complete": true,
+        "tokens_valid": true,
+        "no_invented_styles": true
+      },
+      "sources": {
+        "react": {
+          "path": "packages/ui/src/components/TraceTree.tsx",
+          "underlying_library": "custom (Mantine primitives + tokens)",
+          "exports": [
+            "TraceTree",
+            "TraceTreeProps",
+            "TraceSpan",
+            "visibleSpanRows",
+            "formatDuration"
+          ]
+        },
+        "storybook": {
+          "path": "apps/storybook/stories/TraceTree.stories.tsx"
+        },
+        "tokens": {
+          "component": "packages/tokens/src/components/trace-tree.json",
+          "semantic_light": "packages/tokens/src/semantic-light.json",
+          "semantic_dark": "packages/tokens/src/semantic-dark.json"
+        }
+      },
+      "patterns_used_in": [
+        "agent-run-inspector",
+        "distributed-tracing"
+      ],
+      "pages_used_in": [
+        "trace-explorer",
+        "agent-chat"
+      ],
+      "tokens_count": 7,
+      "components_used": [],
+      "trust_level": 4,
+      "health_score": 94
+    },
+    {
       "name": "message",
       "component": "message",
       "status": "AI-Ready",
-      "last_verified": "2026-06-10T00:00:00.000Z",
+      "last_verified": "2026-11-05T00:00:00.000Z",
       "category": "AI Surface",
       "required_aria": [
         "aria-busy"
@@ -1289,10 +1916,82 @@
       "health_score": 93
     },
     {
+      "name": "modal",
+      "component": "modal",
+      "status": "AI-Ready",
+      "last_verified": "2026-11-05T00:00:00.000Z",
+      "category": "Component",
+      "required_aria": [
+        "role",
+        "aria-modal",
+        "aria-labelledby",
+        "aria-describedby"
+      ],
+      "semantic_parts": {
+        "overlay": "Backdrop layer (dims the page underneath)",
+        "dialog": "The modal container. Owns elevation, radius, focus trap",
+        "header": "Title row + close button",
+        "body": "Main content",
+        "description": "Supporting text under the title (ModalDescription, modal.fg.secondary)",
+        "footer": "Decision row (ModalFooter), Cancel first, then the committing action"
+      },
+      "token_contract": [
+        "modal.bg",
+        "modal.overlay",
+        "modal.fg.title",
+        "modal.fg.body",
+        "modal.fg.secondary",
+        "modal.border.divider",
+        "modal.ring",
+        "modal.radius"
+      ],
+      "interaction_states": [
+        "closed",
+        "opening",
+        "open",
+        "closing"
+      ],
+      "checks": {
+        "aria_correct": true,
+        "structure_correct": true,
+        "states_complete": true,
+        "tokens_valid": true,
+        "no_invented_styles": true
+      },
+      "sources": {
+        "react": {
+          "path": "packages/ui/src/components/Modal.tsx",
+          "underlying_library": "mantine",
+          "exports": [
+            "Modal"
+          ]
+        },
+        "storybook": {
+          "path": "apps/storybook/stories/Modal.stories.tsx"
+        },
+        "tokens": {
+          "primitives": "packages/tokens/src/primitives.json",
+          "semantic_light": "packages/tokens/src/semantic-light.json",
+          "semantic_dark": "packages/tokens/src/semantic-dark.json",
+          "component": "packages/tokens/src/components/modal.json"
+        }
+      },
+      "patterns_used_in": [
+        "confirm-dialog",
+        "edit-form",
+        "image-viewer"
+      ],
+      "pages_used_in": [],
+      "tokens_count": 8,
+      "components_used": [],
+      "trust_level": 4,
+      "health_score": 93
+    },
+    {
       "name": "chip",
       "component": "chip",
       "status": "AI-Ready",
-      "last_verified": "2026-06-10T00:00:00.000Z",
+      "last_verified": "2026-11-05T00:00:00.000Z",
       "category": "Component",
       "required_aria": [
         "role",
@@ -1353,10 +2052,77 @@
       "health_score": 92
     },
     {
+      "name": "switch",
+      "component": "switch",
+      "status": "AI-Ready",
+      "last_verified": "2026-11-05T00:00:00.000Z",
+      "category": "Component",
+      "required_aria": [
+        "role",
+        "aria-checked",
+        "aria-disabled"
+      ],
+      "semantic_parts": {
+        "root": "Native <input type=\"checkbox\" role=\"switch\">",
+        "track": "Outer pill that fills when on",
+        "thumb": "Sliding circle",
+        "label": "Optional text label"
+      },
+      "token_contract": [
+        "switch.track.on",
+        "switch.track.off",
+        "switch.track.disabled",
+        "switch.thumb.default",
+        "switch.border.focus",
+        "switch.fg.label"
+      ],
+      "interaction_states": [
+        "off",
+        "on",
+        "focus",
+        "hover",
+        "disabled"
+      ],
+      "checks": {
+        "aria_correct": true,
+        "structure_correct": true,
+        "states_complete": true,
+        "tokens_valid": true,
+        "no_invented_styles": true
+      },
+      "sources": {
+        "react": {
+          "path": "packages/ui/src/components/Switch.tsx",
+          "underlying_library": "mantine",
+          "exports": [
+            "Switch"
+          ]
+        },
+        "storybook": {
+          "path": "apps/storybook/stories/Switch.stories.tsx"
+        },
+        "tokens": {
+          "primitives": "packages/tokens/src/primitives.json",
+          "semantic_light": "packages/tokens/src/semantic-light.json",
+          "semantic_dark": "packages/tokens/src/semantic-dark.json",
+          "component": "packages/tokens/src/components/switch.json"
+        }
+      },
+      "patterns_used_in": [
+        "settings-row",
+        "feature-flag"
+      ],
+      "pages_used_in": [],
+      "tokens_count": 6,
+      "components_used": [],
+      "trust_level": 4,
+      "health_score": 92
+    },
+    {
       "name": "toast",
       "component": "toast",
       "status": "AI-Ready",
-      "last_verified": "2026-06-11T00:00:00.000Z",
+      "last_verified": "2026-11-05T00:00:00.000Z",
       "category": "Component",
       "required_aria": [
         "role",
@@ -1425,7 +2191,7 @@
       "name": "alert",
       "component": "alert",
       "status": "AI-Ready",
-      "last_verified": "2026-06-10T00:00:00.000Z",
+      "last_verified": "2026-11-05T00:00:00.000Z",
       "category": "Component",
       "required_aria": [
         "role",
@@ -1505,7 +2271,7 @@
       "name": "carousel",
       "component": "carousel",
       "status": "AI-Ready",
-      "last_verified": "2026-06-11T00:00:00.000Z",
+      "last_verified": "2026-11-05T00:00:00.000Z",
       "category": "Component",
       "required_aria": [
         "role region",
@@ -1569,7 +2335,7 @@
       "name": "stepper",
       "component": "stepper",
       "status": "AI-Ready",
-      "last_verified": "2026-06-10T00:00:00.000Z",
+      "last_verified": "2026-11-18T00:00:00.000Z",
       "category": "Component",
       "required_aria": [
         "aria-current"
@@ -1633,7 +2399,7 @@
       "name": "tags-input",
       "component": "tags-input",
       "status": "AI-Ready",
-      "last_verified": "2026-06-10T00:00:00.000Z",
+      "last_verified": "2026-11-05T00:00:00.000Z",
       "category": "Component",
       "required_aria": [
         "role",
@@ -1698,7 +2464,7 @@
       "name": "hitl-gate",
       "component": "hitl-gate",
       "status": "AI-Ready",
-      "last_verified": "2026-06-10T00:00:00.000Z",
+      "last_verified": "2026-11-05T00:00:00.000Z",
       "category": "AI Surface",
       "required_aria": [
         "role",
@@ -1764,10 +2530,83 @@
       "health_score": 90
     },
     {
+      "name": "time-range-picker",
+      "component": "time-range-picker",
+      "status": "AI-Ready",
+      "last_verified": "2026-11-19T00:00:00.000Z",
+      "category": "Component",
+      "required_aria": [
+        "aria-label",
+        "aria-pressed",
+        "role=group"
+      ],
+      "semantic_parts": {
+        "trigger": "button showing the active range (\"Last 6 hours\" or \"from → to\")",
+        "absolute": "the From / To form with Apply",
+        "quick": "the list of preset ranges",
+        "option": "one preset range (a toggle button)",
+        "divider": "rule between absolute and quick"
+      },
+      "token_contract": [
+        "time-range-picker.trigger-fg",
+        "time-range-picker.label",
+        "time-range-picker.option-fg",
+        "time-range-picker.option-bg-active",
+        "time-range-picker.divider"
+      ],
+      "interaction_states": [
+        "default",
+        "open",
+        "selected-range",
+        "absolute",
+        "invalid"
+      ],
+      "checks": {
+        "aria_correct": true,
+        "structure_correct": true,
+        "states_complete": true,
+        "tokens_valid": true,
+        "no_invented_styles": true
+      },
+      "sources": {
+        "react": {
+          "path": "packages/ui/src/components/TimeRangePicker.tsx",
+          "underlying_library": "custom (Mantine primitives + tokens)",
+          "exports": [
+            "TimeRangePicker",
+            "TimeRangePickerProps",
+            "TimeRange",
+            "QuickRange",
+            "DEFAULT_QUICK_RANGES"
+          ]
+        },
+        "storybook": {
+          "path": "apps/storybook/stories/TimeRangePicker.stories.tsx"
+        },
+        "tokens": {
+          "component": "packages/tokens/src/components/time-range-picker.json",
+          "semantic_light": "packages/tokens/src/semantic-light.json",
+          "semantic_dark": "packages/tokens/src/semantic-dark.json"
+        }
+      },
+      "patterns_used_in": [
+        "dashboard-toolbar",
+        "explorer-toolbar"
+      ],
+      "pages_used_in": [
+        "dashboard",
+        "trace-explorer"
+      ],
+      "tokens_count": 5,
+      "components_used": [],
+      "trust_level": 4,
+      "health_score": 90
+    },
+    {
       "name": "drawer",
       "component": "drawer",
       "status": "AI-Ready",
-      "last_verified": "2026-06-10T00:00:00.000Z",
+      "last_verified": "2026-11-05T00:00:00.000Z",
       "category": "Component",
       "required_aria": [
         "role",
@@ -1840,7 +2679,7 @@
       "name": "notification",
       "component": "notification",
       "status": "AI-Ready",
-      "last_verified": "2026-06-10T00:00:00.000Z",
+      "last_verified": "2026-11-05T00:00:00.000Z",
       "category": "Component",
       "required_aria": [
         "role",
@@ -1905,7 +2744,7 @@
       "name": "search-field",
       "component": "search-field",
       "status": "AI-Ready",
-      "last_verified": "2026-06-10T00:00:00.000Z",
+      "last_verified": "2026-11-05T00:00:00.000Z",
       "category": "Component",
       "required_aria": [
         "role",
@@ -1967,7 +2806,7 @@
       "name": "slider",
       "component": "slider",
       "status": "AI-Ready",
-      "last_verified": "2026-06-10T00:00:00.000Z",
+      "last_verified": "2026-11-05T00:00:00.000Z",
       "category": "Component",
       "required_aria": [
         "role",
@@ -2034,7 +2873,7 @@
       "name": "calendar",
       "component": "calendar",
       "status": "AI-Ready",
-      "last_verified": "2026-06-11T00:00:00.000Z",
+      "last_verified": "2026-11-05T00:00:00.000Z",
       "category": "Component",
       "required_aria": [
         "role",
@@ -2099,12 +2938,12 @@
       "name": "card",
       "component": "card",
       "status": "AI-Ready",
-      "last_verified": "2026-06-10T00:00:00.000Z",
+      "last_verified": "2026-11-05T00:00:00.000Z",
       "category": "Component",
       "required_aria": [],
       "semantic_parts": {
-        "root": "The surface container — owns border, radius, shadow, and padding",
-        "section": "Full-bleed region (CardSection) — media, headers, footers that ignore root padding",
+        "root": "The surface container. Owns border, radius, shadow, and padding",
+        "section": "Full-bleed region (CardSection). Media, headers, footers that ignore root padding",
         "title": "Optional heading inside the card",
         "body": "Supporting text / content"
       },
@@ -2169,7 +3008,7 @@
       "name": "table",
       "component": "table",
       "status": "AI-Ready",
-      "last_verified": "2026-06-10T00:00:00.000Z",
+      "last_verified": "2026-11-16T00:00:00.000Z",
       "category": "Component",
       "required_aria": [
         "role",
@@ -2233,7 +3072,7 @@
       "name": "file-input",
       "component": "file-input",
       "status": "AI-Ready",
-      "last_verified": "2026-06-10T00:00:00.000Z",
+      "last_verified": "2026-11-05T00:00:00.000Z",
       "category": "Component",
       "required_aria": [
         "aria-label"
@@ -2295,7 +3134,7 @@
       "name": "number-input",
       "component": "number-input",
       "status": "AI-Ready",
-      "last_verified": "2026-06-10T00:00:00.000Z",
+      "last_verified": "2026-11-05T00:00:00.000Z",
       "category": "Component",
       "required_aria": [
         "role",
@@ -2358,7 +3197,7 @@
       "name": "password-input",
       "component": "password-input",
       "status": "AI-Ready",
-      "last_verified": "2026-06-10T00:00:00.000Z",
+      "last_verified": "2026-11-05T00:00:00.000Z",
       "category": "Component",
       "required_aria": [
         "aria-label"
@@ -2420,7 +3259,7 @@
       "name": "tooltip",
       "component": "tooltip",
       "status": "AI-Ready",
-      "last_verified": "2026-06-10T00:00:00.000Z",
+      "last_verified": "2026-11-05T00:00:00.000Z",
       "category": "Component",
       "required_aria": [
         "role",
@@ -2482,10 +3321,153 @@
       "health_score": 87
     },
     {
+      "name": "json-viewer",
+      "component": "json-viewer",
+      "status": "AI-Ready",
+      "last_verified": "2026-11-19T00:00:00.000Z",
+      "category": "Component",
+      "required_aria": [
+        "role=group",
+        "aria-label"
+      ],
+      "semantic_parts": {
+        "root": "monospace container, named by aria-label",
+        "node": "an object or array. A native <details> disclosure",
+        "key": "property name",
+        "string": "string value (quoted)",
+        "number": "number value",
+        "literal": "true / false / null / undefined / [Circular]",
+        "punctuation": "braces, brackets, colons, item counts",
+        "guide": "indent rule for an open node"
+      },
+      "token_contract": [
+        "json-viewer.key",
+        "json-viewer.string",
+        "json-viewer.number",
+        "json-viewer.literal",
+        "json-viewer.punctuation",
+        "json-viewer.guide"
+      ],
+      "interaction_states": [
+        "default",
+        "expanded",
+        "collapsed"
+      ],
+      "checks": {
+        "aria_correct": true,
+        "structure_correct": true,
+        "states_complete": true,
+        "tokens_valid": true,
+        "no_invented_styles": true
+      },
+      "sources": {
+        "react": {
+          "path": "packages/ui/src/components/JsonViewer.tsx",
+          "underlying_library": "custom (Mantine primitives + tokens)",
+          "exports": [
+            "JsonViewer",
+            "JsonViewerProps"
+          ]
+        },
+        "storybook": {
+          "path": "apps/storybook/stories/JsonViewer.stories.tsx"
+        },
+        "tokens": {
+          "component": "packages/tokens/src/components/json-viewer.json",
+          "semantic_light": "packages/tokens/src/semantic-light.json",
+          "semantic_dark": "packages/tokens/src/semantic-dark.json"
+        }
+      },
+      "patterns_used_in": [
+        "payload-inspector",
+        "log-details"
+      ],
+      "pages_used_in": [
+        "trace-explorer",
+        "agent-chat",
+        "dashboard"
+      ],
+      "tokens_count": 6,
+      "components_used": [],
+      "trust_level": 4,
+      "health_score": 86
+    },
+    {
+      "name": "kanban-board",
+      "component": "kanban-board",
+      "status": "AI-Ready",
+      "last_verified": "2026-11-19T00:00:00.000Z",
+      "category": "Component",
+      "required_aria": [
+        "role=group",
+        "aria-label",
+        "aria-labelledby"
+      ],
+      "semantic_parts": {
+        "root": "the board (horizontal scroller, role=group, named by aria-label)",
+        "column": "one stage. A section labelled by its header",
+        "header": "column title, optional icon, count and actions",
+        "count": "item count, or \"n / limit\" with WIP limit",
+        "card": "one work item inside a column",
+        "actions": "header buttons (add, column menu)",
+        "empty": "message when a column has no cards"
+      },
+      "token_contract": [
+        "kanban-board.column-bg",
+        "kanban-board.column-border",
+        "kanban-board.header-fg",
+        "kanban-board.count",
+        "kanban-board.over-limit",
+        "kanban-board.empty"
+      ],
+      "interaction_states": [
+        "default",
+        "empty",
+        "over-limit"
+      ],
+      "checks": {
+        "aria_correct": true,
+        "structure_correct": true,
+        "states_complete": true,
+        "tokens_valid": true,
+        "no_invented_styles": true
+      },
+      "sources": {
+        "react": {
+          "path": "packages/ui/src/components/KanbanBoard.tsx",
+          "underlying_library": "custom (Mantine primitives + tokens)",
+          "exports": [
+            "KanbanBoard",
+            "KanbanColumn",
+            "KanbanBoardProps",
+            "KanbanColumnProps"
+          ]
+        },
+        "storybook": {
+          "path": "apps/storybook/stories/KanbanBoard.stories.tsx"
+        },
+        "tokens": {
+          "component": "packages/tokens/src/components/kanban-board.json",
+          "semantic_light": "packages/tokens/src/semantic-light.json",
+          "semantic_dark": "packages/tokens/src/semantic-dark.json"
+        }
+      },
+      "patterns_used_in": [
+        "work-tracking"
+      ],
+      "pages_used_in": [
+        "issue-board"
+      ],
+      "tokens_count": 6,
+      "components_used": [],
+      "trust_level": 4,
+      "health_score": 86
+    },
+    {
       "name": "agent-status",
       "component": "agent-status",
       "status": "AI-Ready",
-      "last_verified": "2026-06-10T00:00:00.000Z",
+      "last_verified": "2026-11-05T00:00:00.000Z",
       "category": "AI Surface",
       "required_aria": [
         "role",
@@ -2552,7 +3534,7 @@
       "name": "inline-message",
       "component": "inline-message",
       "status": "AI-Ready",
-      "last_verified": "2026-06-11T00:00:00.000Z",
+      "last_verified": "2026-11-05T00:00:00.000Z",
       "category": "Component",
       "required_aria": [],
       "semantic_parts": {
@@ -2609,7 +3591,7 @@
       "name": "plan-steps",
       "component": "plan-steps",
       "status": "AI-Ready",
-      "last_verified": "2026-06-10T00:00:00.000Z",
+      "last_verified": "2026-11-05T00:00:00.000Z",
       "category": "AI Surface",
       "required_aria": [
         "role"
@@ -2674,7 +3656,7 @@
       "name": "status-dot",
       "component": "status-dot",
       "status": "AI-Ready",
-      "last_verified": "2026-06-10T00:00:00.000Z",
+      "last_verified": "2026-11-05T00:00:00.000Z",
       "category": "Component",
       "required_aria": [],
       "semantic_parts": {
@@ -2732,7 +3714,7 @@
       "name": "tree",
       "component": "tree",
       "status": "AI-Ready",
-      "last_verified": "2026-06-10T00:00:00.000Z",
+      "last_verified": "2026-11-05T00:00:00.000Z",
       "category": "Component",
       "required_aria": [
         "role",
@@ -2793,7 +3775,7 @@
       "name": "timeline",
       "component": "timeline",
       "status": "AI-Ready",
-      "last_verified": "2026-06-10T00:00:00.000Z",
+      "last_verified": "2026-11-16T00:00:00.000Z",
       "category": "Component",
       "required_aria": [
         "role"
@@ -2854,11 +3836,11 @@
       "name": "badge",
       "component": "badge",
       "status": "AI-Ready",
-      "last_verified": "2026-06-30T00:00:00.000Z",
+      "last_verified": "2026-11-17T00:00:00.000Z",
       "category": "Component",
       "required_aria": [],
       "semantic_parts": {
-        "root": "Outer <span> — owns padding, radius, fill",
+        "root": "Outer <span>. Owns padding, radius, fill",
         "label": "Text content"
       },
       "token_contract": [
@@ -2866,12 +3848,15 @@
         "badge.bg.success",
         "badge.bg.error",
         "badge.bg.warning",
+        "badge.bg.info",
         "badge.bg.risk-critical",
         "badge.bg.risk-high",
         "badge.bg.risk-medium",
         "badge.bg.risk-low",
         "badge.fg.default",
-        "badge.radius"
+        "badge.radius",
+        "badge.height.sm",
+        "badge.height.md"
       ],
       "interaction_states": [
         "default"
@@ -2907,7 +3892,7 @@
         "page-header"
       ],
       "pages_used_in": [],
-      "tokens_count": 10,
+      "tokens_count": 13,
       "components_used": [],
       "trust_level": 4,
       "health_score": 83
@@ -2916,7 +3901,7 @@
       "name": "code-block",
       "component": "code-block",
       "status": "AI-Ready",
-      "last_verified": "2026-06-10T00:00:00.000Z",
+      "last_verified": "2026-11-05T00:00:00.000Z",
       "category": "AI Surface",
       "required_aria": [
         "aria-label"
@@ -2979,7 +3964,7 @@
       "name": "color-input",
       "component": "color-input",
       "status": "AI-Ready",
-      "last_verified": "2026-06-10T00:00:00.000Z",
+      "last_verified": "2026-11-18T00:00:00.000Z",
       "category": "Component",
       "required_aria": [
         "aria-label"
@@ -3037,7 +4022,7 @@
       "name": "confidence-meter",
       "component": "confidence-meter",
       "status": "AI-Ready",
-      "last_verified": "2026-06-10T00:00:00.000Z",
+      "last_verified": "2026-11-05T00:00:00.000Z",
       "category": "AI Surface",
       "required_aria": [
         "role",
@@ -3101,7 +4086,7 @@
       "name": "pin-input",
       "component": "pin-input",
       "status": "AI-Ready",
-      "last_verified": "2026-06-10T00:00:00.000Z",
+      "last_verified": "2026-11-05T00:00:00.000Z",
       "category": "Component",
       "required_aria": [
         "aria-label"
@@ -3161,7 +4146,7 @@
       "name": "presence-indicator",
       "component": "presence-indicator",
       "status": "AI-Ready",
-      "last_verified": "2026-06-10T00:00:00.000Z",
+      "last_verified": "2026-11-16T00:00:00.000Z",
       "category": "Enterprise",
       "required_aria": [
         "aria-label"
@@ -3227,7 +4212,7 @@
       "name": "reasoning-trace",
       "component": "reasoning-trace",
       "status": "AI-Ready",
-      "last_verified": "2026-06-10T00:00:00.000Z",
+      "last_verified": "2026-11-18T00:00:00.000Z",
       "category": "AI Surface",
       "required_aria": [
         "aria-expanded",
@@ -3290,7 +4275,7 @@
       "name": "segmented-control",
       "component": "segmented-control",
       "status": "AI-Ready",
-      "last_verified": "2026-06-10T00:00:00.000Z",
+      "last_verified": "2026-11-05T00:00:00.000Z",
       "category": "Component",
       "required_aria": [
         "role",
@@ -3349,7 +4334,7 @@
       "name": "sources-panel",
       "component": "sources-panel",
       "status": "AI-Ready",
-      "last_verified": "2026-06-10T00:00:00.000Z",
+      "last_verified": "2026-11-05T00:00:00.000Z",
       "category": "AI Surface",
       "required_aria": [],
       "semantic_parts": {
@@ -3411,13 +4396,13 @@
       "name": "avatar",
       "component": "avatar",
       "status": "AI-Ready",
-      "last_verified": "2026-06-10T00:00:00.000Z",
+      "last_verified": "2026-11-16T00:00:00.000Z",
       "category": "Component",
       "required_aria": [
         "alt"
       ],
       "semantic_parts": {
-        "root": "The circular container — owns size, radius, background",
+        "root": "The circular container. Owns size, radius, background",
         "image": "The user/entity photo when a src is provided",
         "placeholder": "Initials or fallback icon when no image",
         "group": "AvatarGroup wrapper that overlaps members",
@@ -3481,7 +4466,7 @@
       "name": "empty-state",
       "component": "empty-state",
       "status": "AI-Ready",
-      "last_verified": "2026-06-11T00:00:00.000Z",
+      "last_verified": "2026-11-05T00:00:00.000Z",
       "category": "Component",
       "required_aria": [
         "role=status"
@@ -3540,7 +4525,7 @@
       "name": "error-state",
       "component": "error-state",
       "status": "AI-Ready",
-      "last_verified": "2026-06-11T00:00:00.000Z",
+      "last_verified": "2026-11-05T00:00:00.000Z",
       "category": "Component",
       "required_aria": [
         "role=alert"
@@ -3599,7 +4584,7 @@
       "name": "notification-center",
       "component": "notification-center",
       "status": "AI-Ready",
-      "last_verified": "2026-06-10T00:00:00.000Z",
+      "last_verified": "2026-11-05T00:00:00.000Z",
       "category": "Enterprise",
       "required_aria": [],
       "semantic_parts": {
@@ -3662,7 +4647,7 @@
       "name": "progress",
       "component": "progress",
       "status": "AI-Ready",
-      "last_verified": "2026-06-10T00:00:00.000Z",
+      "last_verified": "2026-11-05T00:00:00.000Z",
       "category": "Component",
       "required_aria": [
         "role",
@@ -3732,7 +4717,7 @@
       "name": "success-state",
       "component": "success-state",
       "status": "AI-Ready",
-      "last_verified": "2026-06-11T00:00:00.000Z",
+      "last_verified": "2026-11-05T00:00:00.000Z",
       "category": "Component",
       "required_aria": [
         "role=status"
@@ -3791,7 +4776,7 @@
       "name": "breadcrumbs",
       "component": "breadcrumbs",
       "status": "AI-Ready",
-      "last_verified": "2026-06-10T00:00:00.000Z",
+      "last_verified": "2026-11-05T00:00:00.000Z",
       "category": "Component",
       "required_aria": [
         "aria-label",
@@ -3849,7 +4834,7 @@
       "name": "maintenance-banner",
       "component": "maintenance-banner",
       "status": "AI-Ready",
-      "last_verified": "2026-06-10T00:00:00.000Z",
+      "last_verified": "2026-11-05T00:00:00.000Z",
       "category": "Enterprise",
       "required_aria": [
         "role"
@@ -3913,7 +4898,7 @@
       "name": "permission-request",
       "component": "permission-request",
       "status": "AI-Ready",
-      "last_verified": "2026-06-10T00:00:00.000Z",
+      "last_verified": "2026-11-05T00:00:00.000Z",
       "category": "AI Surface",
       "required_aria": [
         "role",
@@ -3975,7 +4960,7 @@
       "name": "progress-circle",
       "component": "progress-circle",
       "status": "AI-Ready",
-      "last_verified": "2026-06-11T00:00:00.000Z",
+      "last_verified": "2026-11-05T00:00:00.000Z",
       "category": "Component",
       "required_aria": [
         "role=progressbar",
@@ -4033,7 +5018,7 @@
       "name": "stat",
       "component": "stat",
       "status": "AI-Ready",
-      "last_verified": "2026-06-10T00:00:00.000Z",
+      "last_verified": "2026-11-18T00:00:00.000Z",
       "category": "Component",
       "required_aria": [],
       "semantic_parts": {
@@ -4088,7 +5073,7 @@
       "name": "validation-message",
       "component": "validation-message",
       "status": "AI-Ready",
-      "last_verified": "2026-06-11T00:00:00.000Z",
+      "last_verified": "2026-11-05T00:00:00.000Z",
       "category": "Component",
       "required_aria": [
         "role=alert on error",
@@ -4146,7 +5131,7 @@
       "name": "model-selector",
       "component": "model-selector",
       "status": "AI-Ready",
-      "last_verified": "2026-06-10T00:00:00.000Z",
+      "last_verified": "2026-11-05T00:00:00.000Z",
       "category": "AI Surface",
       "required_aria": [
         "role",
@@ -4208,7 +5193,7 @@
       "name": "session-device-list",
       "component": "session-device-list",
       "status": "AI-Ready",
-      "last_verified": "2026-06-10T00:00:00.000Z",
+      "last_verified": "2026-11-05T00:00:00.000Z",
       "category": "Enterprise",
       "required_aria": [],
       "semantic_parts": {
@@ -4270,7 +5255,7 @@
       "name": "artifact-frame",
       "component": "artifact-frame",
       "status": "AI-Ready",
-      "last_verified": "2026-06-10T00:00:00.000Z",
+      "last_verified": "2026-11-05T00:00:00.000Z",
       "category": "AI Surface",
       "required_aria": [],
       "semantic_parts": {
@@ -4329,7 +5314,7 @@
       "name": "attachment-pill",
       "component": "attachment-pill",
       "status": "AI-Ready",
-      "last_verified": "2026-06-10T00:00:00.000Z",
+      "last_verified": "2026-11-05T00:00:00.000Z",
       "category": "AI Surface",
       "required_aria": [
         "aria-label"
@@ -4390,7 +5375,7 @@
       "name": "audit-log-viewer",
       "component": "audit-log-viewer",
       "status": "AI-Ready",
-      "last_verified": "2026-06-10T00:00:00.000Z",
+      "last_verified": "2026-11-16T00:00:00.000Z",
       "category": "Enterprise",
       "required_aria": [
         "role",
@@ -4455,7 +5440,7 @@
       "name": "feedback-control",
       "component": "feedback-control",
       "status": "AI-Ready",
-      "last_verified": "2026-06-10T00:00:00.000Z",
+      "last_verified": "2026-11-05T00:00:00.000Z",
       "category": "Feedback",
       "required_aria": [
         "aria-pressed",
@@ -4517,7 +5502,7 @@
       "name": "field-label",
       "component": "field-label",
       "status": "AI-Ready",
-      "last_verified": "2026-06-11T00:00:00.000Z",
+      "last_verified": "2026-11-18T00:00:00.000Z",
       "category": "Component",
       "required_aria": [
         "htmlFor association",
@@ -4574,7 +5559,7 @@
       "name": "icon-button",
       "component": "icon-button",
       "status": "AI-Ready",
-      "last_verified": "2026-06-10T00:00:00.000Z",
+      "last_verified": "2026-11-05T00:00:00.000Z",
       "category": "Component",
       "required_aria": [
         "aria-label"
@@ -4630,7 +5615,7 @@
       "name": "session-list",
       "component": "session-list",
       "status": "AI-Ready",
-      "last_verified": "2026-06-10T00:00:00.000Z",
+      "last_verified": "2026-11-05T00:00:00.000Z",
       "category": "AI Surface",
       "required_aria": [
         "aria-current"
@@ -4691,7 +5676,7 @@
       "name": "agent-picker",
       "component": "agent-picker",
       "status": "AI-Ready",
-      "last_verified": "2026-06-10T00:00:00.000Z",
+      "last_verified": "2026-11-05T00:00:00.000Z",
       "category": "AI Surface",
       "required_aria": [
         "role",
@@ -4752,7 +5737,7 @@
       "name": "citation-chip",
       "component": "citation-chip",
       "status": "AI-Ready",
-      "last_verified": "2026-06-10T00:00:00.000Z",
+      "last_verified": "2026-11-05T00:00:00.000Z",
       "category": "AI Surface",
       "required_aria": [
         "aria-label"
@@ -4812,7 +5797,7 @@
       "name": "context-meter",
       "component": "context-meter",
       "status": "AI-Ready",
-      "last_verified": "2026-06-10T00:00:00.000Z",
+      "last_verified": "2026-11-05T00:00:00.000Z",
       "category": "AI Surface",
       "required_aria": [
         "role",
@@ -4873,7 +5858,7 @@
       "name": "diff-view",
       "component": "diff-view",
       "status": "AI-Ready",
-      "last_verified": "2026-06-10T00:00:00.000Z",
+      "last_verified": "2026-11-05T00:00:00.000Z",
       "category": "AI Surface",
       "required_aria": [],
       "semantic_parts": {
@@ -4932,7 +5917,7 @@
       "name": "fab",
       "component": "fab",
       "status": "AI-Ready",
-      "last_verified": "2026-06-10T00:00:00.000Z",
+      "last_verified": "2026-11-05T00:00:00.000Z",
       "category": "Component",
       "required_aria": [
         "aria-label"
@@ -4988,7 +5973,7 @@
       "name": "fieldset",
       "component": "fieldset",
       "status": "AI-Ready",
-      "last_verified": "2026-06-10T00:00:00.000Z",
+      "last_verified": "2026-11-05T00:00:00.000Z",
       "category": "Component",
       "required_aria": [
         "role"
@@ -5046,7 +6031,7 @@
       "name": "pill",
       "component": "pill",
       "status": "AI-Ready",
-      "last_verified": "2026-06-10T00:00:00.000Z",
+      "last_verified": "2026-11-05T00:00:00.000Z",
       "category": "Component",
       "required_aria": [
         "aria-label"
@@ -5103,7 +6088,7 @@
       "name": "popover",
       "component": "popover",
       "status": "AI-Ready",
-      "last_verified": "2026-06-10T00:00:00.000Z",
+      "last_verified": "2026-11-05T00:00:00.000Z",
       "category": "Component",
       "required_aria": [
         "aria-haspopup",
@@ -5163,7 +6148,7 @@
       "name": "prompt-suggestions",
       "component": "prompt-suggestions",
       "status": "AI-Ready",
-      "last_verified": "2026-06-10T00:00:00.000Z",
+      "last_verified": "2026-11-05T00:00:00.000Z",
       "category": "AI Surface",
       "required_aria": [],
       "semantic_parts": {
@@ -5221,7 +6206,7 @@
       "name": "rbac-matrix",
       "component": "rbac-matrix",
       "status": "AI-Ready",
-      "last_verified": "2026-06-10T00:00:00.000Z",
+      "last_verified": "2026-11-05T00:00:00.000Z",
       "category": "Enterprise",
       "required_aria": [
         "role",
@@ -5284,7 +6269,7 @@
       "name": "split-button",
       "component": "split-button",
       "status": "AI-Ready",
-      "last_verified": "2026-06-10T00:00:00.000Z",
+      "last_verified": "2026-11-05T00:00:00.000Z",
       "category": "Component",
       "required_aria": [
         "aria-haspopup",
@@ -5341,7 +6326,7 @@
       "name": "agent-card",
       "component": "agent-card",
       "status": "AI-Ready",
-      "last_verified": "2026-06-10T00:00:00.000Z",
+      "last_verified": "2026-11-05T00:00:00.000Z",
       "category": "AI Surface",
       "required_aria": [],
       "semantic_parts": {
@@ -5399,7 +6384,7 @@
       "name": "anchor",
       "component": "anchor",
       "status": "AI-Ready",
-      "last_verified": "2026-06-10T00:00:00.000Z",
+      "last_verified": "2026-11-18T00:00:00.000Z",
       "category": "Component",
       "required_aria": [
         "role"
@@ -5454,7 +6439,7 @@
       "name": "rating",
       "component": "rating",
       "status": "AI-Ready",
-      "last_verified": "2026-06-10T00:00:00.000Z",
+      "last_verified": "2026-11-05T00:00:00.000Z",
       "category": "Component",
       "required_aria": [
         "role",
@@ -5512,7 +6497,7 @@
       "name": "faceted-filter",
       "component": "faceted-filter",
       "status": "AI-Ready",
-      "last_verified": "2026-06-10T00:00:00.000Z",
+      "last_verified": "2026-11-05T00:00:00.000Z",
       "category": "Enterprise",
       "required_aria": [],
       "semantic_parts": {
@@ -5573,7 +6558,7 @@
       "name": "activity-feed",
       "component": "activity-feed",
       "status": "AI-Ready",
-      "last_verified": "2026-06-10T00:00:00.000Z",
+      "last_verified": "2026-11-16T00:00:00.000Z",
       "category": "Enterprise",
       "required_aria": [],
       "semantic_parts": {
@@ -5633,7 +6618,7 @@
       "name": "hover-card",
       "component": "hover-card",
       "status": "AI-Ready",
-      "last_verified": "2026-06-10T00:00:00.000Z",
+      "last_verified": "2026-11-16T00:00:00.000Z",
       "category": "Component",
       "required_aria": [],
       "semantic_parts": {
@@ -5688,7 +6673,7 @@
       "name": "memory-panel",
       "component": "memory-panel",
       "status": "AI-Ready",
-      "last_verified": "2026-06-10T00:00:00.000Z",
+      "last_verified": "2026-11-05T00:00:00.000Z",
       "category": "AI Surface",
       "required_aria": [
         "aria-label"
@@ -5748,7 +6733,7 @@
       "name": "refusal-state",
       "component": "refusal-state",
       "status": "AI-Ready",
-      "last_verified": "2026-06-10T00:00:00.000Z",
+      "last_verified": "2026-11-05T00:00:00.000Z",
       "category": "AI Surface",
       "required_aria": [],
       "semantic_parts": {
@@ -5805,7 +6790,7 @@
       "name": "character-counter",
       "component": "character-counter",
       "status": "AI-Ready",
-      "last_verified": "2026-06-11T00:00:00.000Z",
+      "last_verified": "2026-11-18T00:00:00.000Z",
       "category": "Component",
       "required_aria": [
         "aria-live=polite"
@@ -5859,7 +6844,7 @@
       "name": "image",
       "component": "image",
       "status": "AI-Ready",
-      "last_verified": "2026-06-10T00:00:00.000Z",
+      "last_verified": "2026-11-05T00:00:00.000Z",
       "category": "Component",
       "required_aria": [
         "alt"
@@ -5913,7 +6898,7 @@
       "name": "indicator",
       "component": "indicator",
       "status": "AI-Ready",
-      "last_verified": "2026-06-10T00:00:00.000Z",
+      "last_verified": "2026-11-16T00:00:00.000Z",
       "category": "Component",
       "required_aria": [
         "aria-label"
@@ -5967,7 +6952,7 @@
       "name": "role-picker",
       "component": "role-picker",
       "status": "AI-Ready",
-      "last_verified": "2026-06-10T00:00:00.000Z",
+      "last_verified": "2026-11-05T00:00:00.000Z",
       "category": "Enterprise",
       "required_aria": [
         "role",
@@ -6028,7 +7013,7 @@
       "name": "saved-views",
       "component": "saved-views",
       "status": "AI-Ready",
-      "last_verified": "2026-06-10T00:00:00.000Z",
+      "last_verified": "2026-11-18T00:00:00.000Z",
       "category": "Enterprise",
       "required_aria": [
         "aria-current"
@@ -6089,7 +7074,7 @@
       "name": "bulk-action-bar",
       "component": "bulk-action-bar",
       "status": "AI-Ready",
-      "last_verified": "2026-06-10T00:00:00.000Z",
+      "last_verified": "2026-11-05T00:00:00.000Z",
       "category": "Enterprise",
       "required_aria": [
         "role",
@@ -6150,7 +7135,7 @@
       "name": "loading-state",
       "component": "loading-state",
       "status": "AI-Ready",
-      "last_verified": "2026-06-11T00:00:00.000Z",
+      "last_verified": "2026-11-05T00:00:00.000Z",
       "category": "Component",
       "required_aria": [
         "role=status",
@@ -6205,7 +7190,7 @@
       "name": "skeleton",
       "component": "skeleton",
       "status": "AI-Ready",
-      "last_verified": "2026-06-10T00:00:00.000Z",
+      "last_verified": "2026-11-05T00:00:00.000Z",
       "category": "Component",
       "required_aria": [
         "aria-busy",
@@ -6269,7 +7254,7 @@
       "name": "streaming-text",
       "component": "streaming-text",
       "status": "AI-Ready",
-      "last_verified": "2026-06-10T00:00:00.000Z",
+      "last_verified": "2026-11-05T00:00:00.000Z",
       "category": "AI Surface",
       "required_aria": [
         "aria-live",
@@ -6328,7 +7313,7 @@
       "name": "sparkline",
       "component": "sparkline",
       "status": "AI-Ready",
-      "last_verified": "2026-06-11T00:00:00.000Z",
+      "last_verified": "2026-11-05T00:00:00.000Z",
       "category": "Component",
       "required_aria": [
         "img role with trend summary label"
@@ -6384,7 +7369,7 @@
       "name": "code",
       "component": "code",
       "status": "AI-Ready",
-      "last_verified": "2026-06-10T00:00:00.000Z",
+      "last_verified": "2026-11-05T00:00:00.000Z",
       "category": "Component",
       "required_aria": [],
       "semantic_parts": {
@@ -6435,7 +7420,7 @@
       "name": "cost-meter",
       "component": "cost-meter",
       "status": "AI-Ready",
-      "last_verified": "2026-06-10T00:00:00.000Z",
+      "last_verified": "2026-11-05T00:00:00.000Z",
       "category": "AI Surface",
       "required_aria": [],
       "semantic_parts": {
@@ -6490,7 +7475,7 @@
       "name": "description-list",
       "component": "description-list",
       "status": "AI-Ready",
-      "last_verified": "2026-06-10T00:00:00.000Z",
+      "last_verified": "2026-11-16T00:00:00.000Z",
       "category": "Component",
       "required_aria": [],
       "semantic_parts": {
@@ -6542,7 +7527,7 @@
       "name": "divider",
       "component": "divider",
       "status": "AI-Ready",
-      "last_verified": "2026-06-10T00:00:00.000Z",
+      "last_verified": "2026-11-05T00:00:00.000Z",
       "category": "Component",
       "required_aria": [
         "role",
@@ -6596,7 +7581,7 @@
       "name": "export-menu",
       "component": "export-menu",
       "status": "AI-Ready",
-      "last_verified": "2026-06-10T00:00:00.000Z",
+      "last_verified": "2026-11-05T00:00:00.000Z",
       "category": "Enterprise",
       "required_aria": [
         "aria-haspopup",
@@ -6656,7 +7641,7 @@
       "name": "list",
       "component": "list",
       "status": "AI-Ready",
-      "last_verified": "2026-06-10T00:00:00.000Z",
+      "last_verified": "2026-11-05T00:00:00.000Z",
       "category": "Component",
       "required_aria": [
         "role"
@@ -6710,7 +7695,7 @@
       "name": "message-actions",
       "component": "message-actions",
       "status": "AI-Ready",
-      "last_verified": "2026-06-10T00:00:00.000Z",
+      "last_verified": "2026-11-05T00:00:00.000Z",
       "category": "AI Surface",
       "required_aria": [
         "aria-label"
@@ -6767,7 +7752,7 @@
       "name": "undo-bar",
       "component": "undo-bar",
       "status": "AI-Ready",
-      "last_verified": "2026-06-10T00:00:00.000Z",
+      "last_verified": "2026-11-05T00:00:00.000Z",
       "category": "AI Surface",
       "required_aria": [
         "role",
@@ -6825,7 +7810,7 @@
       "name": "comment-thread",
       "component": "comment-thread",
       "status": "AI-Ready",
-      "last_verified": "2026-06-10T00:00:00.000Z",
+      "last_verified": "2026-11-16T00:00:00.000Z",
       "category": "Enterprise",
       "required_aria": [],
       "semantic_parts": {
@@ -6883,7 +7868,7 @@
       "name": "disclosure-badge",
       "component": "disclosure-badge",
       "status": "AI-Ready",
-      "last_verified": "2026-06-10T00:00:00.000Z",
+      "last_verified": "2026-11-05T00:00:00.000Z",
       "category": "Trust",
       "required_aria": [],
       "semantic_parts": {
@@ -6939,7 +7924,7 @@
       "name": "kbd",
       "component": "kbd",
       "status": "AI-Ready",
-      "last_verified": "2026-06-10T00:00:00.000Z",
+      "last_verified": "2026-11-05T00:00:00.000Z",
       "category": "Component",
       "required_aria": [],
       "semantic_parts": {
@@ -6990,7 +7975,7 @@
       "name": "theme-icon",
       "component": "theme-icon",
       "status": "AI-Ready",
-      "last_verified": "2026-06-10T00:00:00.000Z",
+      "last_verified": "2026-11-05T00:00:00.000Z",
       "category": "Component",
       "required_aria": [
         "aria-hidden"
@@ -7043,7 +8028,7 @@
       "name": "spoiler",
       "component": "spoiler",
       "status": "AI-Ready",
-      "last_verified": "2026-06-10T00:00:00.000Z",
+      "last_verified": "2026-11-05T00:00:00.000Z",
       "category": "Component",
       "required_aria": [
         "aria-expanded"
@@ -7097,7 +8082,7 @@
       "name": "conversation-thread",
       "component": "conversation-thread",
       "status": "AI-Ready",
-      "last_verified": "2026-06-10T00:00:00.000Z",
+      "last_verified": "2026-11-05T00:00:00.000Z",
       "category": "AI Surface",
       "required_aria": [
         "role",
@@ -7154,7 +8139,7 @@
       "name": "button-group",
       "component": "button-group",
       "status": "AI-Ready",
-      "last_verified": "2026-06-10T00:00:00.000Z",
+      "last_verified": "2026-11-05T00:00:00.000Z",
       "category": "Component",
       "required_aria": [
         "role"
@@ -7205,7 +8190,7 @@
       "name": "mention",
       "component": "mention",
       "status": "AI-Ready",
-      "last_verified": "2026-06-10T00:00:00.000Z",
+      "last_verified": "2026-11-16T00:00:00.000Z",
       "category": "Enterprise",
       "required_aria": [],
       "semantic_parts": {
@@ -7260,7 +8245,7 @@
       "name": "helper-text",
       "component": "helper-text",
       "status": "AI-Ready",
-      "last_verified": "2026-06-11T00:00:00.000Z",
+      "last_verified": "2026-11-05T00:00:00.000Z",
       "category": "Component",
       "required_aria": [
         "id for aria-describedby"
@@ -7310,7 +8295,7 @@
       "name": "loader",
       "component": "loader",
       "status": "AI-Ready",
-      "last_verified": "2026-06-10T00:00:00.000Z",
+      "last_verified": "2026-11-05T00:00:00.000Z",
       "category": "Component",
       "required_aria": [
         "role",
@@ -7356,595 +8341,6 @@
       "components_used": [],
       "trust_level": 4,
       "health_score": 63
-    },
-    {
-      "name": "checkbox",
-      "component": "checkbox",
-      "status": "Draft",
-      "last_verified": "2026-06-08T00:00:00.000Z",
-      "category": "Component",
-      "required_aria": [
-        "aria-checked",
-        "aria-disabled",
-        "aria-describedby"
-      ],
-      "semantic_parts": {
-        "root": "Native <input type=\"checkbox\"> wrapper",
-        "box": "The visible square that shows checked/indeterminate/unchecked",
-        "check": "The checkmark glyph",
-        "label": "The text label (clickable target)",
-        "description": "Optional helper text under the label"
-      },
-      "token_contract": [
-        "checkbox.bg.unchecked",
-        "checkbox.bg.checked",
-        "checkbox.bg.indeterminate",
-        "checkbox.bg.disabled",
-        "checkbox.check",
-        "checkbox.border.default",
-        "checkbox.border.focus",
-        "checkbox.border.error",
-        "checkbox.fg.label",
-        "checkbox.fg.description",
-        "checkbox.fg.error",
-        "checkbox.radius"
-      ],
-      "interaction_states": [
-        "default",
-        "hover",
-        "focus",
-        "checked",
-        "indeterminate",
-        "disabled",
-        "error"
-      ],
-      "checks": {
-        "aria_correct": false,
-        "structure_correct": true,
-        "states_complete": false,
-        "tokens_valid": false,
-        "no_invented_styles": false
-      },
-      "sources": {
-        "react": {
-          "path": "packages/ui/src/components/Checkbox.tsx",
-          "underlying_library": "mantine",
-          "exports": [
-            "Checkbox"
-          ]
-        },
-        "storybook": {
-          "path": "apps/storybook/stories/Checkbox.stories.tsx"
-        },
-        "tokens": {
-          "primitives": "packages/tokens/src/primitives.json",
-          "semantic_light": "packages/tokens/src/semantic-light.json",
-          "semantic_dark": "packages/tokens/src/semantic-dark.json",
-          "component": "packages/tokens/src/components/checkbox.json"
-        }
-      },
-      "patterns_used_in": [
-        "form",
-        "filter-list",
-        "settings-row"
-      ],
-      "pages_used_in": [],
-      "tokens_count": 12,
-      "components_used": [],
-      "trust_level": 1,
-      "health_score": 57
-    },
-    {
-      "name": "select",
-      "component": "select",
-      "status": "Draft",
-      "last_verified": "2026-06-08T00:00:00.000Z",
-      "category": "Component",
-      "required_aria": [
-        "role",
-        "aria-expanded",
-        "aria-controls",
-        "aria-activedescendant"
-      ],
-      "semantic_parts": {
-        "root": "Trigger button that opens the popover",
-        "value": "Display of the current selection",
-        "caret": "Down chevron icon",
-        "popover": "Floating list of options",
-        "option": "Single option row",
-        "empty-state": "Shown when no options match"
-      },
-      "token_contract": [
-        "select.bg.trigger",
-        "select.bg.trigger-disabled",
-        "select.bg.popover",
-        "select.option.bg-default",
-        "select.option.bg-hover",
-        "select.option.bg-selected",
-        "select.option.fg-default",
-        "select.option.fg-selected",
-        "select.fg.value",
-        "select.fg.placeholder",
-        "select.border.default",
-        "select.border.focus",
-        "select.border.error",
-        "select.ring",
-        "select.radius"
-      ],
-      "interaction_states": [
-        "default",
-        "hover",
-        "focus",
-        "open",
-        "disabled",
-        "error"
-      ],
-      "checks": {
-        "aria_correct": false,
-        "structure_correct": true,
-        "states_complete": false,
-        "tokens_valid": false,
-        "no_invented_styles": false
-      },
-      "sources": {
-        "react": {
-          "path": "packages/ui/src/components/Select.tsx",
-          "underlying_library": "mantine",
-          "exports": [
-            "Select"
-          ]
-        },
-        "storybook": {
-          "path": "apps/storybook/stories/Select.stories.tsx"
-        },
-        "tokens": {
-          "primitives": "packages/tokens/src/primitives.json",
-          "semantic_light": "packages/tokens/src/semantic-light.json",
-          "semantic_dark": "packages/tokens/src/semantic-dark.json",
-          "component": "packages/tokens/src/components/select.json"
-        }
-      },
-      "patterns_used_in": [
-        "form",
-        "filter-bar",
-        "table-row-editor"
-      ],
-      "pages_used_in": [],
-      "tokens_count": 15,
-      "components_used": [],
-      "trust_level": 1,
-      "health_score": 57
-    },
-    {
-      "name": "text-input",
-      "component": "text-input",
-      "status": "Draft",
-      "last_verified": "2026-06-08T00:00:00.000Z",
-      "category": "Component",
-      "required_aria": [
-        "aria-invalid",
-        "aria-describedby",
-        "aria-required",
-        "aria-disabled"
-      ],
-      "semantic_parts": {
-        "label": "<label> tied to the input via for/id",
-        "root": "Outer wrapper that owns the border + focus ring",
-        "input": "Native <input type=\"text\"> (or email, password, etc.)",
-        "icon-leading": "Optional leading icon",
-        "icon-trailing": "Optional trailing icon (clear button, status indicator)",
-        "helper": "Helper or error text under the input"
-      },
-      "token_contract": [
-        "text-input.bg.default",
-        "text-input.bg.disabled",
-        "text-input.fg.value",
-        "text-input.fg.placeholder",
-        "text-input.fg.disabled",
-        "text-input.border.default",
-        "text-input.border.hover",
-        "text-input.border.focus",
-        "text-input.border.error",
-        "text-input.ring",
-        "text-input.radius"
-      ],
-      "interaction_states": [
-        "default",
-        "hover",
-        "focus",
-        "filled",
-        "disabled",
-        "error",
-        "loading"
-      ],
-      "checks": {
-        "aria_correct": false,
-        "structure_correct": true,
-        "states_complete": false,
-        "tokens_valid": false,
-        "no_invented_styles": false
-      },
-      "sources": {
-        "react": {
-          "path": "packages/ui/src/components/TextInput.tsx",
-          "underlying_library": "mantine",
-          "exports": [
-            "TextInput"
-          ]
-        },
-        "storybook": {
-          "path": "apps/storybook/stories/TextInput.stories.tsx"
-        },
-        "tokens": {
-          "primitives": "packages/tokens/src/primitives.json",
-          "semantic_light": "packages/tokens/src/semantic-light.json",
-          "semantic_dark": "packages/tokens/src/semantic-dark.json",
-          "component": "packages/tokens/src/components/text-input.json"
-        }
-      },
-      "patterns_used_in": [
-        "form",
-        "search-bar",
-        "filter-bar",
-        "table-row-editor"
-      ],
-      "pages_used_in": [],
-      "tokens_count": 11,
-      "components_used": [],
-      "trust_level": 1,
-      "health_score": 57
-    },
-    {
-      "name": "textarea",
-      "component": "textarea",
-      "status": "Draft",
-      "last_verified": "2026-06-08T00:00:00.000Z",
-      "category": "Component",
-      "required_aria": [
-        "aria-invalid",
-        "aria-describedby",
-        "aria-required",
-        "aria-disabled"
-      ],
-      "semantic_parts": {
-        "label": "<label> tied to the textarea via for/id",
-        "root": "Outer wrapper that owns border + focus ring",
-        "textarea": "Native <textarea>",
-        "counter": "Optional character counter (bottom right)",
-        "helper": "Helper or error text"
-      },
-      "token_contract": [
-        "textarea.bg.default",
-        "textarea.bg.disabled",
-        "textarea.fg.value",
-        "textarea.fg.placeholder",
-        "textarea.fg.disabled",
-        "textarea.border.default",
-        "textarea.border.focus",
-        "textarea.border.error",
-        "textarea.ring",
-        "textarea.radius"
-      ],
-      "interaction_states": [
-        "default",
-        "hover",
-        "focus",
-        "filled",
-        "disabled",
-        "error"
-      ],
-      "checks": {
-        "aria_correct": false,
-        "structure_correct": true,
-        "states_complete": false,
-        "tokens_valid": false,
-        "no_invented_styles": false
-      },
-      "sources": {
-        "react": {
-          "path": "packages/ui/src/components/Textarea.tsx",
-          "underlying_library": "mantine",
-          "exports": [
-            "Textarea"
-          ]
-        },
-        "storybook": {
-          "path": "apps/storybook/stories/Textarea.stories.tsx"
-        },
-        "tokens": {
-          "primitives": "packages/tokens/src/primitives.json",
-          "semantic_light": "packages/tokens/src/semantic-light.json",
-          "semantic_dark": "packages/tokens/src/semantic-dark.json",
-          "component": "packages/tokens/src/components/textarea.json"
-        }
-      },
-      "patterns_used_in": [
-        "form",
-        "comment-box",
-        "note-editor"
-      ],
-      "pages_used_in": [],
-      "tokens_count": 10,
-      "components_used": [],
-      "trust_level": 1,
-      "health_score": 57
-    },
-    {
-      "name": "radio",
-      "component": "radio",
-      "status": "Draft",
-      "last_verified": "2026-06-08T00:00:00.000Z",
-      "category": "Component",
-      "required_aria": [
-        "role",
-        "aria-checked",
-        "aria-disabled"
-      ],
-      "semantic_parts": {
-        "group": "Outer wrapper that owns the role=\"radiogroup\"",
-        "root": "Native <input type=\"radio\">",
-        "circle": "Visible outer ring",
-        "dot": "Inner filled circle (checked state)",
-        "label": "Text label (clickable)"
-      },
-      "token_contract": [
-        "radio.bg.unchecked",
-        "radio.bg.disabled",
-        "radio.dot.checked",
-        "radio.border.default",
-        "radio.border.checked",
-        "radio.border.focus",
-        "radio.fg.label"
-      ],
-      "interaction_states": [
-        "default",
-        "hover",
-        "focus",
-        "checked",
-        "disabled"
-      ],
-      "checks": {
-        "aria_correct": false,
-        "structure_correct": true,
-        "states_complete": false,
-        "tokens_valid": false,
-        "no_invented_styles": false
-      },
-      "sources": {
-        "react": {
-          "path": "packages/ui/src/components/Radio.tsx",
-          "underlying_library": "mantine",
-          "exports": [
-            "Radio"
-          ]
-        },
-        "storybook": {
-          "path": "apps/storybook/stories/Radio.stories.tsx"
-        },
-        "tokens": {
-          "primitives": "packages/tokens/src/primitives.json",
-          "semantic_light": "packages/tokens/src/semantic-light.json",
-          "semantic_dark": "packages/tokens/src/semantic-dark.json",
-          "component": "packages/tokens/src/components/radio.json"
-        }
-      },
-      "patterns_used_in": [
-        "form",
-        "segmented-choice"
-      ],
-      "pages_used_in": [],
-      "tokens_count": 7,
-      "components_used": [],
-      "trust_level": 1,
-      "health_score": 51
-    },
-    {
-      "name": "tabs",
-      "component": "tabs",
-      "status": "Draft",
-      "last_verified": "2026-06-08T00:00:00.000Z",
-      "category": "Component",
-      "required_aria": [
-        "role",
-        "aria-selected",
-        "aria-controls",
-        "aria-labelledby"
-      ],
-      "semantic_parts": {
-        "list": "Outer <div role=\"tablist\">",
-        "tab": "Single <button role=\"tab\">",
-        "indicator": "Active-tab underline / pill",
-        "panel": "<div role=\"tabpanel\"> revealed by the active tab"
-      },
-      "token_contract": [
-        "tabs.indicator.active",
-        "tabs.fg.active",
-        "tabs.fg.inactive",
-        "tabs.fg.hover",
-        "tabs.fg.disabled",
-        "tabs.border.list",
-        "tabs.border.focus"
-      ],
-      "interaction_states": [
-        "default",
-        "hover",
-        "focus",
-        "selected",
-        "disabled"
-      ],
-      "checks": {
-        "aria_correct": false,
-        "structure_correct": true,
-        "states_complete": false,
-        "tokens_valid": false,
-        "no_invented_styles": false
-      },
-      "sources": {
-        "react": {
-          "path": "packages/ui/src/components/Tabs.tsx",
-          "underlying_library": "mantine",
-          "exports": [
-            "Tabs"
-          ]
-        },
-        "storybook": {
-          "path": "apps/storybook/stories/Tabs.stories.tsx"
-        },
-        "tokens": {
-          "primitives": "packages/tokens/src/primitives.json",
-          "semantic_light": "packages/tokens/src/semantic-light.json",
-          "semantic_dark": "packages/tokens/src/semantic-dark.json",
-          "component": "packages/tokens/src/components/tabs.json"
-        }
-      },
-      "patterns_used_in": [
-        "settings-page",
-        "object-details",
-        "dashboard"
-      ],
-      "pages_used_in": [],
-      "tokens_count": 7,
-      "components_used": [],
-      "trust_level": 1,
-      "health_score": 51
-    },
-    {
-      "name": "modal",
-      "component": "modal",
-      "status": "Draft",
-      "last_verified": "2026-06-08T00:00:00.000Z",
-      "category": "Component",
-      "required_aria": [
-        "role",
-        "aria-modal",
-        "aria-labelledby",
-        "aria-describedby"
-      ],
-      "semantic_parts": {
-        "overlay": "Backdrop layer (dims the page underneath)",
-        "dialog": "The modal container — owns elevation, radius, focus trap",
-        "header": "Title row + close button",
-        "body": "Main content",
-        "footer": "Action row (typically Buttons)"
-      },
-      "token_contract": [
-        "modal.bg",
-        "modal.overlay",
-        "modal.fg.title",
-        "modal.fg.body",
-        "modal.fg.secondary",
-        "modal.border.divider",
-        "modal.ring",
-        "modal.radius"
-      ],
-      "interaction_states": [
-        "closed",
-        "opening",
-        "open",
-        "closing"
-      ],
-      "checks": {
-        "aria_correct": false,
-        "structure_correct": true,
-        "states_complete": false,
-        "tokens_valid": false,
-        "no_invented_styles": false
-      },
-      "sources": {
-        "react": {
-          "path": "packages/ui/src/components/Modal.tsx",
-          "underlying_library": "mantine",
-          "exports": [
-            "Modal"
-          ]
-        },
-        "storybook": {
-          "path": "apps/storybook/stories/Modal.stories.tsx"
-        },
-        "tokens": {
-          "primitives": "packages/tokens/src/primitives.json",
-          "semantic_light": "packages/tokens/src/semantic-light.json",
-          "semantic_dark": "packages/tokens/src/semantic-dark.json",
-          "component": "packages/tokens/src/components/modal.json"
-        }
-      },
-      "patterns_used_in": [
-        "confirm-dialog",
-        "edit-form",
-        "image-viewer"
-      ],
-      "pages_used_in": [],
-      "tokens_count": 8,
-      "components_used": [],
-      "trust_level": 1,
-      "health_score": 50
-    },
-    {
-      "name": "switch",
-      "component": "switch",
-      "status": "Draft",
-      "last_verified": "2026-06-08T00:00:00.000Z",
-      "category": "Component",
-      "required_aria": [
-        "role",
-        "aria-checked",
-        "aria-disabled"
-      ],
-      "semantic_parts": {
-        "root": "Native <input type=\"checkbox\" role=\"switch\">",
-        "track": "Outer pill that fills when on",
-        "thumb": "Sliding circle",
-        "label": "Optional text label"
-      },
-      "token_contract": [
-        "switch.track.on",
-        "switch.track.off",
-        "switch.track.disabled",
-        "switch.thumb.default",
-        "switch.border.focus",
-        "switch.fg.label"
-      ],
-      "interaction_states": [
-        "off",
-        "on",
-        "focus",
-        "hover",
-        "disabled"
-      ],
-      "checks": {
-        "aria_correct": false,
-        "structure_correct": true,
-        "states_complete": false,
-        "tokens_valid": false,
-        "no_invented_styles": false
-      },
-      "sources": {
-        "react": {
-          "path": "packages/ui/src/components/Switch.tsx",
-          "underlying_library": "mantine",
-          "exports": [
-            "Switch"
-          ]
-        },
-        "storybook": {
-          "path": "apps/storybook/stories/Switch.stories.tsx"
-        },
-        "tokens": {
-          "primitives": "packages/tokens/src/primitives.json",
-          "semantic_light": "packages/tokens/src/semantic-light.json",
-          "semantic_dark": "packages/tokens/src/semantic-dark.json",
-          "component": "packages/tokens/src/components/switch.json"
-        }
-      },
-      "patterns_used_in": [
-        "settings-row",
-        "feature-flag"
-      ],
-      "pages_used_in": [],
-      "tokens_count": 6,
-      "components_used": [],
-      "trust_level": 1,
-      "health_score": 49
     }
   ],
   "patterns": [

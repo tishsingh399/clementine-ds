@@ -8,7 +8,7 @@ export interface ExportMenuProps {
 }
 
 /**
- * Enterprise · ExportMenu — a dropdown of export formats (CSV, JSON, PDF…) for a data view.
+ * Enterprise · ExportMenu: a dropdown of export formats (CSV, JSON, PDF…) for a data view.
  * Tokens reuse `menu.*`. Spec: specs/export-menu/index.md
  */
 export const ExportMenu = forwardRef<HTMLButtonElement, ExportMenuProps>(

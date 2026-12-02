@@ -4,7 +4,7 @@
 
 ## Overview
 
-Reveal supplementary, non-interactive detail on hover/focus — a richer Tooltip (avatar preview, definition, stats).
+Reveal supplementary, non-interactive detail on hover/focus. A richer Tooltip (avatar preview, definition, stats).
 
 Status: `AI-Ready`. Token contract closed at 4 component-tier tokens.
 
@@ -69,4 +69,4 @@ import { HoverCard } from '@clementine-ds/ui';
 ## Related
 
 - [The 3-tier cascade](../tokens/the-cascade-rule.md)
-- [AGENTS.md — agentic contract](../../../AGENTS.md)
+- [AGENTS.md: agentic contract](../../../AGENTS.md)

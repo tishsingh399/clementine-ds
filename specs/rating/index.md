@@ -44,7 +44,7 @@ pages_used_in: []
 
 # AGENTIC DOCUMENTATION: RATING
 
-> **Implementation:** [`packages/ui/src/components/Rating.tsx`](../../packages/ui/src/components/Rating.tsx) — wraps Mantine `Rating`.
+> **Implementation:** [`packages/ui/src/components/Rating.tsx`](../../packages/ui/src/components/Rating.tsx). Wraps Mantine `Rating`.
 
 Capture or display a star rating (feedback score, quality).
 

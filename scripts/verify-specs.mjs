@@ -200,4 +200,4 @@ const withGaps = verified.filter((v) => v.gaps > 0);
 if (withGaps.length) console.log(`  re-verified with tracked gaps: ${withGaps.length} spec(s), ${withGaps.reduce((n, v) => n + v.gaps, 0)} allowlisted state gap(s)`);
 const byReason = new Map();
 for (const v of notVerified) for (const r of v.reasons) byReason.set(r, [...(byReason.get(r) ?? []), v.name]);
-for (const [r, names] of byReason) console.log(`  not re-verified — ${r}: ${names.slice(0, 8).join(', ')}${names.length > 8 ? ` (+${names.length - 8})` : ''}`);
+for (const [r, names] of byReason) console.log(`  not re-verified. ${r}: ${names.slice(0, 8).join(', ')}${names.length > 8 ? ` (+${names.length - 8})` : ''}`);

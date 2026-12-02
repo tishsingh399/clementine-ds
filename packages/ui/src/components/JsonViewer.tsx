@@ -48,7 +48,7 @@ function Value({ value, depth, open, ancestors }: { value: unknown; depth: numbe
 }
 
 /**
- * Clementine JsonViewer — read-only, collapsible JSON for tool inputs/outputs,
+ * Clementine JsonViewer: read-only, collapsible JSON for tool inputs/outputs,
  * trace payloads and log fields. Built on native <details>, so every node is a
  * keyboard-operable disclosure with no script. Strings, numbers and literals
  * differ in colour and in syntax (quotes), never colour alone.

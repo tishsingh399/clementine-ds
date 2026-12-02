@@ -6,7 +6,7 @@ export interface LoadingStateProps {
 }
 
 /**
- * Clementine LoadingState — A centered spinner with a label for a loading region.
+ * Clementine LoadingState: A centered spinner with a label for a loading region.
  * Tokens: loading-state.* . Spec: specs/loading-state/index.md
  */
 export const LoadingState = forwardRef<HTMLDivElement, LoadingStateProps>(

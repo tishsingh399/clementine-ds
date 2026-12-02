@@ -49,9 +49,9 @@ pages_used_in: []
 
 # AGENTIC DOCUMENTATION: SEGMENTEDCONTROL
 
-> **Implementation:** [`packages/ui/src/components/SegmentedControl.tsx`](../../packages/ui/src/components/SegmentedControl.tsx) — wraps Mantine `SegmentedControl`.
+> **Implementation:** [`packages/ui/src/components/SegmentedControl.tsx`](../../packages/ui/src/components/SegmentedControl.tsx). Wraps Mantine `SegmentedControl`.
 
-Pick one of a small set of mutually-exclusive options — a compact, styled radio group.
+Pick one of a small set of mutually-exclusive options. A compact, styled radio group.
 
 | Token | Resolves through | Light |
 |---|---|---|

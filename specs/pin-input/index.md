@@ -47,9 +47,9 @@ pages_used_in: []
 
 # AGENTIC DOCUMENTATION: PININPUT
 
-> **Implementation:** [`packages/ui/src/components/PinInput.tsx`](../../packages/ui/src/components/PinInput.tsx) — wraps Mantine `PinInput`.
+> **Implementation:** [`packages/ui/src/components/PinInput.tsx`](../../packages/ui/src/components/PinInput.tsx). Wraps Mantine `PinInput`.
 
-A segmented input for short codes — OTP / MFA / verification PINs.
+A segmented input for short codes. OTP / MFA / verification PINs.
 
 | Token | Resolves through | Light |
 |---|---|---|

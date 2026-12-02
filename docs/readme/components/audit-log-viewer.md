@@ -4,7 +4,7 @@
 
 ## Overview
 
-A chronological, attributable record of actions — who did what to what, when.
+A chronological, attributable record of actions. Who did what to what, when.
 
 Status: `AI-Ready` · Enterprise layer. Token contract closed at 5 component-tier tokens.
 
@@ -67,4 +67,4 @@ import { AuditLogViewer } from '@clementine-ds/ui';
 
 - [Data-table pattern](../../patterns/data-table/index.md)
 - [Trust, safety & governance](../../governance/README.md)
-- [AGENTS.md — agentic contract](../../../AGENTS.md)
+- [AGENTS.md: agentic contract](../../../AGENTS.md)

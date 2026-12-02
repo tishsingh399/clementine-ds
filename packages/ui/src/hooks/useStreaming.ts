@@ -12,7 +12,7 @@ export interface UseStreamingResult {
 }
 
 /**
- * Tray 5 · Behavior — manages progressively-streamed text ("becoming").
+ * Tray 5 · Behavior: manages progressively-streamed text ("becoming").
  *
  * Pair with <StreamingText> for the visual. Call start(), append(chunk) as tokens arrive,
  * then stop(). The component reads `text` + `isStreaming`.

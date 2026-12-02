@@ -9,7 +9,7 @@ export interface RefusalStateProps {
 }
 
 /**
- * Tray 4 · AI — a clear, non-dead-end refusal: "I can't do X — here's why, try Y." Styled
+ * Tray 4 · AI (a clear, non-dead-end refusal: "I can't do X) here's why, try Y." Styled
  * NEUTRALLY (not as an error), per content/error-and-refusal-microcopy. Tokens: refusal.* .
  * Spec: specs/refusal-state/index.md
  */

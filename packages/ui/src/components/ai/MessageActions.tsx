@@ -9,7 +9,7 @@ export interface MessageActionsProps {
 }
 
 /**
- * Tray 4 · AI — the hover/focus action row on a Message (copy, edit, regenerate, branch).
+ * Tray 4 · AI: the hover/focus action row on a Message (copy, edit, regenerate, branch).
  * Only the handlers you pass are rendered. Tokens: message-actions.* .
  * Spec: specs/message-actions/index.md
  */

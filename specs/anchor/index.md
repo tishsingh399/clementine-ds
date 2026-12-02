@@ -45,7 +45,7 @@ pages_used_in: []
 
 # AGENTIC DOCUMENTATION: ANCHOR
 
-> **Implementation:** [`packages/ui/src/components/Anchor.tsx`](../../packages/ui/src/components/Anchor.tsx) — wraps Mantine `Anchor`.
+> **Implementation:** [`packages/ui/src/components/Anchor.tsx`](../../packages/ui/src/components/Anchor.tsx). Wraps Mantine `Anchor`.
 
 A text link for navigation. Distinct from Button (which performs an action).
 
@@ -54,5 +54,5 @@ A text link for navigation. Distinct from Button (which performs an action).
 | `anchor.fg` | `{text.link}` | `#3960ab` |
 | `anchor.fg-hover` | `{text.link}` | `#3960ab` |
 
-**Do:** Underline on hover/focus — never color alone (WCAG 1.4.1); Use descriptive link text ("access policy", not "click here"); Add rel="noopener" on target="_blank".
+**Do:** Underline on hover/focus. Never color alone (WCAG 1.4.1); Use descriptive link text ("access policy", not "click here"); Add rel="noopener" on target="_blank".
 **Don't:** Style a Button as a link or vice versa; Use "here"/"link" as the text; Convey state with color only.

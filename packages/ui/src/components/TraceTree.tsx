@@ -41,7 +41,7 @@ const traceEnd = (spans: TraceSpan[]): number =>
 export const formatDuration = (ms: number) => (ms >= 1000 ? `${(ms / 1000).toFixed(2)}s` : `${Math.round(ms)}ms`);
 
 /**
- * Clementine TraceTree — nested spans of one trace or agent run, each with a
+ * Clementine TraceTree: nested spans of one trace or agent run, each with a
  * waterfall bar on a shared time axis. A WAI-ARIA tree: arrows move, Left/Right
  * collapse/expand, Enter selects. Errors show in text, not only in bar colour.
  * Tokens: trace-tree.* . Spec: specs/trace-tree/index.md

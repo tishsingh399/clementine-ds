@@ -10,7 +10,7 @@ export interface DescriptionListProps {
 }
 
 /**
- * Clementine DescriptionList — term/detail pairs (record metadata, key-value summaries).
+ * Clementine DescriptionList: term/detail pairs (record metadata, key-value summaries).
  * Renders semantic `<dl>`/`<dt>`/`<dd>`. Tokens: description-list.* . Spec: specs/description-list/index.md
  */
 export const DescriptionList = forwardRef<HTMLDListElement, DescriptionListProps>(({ items }, ref) => (

@@ -57,11 +57,11 @@ pages_used_in: []
 
 # AGENTIC DOCUMENTATION: DATE-PICKER
 
-> **Implementation:** [`packages/ui/src/components/DatePicker.tsx`](../../packages/ui/src/components/DatePicker.tsx) — wraps `@mantine/dates` DatePicker. Inline calendar; for an input-field entry point use [DateInput](../date-input/index.md).
+> **Implementation:** [`packages/ui/src/components/DatePicker.tsx`](../../packages/ui/src/components/DatePicker.tsx). Wraps `@mantine/dates` DatePicker. Inline calendar; for an input-field entry point use [DateInput](../date-input/index.md).
 
 ## 1. Purpose & Intent
 
-Inline calendar for choosing a single date, a range (`type="range"`), or multiple dates (`type="multiple"`). Always visible — no popover of its own.
+Inline calendar for choosing a single date, a range (`type="range"`), or multiple dates (`type="multiple"`). Always visible. No popover of its own.
 
 **DatePicker must:**
 - support full keyboard navigation (arrows move days, PageUp/Down months, Enter selects)
@@ -71,12 +71,12 @@ Inline calendar for choosing a single date, a range (`type="range"`), or multipl
 
 ## 2. When to use / not
 
-- ✅ Booking flows, report ranges, scheduling — where seeing the month grid helps
+- ✅ Booking flows, report ranges, scheduling. Where seeing the month grid helps
 - ❌ A known date the user can type faster (birthdate) → use [DateInput](../date-input/index.md)
 - ❌ Display-only month view → use [Calendar](../calendar/index.md)
 
 ## 3. Agent notes
 
 1. Selection type is a prop decision, not a new component: `type="default" | "range" | "multiple"`.
-2. Range selection paints between-days with `date-picker.day-in-range-bg` — never the selected fill.
+2. Range selection paints between-days with `date-picker.day-in-range-bg`. Never the selected fill.
 3. Min/max constrained days must remain in the DOM, disabled, for grid navigation to stay predictable.

@@ -4,7 +4,7 @@
 
 ## Overview
 
-The dashboard chart family — AreaChart, LineChart, BarChart — over one shared contract: same axes, grid, tooltip, and 5-color series palette. Choosing a geometry is not choosing a new visual language.
+The dashboard chart family (AreaChart, LineChart, BarChart) over one shared contract: same axes, grid, tooltip, and 5-color series palette. Choosing a geometry is not choosing a new visual language.
 
 Status: `AI-Ready`. Token contract closed at 10 component-tier tokens. Dependency-gated: `@mantine/charts` (recharts).
 
@@ -33,7 +33,7 @@ More than 5 series means the chart needs rethinking, not a 6th color.
 ## Accessibility
 
 - `aria-label` summarizing the trend, or a data-table fallback for complex charts
-- Empty data renders EmptyState — never a bare grid
+- Empty data renders EmptyState: never a bare grid
 
 ## Related
 

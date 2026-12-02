@@ -19,7 +19,7 @@ const MAP: Record<AgentState, { color: string; text: string; busy?: boolean }> =
 };
 
 /**
- * Tray 4 · AI — the agent's current state (idle / thinking / calling tool / waiting / done /
+ * Tray 4 · AI: the agent's current state (idle / thinking / calling tool / waiting / done /
  * error / refused), shown with an indicator AND text. Tokens: agent-status.* .
  * Spec: specs/agent-status/index.md
  */

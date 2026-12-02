@@ -7,7 +7,7 @@ export interface HelperTextProps {
 }
 
 /**
- * Clementine HelperText — Supporting hint text shown beneath a form control.
+ * Clementine HelperText: Supporting hint text shown beneath a form control.
  * Tokens: helper-text.* . Spec: specs/helper-text/index.md
  */
 export const HelperText = forwardRef<HTMLParagraphElement, HelperTextProps>(

@@ -4,7 +4,7 @@
 
 ## Overview
 
-A clear, non-dead-end refusal — "I can't do X; here's why, try Y." Styled NEUTRALLY, not as an error.
+A clear, non-dead-end refusal. "I can't do X; here's why, try Y." Styled NEUTRALLY, not as an error.
 
 Status: `AI-Ready` · Tray 4 (AI surface). Token contract closed at 4 component-tier tokens.
 
@@ -66,4 +66,4 @@ import { RefusalState } from '@clementine-ds/ui';
 
 - [Behavior & state model](../../../behaviors/README.md)
 - [Content & language](../../../content/README.md)
-- [AGENTS.md — agentic contract](../../../AGENTS.md)
+- [AGENTS.md: agentic contract](../../../AGENTS.md)

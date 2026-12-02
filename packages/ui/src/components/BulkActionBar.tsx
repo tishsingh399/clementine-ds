@@ -8,7 +8,7 @@ export interface BulkActionBarProps {
 }
 
 /**
- * Enterprise · BulkActionBar — appears when table rows are selected: shows the count and
+ * Enterprise · BulkActionBar: appears when table rows are selected: shows the count and
  * bulk actions. Pairs with a Table + selection. Tokens: bulk-action-bar.* .
  * Spec: specs/bulk-action-bar/index.md
  */

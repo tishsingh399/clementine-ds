@@ -47,7 +47,7 @@ pages_used_in: []
 
 # AGENTIC DOCUMENTATION: FIELDSET
 
-> **Implementation:** [`packages/ui/src/components/Fieldset.tsx`](../../packages/ui/src/components/Fieldset.tsx) — wraps Mantine `Fieldset`.
+> **Implementation:** [`packages/ui/src/components/Fieldset.tsx`](../../packages/ui/src/components/Fieldset.tsx). Wraps Mantine `Fieldset`.
 
 Visually and semantically group related form controls under a legend.
 

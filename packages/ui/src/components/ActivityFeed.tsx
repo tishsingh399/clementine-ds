@@ -12,7 +12,7 @@ export interface ActivityFeedProps {
 }
 
 /**
- * Enterprise · ActivityFeed — a chronological stream of who-did-what-when (audit-adjacent).
+ * Enterprise · ActivityFeed: a chronological stream of who-did-what-when (audit-adjacent).
  * Tokens: activity-feed.* . Spec: specs/activity-feed/index.md
  */
 export const ActivityFeed = forwardRef<HTMLDivElement, ActivityFeedProps>(({ items }, ref) => (

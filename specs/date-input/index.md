@@ -53,7 +53,7 @@ pages_used_in: []
 
 # AGENTIC DOCUMENTATION: DATE-INPUT
 
-> **Implementation:** [`packages/ui/src/components/DateInput.tsx`](../../packages/ui/src/components/DateInput.tsx) — wraps `@mantine/dates` DateInput: a TextInput that parses free-typed dates and offers a calendar popover.
+> **Implementation:** [`packages/ui/src/components/DateInput.tsx`](../../packages/ui/src/components/DateInput.tsx). Wraps `@mantine/dates` DateInput: a TextInput that parses free-typed dates and offers a calendar popover.
 
 ## 1. Purpose & Intent
 
@@ -73,4 +73,4 @@ Date entry as a form field. The user can type ("11 jun 2026", "06/11/2026") or p
 
 1. Pair with FormField for label + helper wiring; never use a bare placeholder as the label.
 2. `valueFormat` controls display; parsing stays lenient regardless.
-3. The popover reuses date-picker day styling — only the input chrome is owned here.
+3. The popover reuses date-picker day styling. Only the input chrome is owned here.

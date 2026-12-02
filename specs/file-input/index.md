@@ -49,7 +49,7 @@ pages_used_in: []
 
 # AGENTIC DOCUMENTATION: FILEINPUT
 
-> **Implementation:** [`packages/ui/src/components/FileInput.tsx`](../../packages/ui/src/components/FileInput.tsx) — wraps Mantine `FileInput`.
+> **Implementation:** [`packages/ui/src/components/FileInput.tsx`](../../packages/ui/src/components/FileInput.tsx). Wraps Mantine `FileInput`.
 
 A control to pick one or more files, showing the chosen file name(s).
 

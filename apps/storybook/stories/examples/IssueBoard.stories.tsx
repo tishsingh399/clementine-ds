@@ -5,7 +5,7 @@ import {
   Card, Badge, Avatar, KanbanBoard, KanbanColumn, CommandPalette, SavedViews, Kbd,
 } from '@clementine-ds/ui';
 
-// Worked example — docs/worked-examples/issue-board.md (pattern: issue tracker boards)
+// Worked example: docs/worked-examples/issue-board.md (pattern: issue tracker boards)
 type Status = 'Backlog' | 'Todo' | 'In progress' | 'Done';
 interface Issue { id: string; title: string; status: Status; label?: string; assignee?: string }
 const STATUSES: Status[] = ['Backlog', 'Todo', 'In progress', 'Done'];

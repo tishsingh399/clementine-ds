@@ -15,7 +15,7 @@ Status: `AI-Ready`. Token contract closed at 9 component-tier tokens. Dependency
 
 ## When not to use
 
-- Browsy or range selection — use DatePicker
+- Browsy or range selection: use DatePicker
 
 ## Accessibility
 

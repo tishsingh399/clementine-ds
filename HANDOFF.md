@@ -1,41 +1,41 @@
-# Clementine DS — Handoff & Runbook
+# Clementine DS: Handoff & Runbook
 
 A step-by-step runbook for the tasks that have to run on a local machine. Follow it
 top-to-bottom; every step has a **success check**. An AI coding agent (Claude Code,
-Cursor) can execute this directly — commands are copy-pasteable and ordered.
+Cursor) can execute this directly. Commands are copy-pasteable and ordered.
 
 > **Read first:** [`AGENTS.md`](./AGENTS.md) is the contract. Every component has a
-> machine-readable spec in [`specs/<name>/`](./specs) — treat it as the source of truth
+> machine-readable spec in [`specs/<name>/`](./specs). Treat it as the source of truth
 > before changing or adding anything. [`AI-READY-ARCHITECTURE.md`](./AI-READY-ARCHITECTURE.md)
 > is the 9-tray map.
 
 ---
 
-## Current state — already done ✅
+## Current state: already done ✅
 
 | Layer | State |
 |---|---|
 | Components | **<!-- COUNTS:components -->126<!-- /COUNTS -->**, each shipping token + spec + Storybook story + guidance doc + implementation |
 | Patterns | **22** composed flows in [`patterns/`](./patterns) |
 | Tokens | <!-- COUNTS:primitives -->370<!-- /COUNTS --> primitives · <!-- COUNTS:semantic -->96<!-- /COUNTS --> semantic (light + dark) · **<!-- COUNTS:component-tokens -->668<!-- /COUNTS -->** component tokens |
-| Figma variables | **<!-- COUNTS:component-tokens -->668<!-- /COUNTS -->** code-derived component variables, cascade-aliased, all verified present in Figma (0 missing — `scripts/figma-parity.mjs`); shell variables documented separately |
-| Figma render | All **<!-- COUNTS:components -->126<!-- /COUNTS -->** drawn as real, token-bound nodes — across 6 category pages plus the core on the Cover page |
+| Figma variables | **<!-- COUNTS:component-tokens -->668<!-- /COUNTS -->** code-derived component variables, cascade-aliased, all verified present in Figma (0 missing. `scripts/figma-parity.mjs`); shell variables documented separately |
+| Figma render | All **<!-- COUNTS:components -->126<!-- /COUNTS -->** drawn as real, token-bound nodes. Across 6 category pages plus the core on the Cover page |
 | Typecheck | `@clementine-ds/ui` and `observatory` both pass `tsc --noEmit` (verified) |
 
-**Not yet verified on the origin machine** (toolchain quirk there — re-confirm here):
+**Not yet verified on the origin machine** (toolchain quirk there. Re-confirm here):
 a full `pnpm build` and a Storybook boot. Step 1 covers this.
 
 ---
 
-## Step 1 — Get it local, verify, push to GitHub
+## Step 1: Get it local, verify, push to GitHub
 
 **Why:** the project needs to live on your machine and go up to GitHub.
 
 ```bash
-# 1a. Recreate the repo WITH full history from the bundle (preferred — keeps every commit)
+# 1a. Recreate the repo WITH full history from the bundle (preferred. Keeps every commit)
 git clone /path/to/clementine-ds-ai-trays.bundle clementine-ds
 cd clementine-ds
-# (Alternative: unzip clementine-ds-ai-trays.zip — but that's a flat snapshot, no history)
+# (Alternative: unzip clementine-ds-ai-trays.zip, but that's a flat snapshot, no history)
 
 # 1b. Point it at GitHub and confirm the author identity is the personal one
 git remote set-url origin https://github.com/tishsingh399/clementine-ds.git
@@ -62,7 +62,7 @@ git push -u origin main      # if GitHub rejects (histories diverged), inspect b
 
 ---
 
-## Step 2 — Verify & commit the `observatory` dashboard
+## Step 2: Verify & commit the `observatory` dashboard
 
 **Why:** `apps/observatory` (a spec-health dashboard) has uncommitted local changes. They
 typecheck clean but were never built end-to-end. Confirm, then commit as its own commit.
@@ -83,7 +83,7 @@ If the build fails or the redesign isn't wanted: `git checkout -- apps/observato
 
 ---
 
-## Step 3 — Build the dependency-gated components (optional)
+## Step 3: Build the dependency-gated components (optional)
 
 **Why:** these need third-party packages installed first; they can't be built without them.
 
@@ -106,7 +106,7 @@ Then hand the agent this list and point it at the existing specs as the pattern:
 
 ---
 
-## Step 4 — Publish Figma Code Connect (optional)
+## Step 4: Publish Figma Code Connect (optional)
 
 **Why:** links Figma components to the React code so designers see real props/snippets.
 
@@ -119,18 +119,18 @@ Config is [`figma.config.json`](./figma.config.json); mapping files are `*.figma
 `packages/ui/src/`.
 
 > Mappings currently exist for the original component set only. The 41 newest components
-> (foundation finishers, AI long-tail, enterprise) need `*.figma.tsx` mappings written first —
+> (foundation finishers, AI long-tail, enterprise) need `*.figma.tsx` mappings written first:
 > ask the agent to generate them against their Figma node IDs before publishing.
 
 ---
 
-## Reference — Figma file structure
+## Reference: Figma file structure
 
 File: `Clementine DS` (`w4JB0MOEIzOtSKx5Y3YSQR`)
 
 - **Cover page (`Clementine DS`):** token cascade board, the 10 core components showcase, the Button spec board
 - **Category pages** (94 components, grouped): Actions & Inputs · Containers & Navigation · Display & Feedback · AI Surfaces · Enterprise · Trust & Feedback
-- **3 variable collections:** Primitives · Semantic (light/dark modes) · Components — paints are bound through the token cascade: 99% coverage, 37 documented intentional holdouts (`docs/figma/TOKEN-BINDING.md`).
+- **3 variable collections:** Primitives · Semantic (light/dark modes) · Components. Paints are bound through the token cascade: 99% coverage, 37 documented intentional holdouts (`docs/figma/TOKEN-BINDING.md`).
 
 ---
 

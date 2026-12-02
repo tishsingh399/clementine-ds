@@ -1,4 +1,4 @@
-# Clementine DS — ReadMe.io documentation source
+# Clementine DS: ReadMe.io documentation source
 
 This directory holds the paste-ready (and push-ready) markdown that backs the Clementine docs on ReadMe.io.
 

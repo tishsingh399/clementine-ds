@@ -1,6 +1,6 @@
 # Tray 8 · Feedback & evaluation loop
 
-> Not a part — a **loop**. The kit ships the first link (a control + a hook) and documents the rest of the cycle.
+> Not a part: a **loop**. The kit ships the first link (a control + a hook) and documents the rest of the cycle.
 
 ```
 👍/👎  →  telemetry  →  eval sets  →  prompt/model iteration  →  ship  →  repeat
@@ -29,6 +29,6 @@
 
 ## Rules
 1. Every assistant message is **addressable** (stable id) so feedback maps back to a generation.
-2. Capture the **model + prompt version** with the rating — a 👎 is meaningless without knowing what produced it (see registry).
+2. Capture the **model + prompt version** with the rating. A 👎 is meaningless without knowing what produced it (see registry).
 3. Make rating **reversible** and low-friction; never block the UI on it.
 4. Close the loop: a 👎 should be traceable to an eval case and a fix.

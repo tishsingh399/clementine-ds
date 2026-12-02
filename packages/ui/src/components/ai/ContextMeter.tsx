@@ -9,7 +9,7 @@ export interface ContextMeterProps {
 }
 
 /**
- * Tray 4 · AI — shows how much of the context window is consumed (used / total), warning as
+ * Tray 4 · AI: shows how much of the context window is consumed (used / total), warning as
  * it fills. Tokens: context-meter.* . Spec: specs/context-meter/index.md
  */
 export const ContextMeter = forwardRef<HTMLDivElement, ContextMeterProps>(({ used, total }, ref) => {

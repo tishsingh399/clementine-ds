@@ -4,13 +4,13 @@ ds_version: clementine-ds@HEAD (YYYY-MM-DD verified)
 status: AI-Ready | In progress | Draft
 last_verified: YYYY-MM-DD
 
-# Machine-readable metadata — keep all fields, even when empty.
+# Machine-readable metadata: keep all fields, even when empty.
 category: Component | Pattern | Page
 required_aria: [role, aria-selected, aria-controls, ...]
 
 # Named internal regions every token must target. The lint catches dangling tokens.
 semantic_parts:
-  root:    The outer element — owns interactive state, focus ring, padding
+  root:    The outer element. Owns interactive state, focus ring, padding
   label:   Text content
   icon:    Optional leading/trailing icon slot
 
@@ -24,7 +24,7 @@ token_contract:
   # ... component-tier tokens only (one per semantic_part × state).
   # Each lives in packages/tokens/src/components/<component>.json and binds
   # through a semantic token to a primitive. NEVER list a semantic token
-  # (action.primary) or a primitive ({color.blue.6}) here — that breaks the
+  # (action.primary) or a primitive ({color.blue.6}) here, that breaks the
   # cascade (see scripts/lint-cascade-direction.mjs).
 
 interaction_states: [default, hover, focus, active, disabled, loading]
@@ -36,7 +36,7 @@ checks:
   tokens_valid: true | false
   no_invented_styles: true | false
 
-# Source traceability — where this component lives in code.
+# Source traceability: where this component lives in code.
 sources:
   react:
     path: packages/ui/src/components/<Name>.tsx
@@ -55,7 +55,7 @@ pages_used_in: []
 
 # AGENTIC DOCUMENTATION: <COMPONENT NAME>
 
-> **Implementation:** [`packages/ui/src/components/<Name>.tsx`](../../packages/ui/src/components/<Name>.tsx) — React wrapper over Mantine. Stories at [`apps/storybook/stories/<Name>.stories.tsx`](../../apps/storybook/stories/<Name>.stories.tsx).
+> **Implementation:** [`packages/ui/src/components/<Name>.tsx`](../../packages/ui/src/components/<Name>.tsx). React wrapper over Mantine. Stories at [`apps/storybook/stories/<Name>.stories.tsx`](../../apps/storybook/stories/<Name>.stories.tsx).
 
 ## 1. Purpose & Intent
 
@@ -105,7 +105,7 @@ The contract token is component-tier; it resolves *through* a semantic token to 
 
 ## 4. Variants & Sizes
 
-<List variants — primary / secondary / danger / outline / text — and sizes.>
+<List variants, primary / secondary / danger / outline / text, and sizes.>
 
 ## 5. Do / Don't
 
@@ -115,11 +115,11 @@ The contract token is component-tier; it resolves *through* a semantic token to 
 
 **Don't:**
 - Paint roles on `<div>`s
-- Invent new tokens — extend semantic-*.json instead
+- Invent new tokens: extend semantic-*.json instead
 
 ## 6. Agent Notes
 
 What an AI agent needs to know to safely extend this component:
 - Every token in `token_contract` MUST exist in `packages/tokens/src/components/<component>.json` and resolve through a semantic token (component → semantic → primitive)
-- Don't bypass Mantine's prop API — extend it
+- Don't bypass Mantine's prop API. Extend it
 - Storybook or painted-DOM evidence maps to `interaction_states`; any intentional gap must be tracked by `validate:state-coverage`

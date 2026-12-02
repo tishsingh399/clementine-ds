@@ -11,7 +11,7 @@ export interface PermissionRequestProps {
 }
 
 /**
- * Tray 4 · AI — a least-privilege access request: "Agent wants to do X (scope Y)" → Allow /
+ * Tray 4 · AI: a least-privilege access request: "Agent wants to do X (scope Y)" → Allow /
  * Deny. Central to privileged-access contexts. Tokens: permission.* .
  * Spec: specs/permission-request/index.md
  */

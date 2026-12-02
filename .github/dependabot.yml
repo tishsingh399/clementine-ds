@@ -2,10 +2,10 @@ version: 2
 
 # Dependabot proposes only minor + patch updates. Major version bumps (e.g.
 # Storybook 8 → 10, Mantine 8 → 9) are breaking migrations handled deliberately
-# by hand, not as automated PRs — so they're ignored here.
+# by hand, not as automated PRs, so they're ignored here.
 
 updates:
-  # npm — root + every workspace package
+  # npm, root + every workspace package
   - package-ecosystem: "npm"
     directory: "/"
     schedule:

@@ -52,7 +52,7 @@ pages_used_in: [dashboard]
 
 # AGENTIC DOCUMENTATION: CALENDAR
 
-> **Implementation:** [`packages/ui/src/components/Calendar.tsx`](../../packages/ui/src/components/Calendar.tsx) — wraps `@mantine/dates` Calendar. Display-oriented month grid; selection is NOT part of this contract.
+> **Implementation:** [`packages/ui/src/components/Calendar.tsx`](../../packages/ui/src/components/Calendar.tsx). Wraps `@mantine/dates` Calendar. Display-oriented month grid; selection is NOT part of this contract.
 
 ## 1. Purpose & Intent
 
@@ -61,9 +61,9 @@ Read-mostly month view for showing dates: availability, scheduled events, activi
 **Calendar must:**
 - keep day cells keyboard-traversable even when display-only
 - mark today with `calendar.day-today-border` (outline, not fill)
-- carry event/availability markers via render-prop content, not invented colors — markers use Badge/StatusDot tokens
+- carry event/availability markers via render-prop content, not invented colors. Markers use Badge/StatusDot tokens
 
 ## 2. Agent notes
 
-1. No `day-selected-*` tokens here — if you need selection, switch components instead of restyling.
+1. No `day-selected-*` tokens here. If you need selection, switch components instead of restyling.
 2. Heat/availability shading must come from existing semantic surfaces (`surface.subtle`) or Badge tiers.

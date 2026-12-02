@@ -4,7 +4,7 @@
 
 ## Overview
 
-A hierarchical, expandable node list — file trees, org/permission hierarchies, nested resources.
+A hierarchical, expandable node list. File trees, org/permission hierarchies, nested resources.
 
 Status: `AI-Ready`. Token contract closed at 4 component-tier tokens.
 
@@ -65,4 +65,4 @@ import { Tree } from '@clementine-ds/ui';
 ## Related
 
 - [The 3-tier cascade](../tokens/the-cascade-rule.md)
-- [AGENTS.md — agentic contract](../../../AGENTS.md)
+- [AGENTS.md: agentic contract](../../../AGENTS.md)

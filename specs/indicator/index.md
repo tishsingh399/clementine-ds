@@ -44,7 +44,7 @@ pages_used_in: []
 
 # AGENTIC DOCUMENTATION: INDICATOR
 
-> **Implementation:** [`packages/ui/src/components/Indicator.tsx`](../../packages/ui/src/components/Indicator.tsx) — wraps Mantine `Indicator`.
+> **Implementation:** [`packages/ui/src/components/Indicator.tsx`](../../packages/ui/src/components/Indicator.tsx). Wraps Mantine `Indicator`.
 
 A small dot or count overlaid on another element (avatar, icon, tab) to flag new or pending items.
 

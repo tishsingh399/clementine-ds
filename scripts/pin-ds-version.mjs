@@ -8,7 +8,7 @@
  *   `pnpm version:pin`
  *
  * Touches spec frontmatter (`ds_version:`) and tokens.json (`"version":`).
- * Idempotent — re-running with the same version is a no-op.
+ * Idempotent: re-running with the same version is a no-op.
  */
 import { readFileSync, writeFileSync } from 'node:fs';
 import { join, dirname } from 'node:path';

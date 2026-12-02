@@ -56,17 +56,17 @@ pages_used_in: [dashboard]
 
 # AGENTIC DOCUMENTATION: CHART
 
-> **Implementation:** [`packages/ui/src/components/Chart.tsx`](../../packages/ui/src/components/Chart.tsx) — Area / Line / Bar from `@mantine/charts` over one shared contract. Only the mark geometry differs; axes, grid, tooltip and the 5-color series palette are identical.
+> **Implementation:** [`packages/ui/src/components/Chart.tsx`](../../packages/ui/src/components/Chart.tsx). Area / Line / Bar from `@mantine/charts` over one shared contract. Only the mark geometry differs; axes, grid, tooltip and the 5-color series palette are identical.
 
 ## 1. Purpose & Intent
 
 Dashboard time-series and category comparison. One spec covers the family on purpose: an agent choosing Area vs Line vs Bar is choosing geometry, not a new visual language.
 
 **Chart must:**
-- draw series colors ONLY from `chart.series-1..5` (5 max — more series means the chart needs rethinking, not more colors)
+- draw series colors ONLY from `chart.series-1..5` (5 max. More series means the chart needs rethinking, not more colors)
 - keep gridlines lighter than axis text (`chart.grid` < `chart.axis-fg`)
 - provide an accessible fallback: `aria-label` summarizing the trend, or a data table for complex charts
-- render an [EmptyState](../empty-state/index.md) when there is no data — never an empty grid
+- render an [EmptyState](../empty-state/index.md) when there is no data. Never an empty grid
 
 ## 2. Choosing geometry
 
@@ -78,6 +78,6 @@ Dashboard time-series and category comparison. One spec covers the family on pur
 
 ## 3. Agent notes
 
-1. Series prop: `{ name, color: 'blue.6' }` — agents map series-N tokens to their resolved Mantine color keys (series-1 → blue.6, series-2 → green.6, series-3 → orange.5, series-4 → red.6, series-5 → orange.5/risk).
+1. Series prop: `{ name, color: 'blue.6' }`. Agents map series-N tokens to their resolved Mantine color keys (series-1 → blue.6, series-2 → green.6, series-3 → orange.5, series-4 → red.6, series-5 → orange.5/risk).
 2. Don't invent a 6th series color. Split the chart instead.
 3. Sparkline is a separate, smaller contract: [sparkline](../sparkline/index.md).

@@ -52,7 +52,7 @@ pages_used_in: [assistant]
 
 > **Implementation:** [`packages/ui/src/components/ai/AgentCard.tsx`](../../packages/ui/src/components/ai/AgentCard.tsx).
 
-A profile card for an agent — identity, what it does, capabilities, and owner. Used in rosters and pickers.
+A profile card for an agent. Identity, what it does, capabilities, and owner. Used in rosters and pickers.
 
 | Token | Resolves through | Light |
 |---|---|---|

@@ -1,4 +1,4 @@
-# AGENTS.md — Clementine DS
+# AGENTS.md: Clementine DS
 
 > **Companion docs:** [Mintlify](https://clementineds.mintlify.app) · [Live Storybook](https://clementine-ds-storybook.vercel.app) · [Notion · Clementine DS](https://tinasingh.notion.site/Clementine-DS-379e72c9cf36806f9a5ce8fdb927b93f) · [Figma file](https://www.figma.com/design/w4JB0MOEIzOtSKx5Y3YSQR/Clementine-DS) · [agentic-spec CLI](https://github.com/tishsingh399/agentic-spec)
 
@@ -8,11 +8,11 @@ Clementine is a design system built for AI agents to read, extend, and operate o
 
 It ships three things instead of the usual two:
 
-1. **Component library** — React + Mantine, in `packages/ui/`
-2. **Storybook** — live sandbox, in `apps/storybook/`
-3. **Machine-readable specs** — `specs/<component>/` with a closed token contract that AI agents (Claude, Cursor, MCP servers) load *before* writing code
+1. **Component library**: React + Mantine, in `packages/ui/`
+2. **Storybook**: live sandbox, in `apps/storybook/`
+3. **Machine-readable specs**: `specs/<component>/` with a closed token contract that AI agents (Claude, Cursor, MCP servers) load *before* writing code
 
-And it organizes tokens in three tiers — the rule that makes the whole agentic story work.
+And it organizes tokens in three tiers. The rule that makes the whole agentic story work.
 
 ## The 3-tier token cascade
 
@@ -46,15 +46,15 @@ And it organizes tokens in three tiers — the rule that makes the whole agentic
 1. Does `button.bg.default` exist in `packages/tokens/src/components/button.json`? (`pnpm validate:honesty`)
 2. Does the semantic it references exist, and does the reference point *up* the cascade, not at a raw primitive? (`pnpm validate:cascade`)
 3. Does the primitive it resolves through exist, so the chain ends in a concrete value? (`scripts/parity-report.mjs`)
-4. Does the runtime actually consume it — i.e. is `--cds-button-bg-default` emitted by the theme and bound to the component? (the Tier-3 bridge in `clementine-theme.ts`)
+4. Does the runtime actually consume it, i.e. is `--cds-button-bg-default` emitted by the theme and bound to the component? (the Tier-3 bridge in `clementine-theme.ts`)
 
-If any tier breaks, drift is caught at the lint/parity step — not at runtime.
+If any tier breaks, drift is caught at the lint/parity step, not at runtime.
 
 ## How an agent should read this repo
 
-1. **Start with the spec, not the code.** `specs/<component>/index.md` is the source of truth. The YAML frontmatter declares the allowed tokens, required ARIA, interaction states, and the exact source file paths. The code under `packages/ui/src/components/` is an implementation of the spec — never the other way around.
+1. **Start with the spec, not the code.** `specs/<component>/index.md` is the source of truth. The YAML frontmatter declares the allowed tokens, required ARIA, interaction states, and the exact source file paths. The code under `packages/ui/src/components/` is an implementation of the spec. Never the other way around.
 
-2. **Verify, then edit.** Before changing a component, check the spec's `checks:` block. If `tokens_valid: false`, the lint will block you. If `states_complete: false`, the spec is telling you a state is missing in code; add it or update the spec — don't paper over the gap.
+2. **Verify, then edit.** Before changing a component, check the spec's `checks:` block. If `tokens_valid: false`, the lint will block you. If `states_complete: false`, the spec is telling you a state is missing in code; add it or update the spec. Don't paper over the gap.
 
 3. **Token contracts are closed.** Every value a component uses must appear as a component-tier token (`button.bg.default`, not `action.primary` and not `#2563eb`). If you need a value that isn't there, the workflow is: extend `packages/tokens/src/components/<name>.json` (and if needed, the semantic tier underneath) → add the entry to `specs/<name>/tokens.json` → bump `last_verified`. Never inline a hex. Never reference a primitive from a component file.
 
@@ -69,10 +69,10 @@ clementine-ds/
 ├── packages/
 │   ├── tokens/                       Style Dictionary source
 │   │   └── src/
-│   │       ├── primitives.json             tier 1 — raw scales
-│   │       ├── semantic-light.json         tier 2 — intent (light)
-│   │       ├── semantic-dark.json          tier 2 — intent (dark)
-│   │       └── components/                 tier 3 — per-component
+│   │       ├── primitives.json             tier 1. Raw scales
+│   │       ├── semantic-light.json         tier 2. Intent (light)
+│   │       ├── semantic-dark.json          tier 2. Intent (dark)
+│   │       └── components/                 tier 3. Per-component
 │   │           ├── button.json
 │   │           ├── badge.json
 │   │           └── text-input.json
@@ -98,7 +98,7 @@ clementine-ds/
 └── AGENTS.md                         ← you are here
 ```
 
-## Spec frontmatter — what each field means
+## Spec frontmatter: what each field means
 
 | Field | Purpose | Who reads it |
 |---|---|---|
@@ -118,7 +118,7 @@ clementine-ds/
 
 1. Copy `_templates/component.md.template` → `specs/<name>/index.md`
 2. Set `status: Draft`, fill `semantic_parts:` and `interaction_states:` first
-3. Build `tokens.json` — only tokens that already exist in `semantic-*.json`. Missing ones? Extend tokens first.
+3. Build `tokens.json`. Only tokens that already exist in `semantic-*.json`. Missing ones? Extend tokens first.
 4. Implement in `packages/ui/src/components/<Name>.tsx` against the spec
 5. Add Storybook coverage per interaction state, or make sure pseudo-state coverage is handled by painted-DOM sampling and any remaining gap is tracked explicitly
 6. Flip `checks:` to `true` as each gate passes
@@ -134,7 +134,7 @@ clementine-ds/
 
 ## What this enables
 
-- **Claude Code, Cursor, Copilot** can be pointed at `specs/` and produce code that respects the contract on the first pass — no hallucinated tokens.
+- **Claude Code, Cursor, Copilot** can be pointed at `specs/` and produce code that respects the contract on the first pass. No hallucinated tokens.
 - **MCP servers** (e.g. [figma-console-mcp](https://github.com/southleft/figma-console-mcp)) can use the specs as the authoritative source when syncing Figma ↔ code.
 - **Drift detection** becomes mechanical: compare `specs/` to the actual TSX + token JSON + Storybook stories.
 - **Onboarding** collapses: every component is documented to the same shape, in the same place.

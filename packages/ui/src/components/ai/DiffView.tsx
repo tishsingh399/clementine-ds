@@ -19,7 +19,7 @@ const LINE: Record<DiffLine['type'], { bg: string; prefix: string }> = {
 };
 
 /**
- * Tray 4 · AI — a proposed change as added/removed lines with accept/reject. Pairs with
+ * Tray 4 · AI: a proposed change as added/removed lines with accept/reject. Pairs with
  * an agent suggesting an edit. Tokens: diff.* . Spec: specs/diff-view/index.md
  */
 export const DiffView = forwardRef<HTMLDivElement, DiffViewProps>(({ lines, onAccept, onReject }, ref) => (

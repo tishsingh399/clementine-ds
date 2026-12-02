@@ -2,7 +2,7 @@
 component: toast
 ds_version: clementine-ds@0.1.0 (2026-11-05 verified)
 status: AI-Ready
-last_verified: 2026-11-05
+last_verified: 2026-12-01
 verified_commit: 6685592e
 verified_by: [contract, honesty, token-parity, runtime-tokens, painted-dom]
 
@@ -55,16 +55,16 @@ pages_used_in: []
 
 # AGENTIC DOCUMENTATION: TOAST
 
-> **Implementation:** [`packages/ui/src/components/Toast.tsx`](../../packages/ui/src/components/Toast.tsx) — imperative `toast.*` helpers over `@mantine/notifications`. The `<Notifications />` outlet mounts ONCE inside ClementineDSProvider; never mount a second one.
+> **Implementation:** [`packages/ui/src/components/Toast.tsx`](../../packages/ui/src/components/Toast.tsx). Imperative `toast.*` helpers over `@mantine/notifications`. The `<Notifications />` outlet mounts ONCE inside ClementineDSProvider; never mount a second one.
 
 ## 1. Purpose & Intent
 
-Transient, non-blocking status: "Saved", "Copied", "Deleted — Undo". Self-dismissing, stacked bottom-right, max 5 visible.
+Transient, non-blocking status: "Saved", "Copied", "Deleted. Undo". Self-dismissing, stacked bottom-right, max 5 visible.
 
 **Toast must:**
 - announce via `aria-live="polite"` (errors via `role="alert"`)
 - auto-dismiss (default 4s; errors 8s) with a visible close button
-- carry the undo affordance for reversible destructive actions (`toast.undo`) — this is the pattern that replaces ConfirmDialog when undo is possible
+- carry the undo affordance for reversible destructive actions (`toast.undo`). This is the pattern that replaces ConfirmDialog when undo is possible
 
 ## 2. Toast vs Alert
 
@@ -76,6 +76,6 @@ Transient, non-blocking status: "Saved", "Copied", "Deleted — Undo". Self-dism
 
 ## 3. Agent notes
 
-1. Fire with helpers — `toast.success('Saved')`, `toast.error(...)`, `toast.undo('Deleted 3 items', { message: <UndoButton/> })`. Never render Notification components inline; that's [Alert](../alert/index.md) or InlineMessage.
+1. Fire with helpers: `toast.success('Saved')`, `toast.error(...)`, `toast.undo('Deleted 3 items', { message: <UndoButton/> })`. Never render Notification components inline; that's [Alert](../alert/index.md) or InlineMessage.
 2. Intent maps to icon tokens only; bg stays neutral (`toast.bg`) so stacks don't become a rainbow.
-3. Never put a required decision in a toast — it disappears. Decisions go to [ConfirmDialog](../../patterns/confirm-dialog/index.md).
+3. Never put a required decision in a toast. It disappears. Decisions go to [ConfirmDialog](../../patterns/confirm-dialog/index.md).

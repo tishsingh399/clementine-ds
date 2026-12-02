@@ -4,7 +4,7 @@
 
 ## Overview
 
-Active sessions/devices for a principal, each revocable — a privileged-access staple.
+Active sessions/devices for a principal, each revocable. A privileged-access staple.
 
 Status: `AI-Ready` · Enterprise layer. Token contract closed at 5 component-tier tokens.
 
@@ -66,4 +66,4 @@ import { SessionDeviceList } from '@clementine-ds/ui';
 
 - [Data-table pattern](../../patterns/data-table/index.md)
 - [Trust, safety & governance](../../governance/README.md)
-- [AGENTS.md — agentic contract](../../../AGENTS.md)
+- [AGENTS.md: agentic contract](../../../AGENTS.md)

@@ -45,9 +45,9 @@ pages_used_in: []
 
 # AGENTIC DOCUMENTATION: THEMEICON
 
-> **Implementation:** [`packages/ui/src/components/ThemeIcon.tsx`](../../packages/ui/src/components/ThemeIcon.tsx) — wraps Mantine `ThemeIcon`.
+> **Implementation:** [`packages/ui/src/components/ThemeIcon.tsx`](../../packages/ui/src/components/ThemeIcon.tsx). Wraps Mantine `ThemeIcon`.
 
-A filled container that gives an icon a consistent shape and background — for feature bullets, list leading icons, stat tiles.
+A filled container that gives an icon a consistent shape and background. For feature bullets, list leading icons, stat tiles.
 
 | Token | Resolves through | Light |
 |---|---|---|
@@ -55,5 +55,5 @@ A filled container that gives an icon a consistent shape and background — for 
 | `theme-icon.fg` | `{text.on-action}` | `#ffffff` |
 | `theme-icon.radius` | `{radius.md}` | `6px` |
 
-**Do:** Treat as decorative — put the meaning in adjacent text; Keep size in step with the text it accompanies.
+**Do:** Treat as decorative. Put the meaning in adjacent text; Keep size in step with the text it accompanies.
 **Don't:** Make it the only carrier of meaning; Use as an interactive control.

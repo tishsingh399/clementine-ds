@@ -8,7 +8,7 @@ export interface FieldLabelProps {
 }
 
 /**
- * Clementine FieldLabel — A form field label with optional required or optional markers.
+ * Clementine FieldLabel: A form field label with optional required or optional markers.
  * Tokens: field-label.* . Spec: specs/field-label/index.md
  */
 export const FieldLabel = forwardRef<HTMLLabelElement, FieldLabelProps>(

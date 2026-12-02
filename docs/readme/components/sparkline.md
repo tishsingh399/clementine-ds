@@ -4,15 +4,15 @@
 
 ## Overview
 
-Axis-less inline trend for table cells and Stat cards. Shape-of-the-trend only — if the reader needs values, it's a Chart.
+Axis-less inline trend for table cells and Stat cards. Shape-of-the-trend only. If the reader needs values, it's a Chart.
 
 Status: `AI-Ready`. Token contract closed at 4 component-tier tokens. Dependency-gated: `@mantine/charts`.
 
 ## Rules
 
-- Always carry an `aria-label` summarizing the trend — the SVG alone is invisible to assistive tech
+- Always carry an `aria-label` summarizing the trend. The SVG alone is invisible to assistive tech
 - Trend colors (`stroke-trend-up`/`down`) imply judgment; for metrics where down is good (latency), keep the neutral stroke
-- Max ~48px tall — taller wants a Chart
+- Max ~48px tall. Taller wants a Chart
 
 ## Related
 

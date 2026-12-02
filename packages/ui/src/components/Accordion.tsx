@@ -8,7 +8,7 @@ export type {
 } from '@mantine/core';
 
 /**
- * Clementine Accordion — progressive disclosure for stacked, collapsible sections.
+ * Clementine Accordion: progressive disclosure for stacked, collapsible sections.
  *
  * Each `AccordionControl` is a native `<button>` exposing `aria-expanded`; the matching
  * `AccordionPanel` is `region`-labelled by it. House default variant is `separated`.

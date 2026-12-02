@@ -1,10 +1,10 @@
 # Pattern · Steerability
 
-> Tray 3 · **Agentic pattern.** Gives users explicit controls over tone, length, format, and constraints — not just the prompt.
+> Tray 3 · **Agentic pattern.** Gives users explicit controls over tone, length, format, and constraints, not just the prompt.
 
 ## Problem it solves
 
-Gives users explicit controls over tone, length, format, and constraints — not just the prompt.
+Gives users explicit controls over tone, length, format, and constraints, not just the prompt.
 
 ## Approach
 

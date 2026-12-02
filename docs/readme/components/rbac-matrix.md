@@ -65,4 +65,4 @@ import { RbacMatrix } from '@clementine-ds/ui';
 
 - [Data-table pattern](../../patterns/data-table/index.md)
 - [Trust, safety & governance](../../governance/README.md)
-- [AGENTS.md — agentic contract](../../../AGENTS.md)
+- [AGENTS.md: agentic contract](../../../AGENTS.md)

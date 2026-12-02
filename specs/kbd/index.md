@@ -45,7 +45,7 @@ pages_used_in: []
 
 # AGENTIC DOCUMENTATION: KBD
 
-> **Implementation:** [`packages/ui/src/components/Kbd.tsx`](../../packages/ui/src/components/Kbd.tsx) — wraps Mantine `Kbd`.
+> **Implementation:** [`packages/ui/src/components/Kbd.tsx`](../../packages/ui/src/components/Kbd.tsx). Wraps Mantine `Kbd`.
 
 Renders a keyboard key or shortcut (⌘, Ctrl, Enter) as a key cap.
 

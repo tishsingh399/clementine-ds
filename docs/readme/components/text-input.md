@@ -35,9 +35,9 @@ Single-line free-text input. For multi-line use Textarea. For closed lists use S
 | `text-input.border.focus` | `border.focus` | `#305eb7` |
 | `text-input.border.error` | `feedback.error` | `#c1332f` |
 | `text-input.ring` | `focus.ring` | `#e86800` |
-| `text-input.height.sm` | — | `32px` |
-| `text-input.height.md` | — | `40px` |
-| `text-input.height.lg` | — | `48px` |
+| `text-input.height.sm` | None | `32px` |
+| `text-input.height.md` | None | `40px` |
+| `text-input.height.lg` | None | `48px` |
 
 ## Accessibility
 

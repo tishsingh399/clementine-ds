@@ -20,7 +20,7 @@ const MARK: Record<PlanStepStatus, { glyph: string; color: string }> = {
 };
 
 /**
- * Tray 4 · AI — an agent's task decomposition with live per-step status (pending / active /
+ * Tray 4 · AI: an agent's task decomposition with live per-step status (pending / active /
  * done / error). Distinct from Stepper (user-driven form flow). Tokens: plan.* .
  * Spec: specs/plan-steps/index.md
  */

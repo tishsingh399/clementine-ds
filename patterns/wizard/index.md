@@ -3,7 +3,7 @@
 > Tray 3 · composes a stepper + `Card` + `Button` + form fields + `Alert`.
 
 ## Intent
-Break a long or consequential task into ordered steps with clear progress — onboarding, policy creation, a guided migration.
+Break a long or consequential task into ordered steps with clear progress. Onboarding, policy creation, a guided migration.
 
 ## Anatomy
 | Region | Notes |

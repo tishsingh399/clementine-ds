@@ -2,7 +2,7 @@
 component: stepper
 ds_version: clementine-ds@0.1.0 (2026-11-18 verified)
 status: AI-Ready
-last_verified: 2026-11-18
+last_verified: 2026-12-01
 verified_commit: 50c62062
 verified_by: [contract, honesty, token-parity, runtime-tokens, painted-dom]
 verified_gaps: 2
@@ -52,7 +52,7 @@ pages_used_in: []
 
 # AGENTIC DOCUMENTATION: STEPPER
 
-> **Implementation:** [`packages/ui/src/components/Stepper.tsx`](../../packages/ui/src/components/Stepper.tsx) — wraps Mantine `Stepper`.
+> **Implementation:** [`packages/ui/src/components/Stepper.tsx`](../../packages/ui/src/components/Stepper.tsx). Wraps Mantine `Stepper`.
 
 Ordered progress through a multi-step flow (wizard, onboarding, guided setup).
 

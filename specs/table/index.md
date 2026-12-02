@@ -57,7 +57,7 @@ pages_used_in: []
 
 # AGENTIC DOCUMENTATION: TABLE
 
-> **Implementation:** [`packages/ui/src/components/Table.tsx`](../../packages/ui/src/components/Table.tsx) — wraps Mantine `Table`.
+> **Implementation:** [`packages/ui/src/components/Table.tsx`](../../packages/ui/src/components/Table.tsx). Wraps Mantine `Table`.
 
 Display structured records in rows and columns; the workhorse of an enterprise console.
 

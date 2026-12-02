@@ -19,7 +19,7 @@ Each PR is checked by [agentic-spec](https://github.com/tishsingh399/agentic-spe
 
 | Gate | What it checks |
 |---|---|
-| Specs validate | Every `specs/<component>/` passes `agentic-spec validate` — token contract closed, parts named, dates sensible, no lying self-checks |
+| Specs validate | Every `specs/<component>/` passes `agentic-spec validate`. Token contract closed, parts named, dates sensible, no lying self-checks |
 | Type-check | `pnpm --filter @clementine-ds/ui exec tsc --noEmit` is clean |
 | Build | `pnpm build` succeeds across the workspace |
 | CodeQL | No new high-severity findings |
@@ -66,7 +66,7 @@ covering bg / overlay / fg / border / ring / radius, and updates the
 spec contract to use the new names.
 ```
 
-No need for `feat:` / `fix:` prefixes — the *what* is in the title, the *why* is in the body.
+No need for `feat:` / `fix:` prefixes. The *what* is in the title, the *why* is in the body.
 
 ## What stays out
 
@@ -77,4 +77,4 @@ No need for `feat:` / `fix:` prefixes — the *what* is in the title, the *why* 
 
 ## Reviewing a PR
 
-Read the spec diff before reading the code. If the spec changed, the code should match the new contract. If the code changed but the spec didn't, something is off — either the change is unrelated to the contract, or `last_verified` should bump.
+Read the spec diff before reading the code. If the spec changed, the code should match the new contract. If the code changed but the spec didn't, something is off. Either the change is unrelated to the contract, or `last_verified` should bump.

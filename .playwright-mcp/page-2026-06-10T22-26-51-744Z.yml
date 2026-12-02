@@ -354,7 +354,7 @@
               - /url: https://github.com/tishsingh399/clementine-ds
           - generic [ref=e347]:
             - article [ref=e348]:
-              - strong [ref=e349]: Add apps/observatory — health dashboard for Clementine
+              - strong [ref=e349]: Add apps/observatory. Health dashboard for Clementine
               - generic [ref=e350]: 2 hours ago
             - article [ref=e351]:
               - strong [ref=e352]: "Quick wins: patterns/, TRUST-LEVELS.md, Alert + Tooltip components"

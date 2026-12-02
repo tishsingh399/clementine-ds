@@ -1,4 +1,4 @@
-# Clementine DS — Design System Guidelines for Figma Make
+# Clementine DS: Design System Guidelines for Figma Make
 
 ## Package
 
@@ -33,10 +33,10 @@ function App() {
 - Never create custom button styles
 
 ### Badge for risk levels
-- `<Badge risk="critical">Critical</Badge>` — red filled
-- `<Badge risk="high">High</Badge>` — orange light
-- `<Badge risk="medium">Medium</Badge>` — orange light
-- `<Badge risk="low">Low</Badge>` — green light
+- `<Badge risk="critical">Critical</Badge>`: red filled
+- `<Badge risk="high">High</Badge>`: orange light
+- `<Badge risk="medium">Medium</Badge>`: orange light
+- `<Badge risk="low">Low</Badge>`: green light
 - Use the `risk` prop instead of manually setting `color` and `variant`
 
 ### TextInput / Select / Textarea
@@ -68,7 +68,7 @@ function App() {
 
 ## Theming
 
-- Never hardcode colors — all colors come from the theme
+- Never hardcode colors: all colors come from the theme
 - Use Mantine's `color` prop for semantic meaning
 - Use CSS variables `--cds-*` for semantic tokens in custom styles
 - Available semantic vars: `--cds-action-primary`, `--cds-surface-default`, `--cds-text-primary`, `--cds-border-default`, `--cds-risk-critical`, etc.
@@ -76,7 +76,7 @@ function App() {
 ## Never
 
 - Never use raw HTML elements when a Clementine DS component exists
-- Never hardcode colors — use theme tokens
-- Never create new button variants — use the existing `variant` prop
+- Never hardcode colors: use theme tokens
+- Never create new button variants. Use the existing `variant` prop
 - Never skip labels on form inputs
-- Never use inline styles for spacing — use Stack/Group `gap` prop
+- Never use inline styles for spacing. Use Stack/Group `gap` prop

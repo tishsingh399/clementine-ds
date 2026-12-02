@@ -4,7 +4,7 @@
 
 ## Overview
 
-A self-contained status card for transient feedback — the visual a toast system renders. Distinct from Alert (inline, persistent).
+A self-contained status card for transient feedback. The visual a toast system renders. Distinct from Alert (inline, persistent).
 
 Status: `AI-Ready`. Token contract closed at 6 component-tier tokens.
 
@@ -75,4 +75,4 @@ import { Notification } from '@clementine-ds/ui';
 ## Related
 
 - [The 3-tier cascade](../tokens/the-cascade-rule.md)
-- [AGENTS.md — agentic contract](../../../AGENTS.md)
+- [AGENTS.md: agentic contract](../../../AGENTS.md)

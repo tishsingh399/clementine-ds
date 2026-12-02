@@ -54,7 +54,7 @@ pages_used_in: [list-view, audit-log]
 
 # AGENTIC DOCUMENTATION: PAGINATION
 
-> **Implementation:** [`packages/ui/src/components/Pagination.tsx`](../../packages/ui/src/components/Pagination.tsx) — wraps Mantine `Pagination`.
+> **Implementation:** [`packages/ui/src/components/Pagination.tsx`](../../packages/ui/src/components/Pagination.tsx). Wraps Mantine `Pagination`.
 
 ## 1. Purpose & Intent
 
@@ -72,7 +72,7 @@ Page navigation for long, chunked result sets. Pair with a results count ("Showi
 | page | hover | `pagination.item.bg-hover` → `{surface.subtle}` | `#efeeec` |
 | item | border | `pagination.border` → `{border.default}` | `#d5d3d0` |
 | item | focus | `pagination.border-focus` → `{focus.ring}` | `#e86800` |
-| corners | — | `pagination.radius` → `{radius.md}` | `6px` |
+| corners | None | `pagination.radius` → `{radius.md}` | `6px` |
 
 ## 3. States
 `default` · `hover` · `active` (current page) · `focus` (ring) · `disabled` (prev on first page, next on last).
