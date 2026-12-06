@@ -11,7 +11,7 @@ import { injectAxe, checkA11y, configureAxe } from 'axe-playwright';
  * 3. Runs WCAG 2.0 AA rules and fails the run on any violation.
  *
  * Stories can opt out per-story via parameters.a11y.disable: true, and can
- * pass custom axe options via parameters.a11y.config.
+ * turn off a rule for one story via parameters.a11y.options.rules (give a reason).
  */
 const config: TestRunnerConfig = {
   async preVisit(page) {
@@ -29,7 +29,9 @@ const config: TestRunnerConfig = {
     }
 
     // Default rules: WCAG 2.0 A + AA. Violations fail the run.
-    await checkA11y(page, '#storybook-root', {
+    // Whole document, not #storybook-root: Mantine portals menus, popovers and
+    // palettes to <body>, so a root-only scan never sees them.
+    await checkA11y(page, undefined, {
       detailedReport: true,
       detailedReportOptions: { html: true },
       axeOptions: {
@@ -37,6 +39,8 @@ const config: TestRunnerConfig = {
           type: 'tag',
           values: ['wcag2a', 'wcag2aa'],
         },
+        // Per-story exceptions (Storybook's a11y.options.rules); runOnly ignores configureAxe.
+        rules: storyContext.parameters?.a11y?.options?.rules,
       },
     });
   },

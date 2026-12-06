@@ -30,6 +30,11 @@ type Story = StoryObj<typeof Menu>;
 
 export const Default: Story = {};
 
-export const Opened: Story = { args: { defaultOpened: true } };
+export const Opened: Story = {
+  args: { defaultOpened: true },
+  // Known exception: Mantine's focus trap puts an empty <div tabindex="-1" data-autofocus>
+  // inside role="menu". Screen readers skip it; axe flags it. Remove once Mantine fixes it.
+  parameters: { a11y: { options: { rules: { 'aria-required-children': { enabled: false } } } } },
+};
 
 export const RightAligned: Story = { args: { position: 'bottom-end' } };

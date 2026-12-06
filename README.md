@@ -139,7 +139,7 @@ The agent reads the spec first, then writes the code. Reverse-engineering from a
 Clementine does not yet claim WCAG 2.x AA conformance or Section 508 compliance.
 
 - Colour contrast is checked: `scripts/contrast-audit.mjs` tests every token pair (102 of 106 pass, 4 documented exemptions).
-- The automated axe check in Storybook runs only on your machine. It isn't a CI gate yet.
+- An automated axe check (WCAG 2.0 A and AA) runs on every Storybook story in CI and blocks a PR on any violation. Automated checks catch only part of WCAG, so this does not replace a manual audit.
 - There has been no manual audit with a keyboard and screen readers.
 - There's no conformance report (a VPAT, also called an ACR). A 508 claim needs one.
 
