@@ -1,9 +1,9 @@
 ---
 component: number-input
-ds_version: clementine-ds@0.1.0 (2026-11-05 verified)
+ds_version: clementine-ds@0.1.0 (2026-12-06 verified)
 status: AI-Ready
-last_verified: 2026-11-05
-verified_commit: 6685592e
+last_verified: 2026-12-06
+verified_commit: fb2a984b
 verified_by: [contract, honesty, token-parity, runtime-tokens, painted-dom]
 
 category: Component
