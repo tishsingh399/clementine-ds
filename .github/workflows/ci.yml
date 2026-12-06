@@ -84,7 +84,8 @@ jobs:
 
       - uses: actions/setup-node@v4
         with:
-          node-version: 22
+          # The test-runner loads its ESM config through Jest's require(ESM), which needs Node 24.9+.
+          node-version: 24
           cache: pnpm
 
       - run: pnpm install --frozen-lockfile
