@@ -69,7 +69,7 @@ Generated from the specs in the Clementine repo. It ships inside the npm package
 2. **Token contracts are closed.** Use only the component-tier tokens a doc lists (\`button.bg.default\`). Never inline a hex value, never use a primitive (\`color.blue.6\`), never invent a token. If one is missing, say so instead of guessing.
 3. **The cascade is one-way.** Component tokens reference semantic tokens, semantic tokens reference primitives. Never skip a tier.
 4. **Stay in the part model.** Style only the \`semantic_parts\` a doc names. If a doc lists \`slots\`, put only the listed components in each slot.
-5. **Accessibility is part of the contract.** Expose every attribute in \`required_aria\`, keep native elements (a real \`<button>\`), and cover every state in \`interaction_states\`, focus included.
+5. **Accessibility is part of the contract.** Expose every attribute in \`required_aria\`, keep native elements (a real \`<button>\`), and cover every state in \`interaction_states\`, focus included. Clementine does not yet claim WCAG AA or Section 508 conformance, so never state that it does.
 6. **Don't trust a Draft.** Check \`status\` first. Treat anything other than \`AI-Ready\` as incomplete and say so.
 7. **Wrap the app in \`ClementineDSProvider\`** and import components from \`${pkgName}\`, never from \`@mantine/core\` directly.
 
