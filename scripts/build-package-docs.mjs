@@ -35,7 +35,7 @@ function rewriteLinks(md) {
 const intents = JSON.parse(readFileSync(join(root, 'governance', 'agentic-indexes', 'component-intent-map.json'), 'utf8')).components;
 const purpose = (name) => {
   const text = intents[name]?.intent ?? '';
-  return (text.match(/^.*?[.!?](\s|$)/)?.[0] ?? text).trim().replace(/\|/g, '\\|');
+  return (text.match(/^.*?[.!?](\s|$)/)?.[0] ?? text).trim().replace(/[\\|]/g, '\\$&'); // escape backslash and pipe for a table cell
 };
 
 function build() {
