@@ -134,6 +134,15 @@ The specs in `/specs/` are designed to eliminate those failures by making the co
 
 The agent reads the spec first, then writes the code. Reverse-engineering from a hex value or a screenshot is no longer needed.
 
+## Accessibility status
+
+Clementine does not yet claim WCAG 2.x AA conformance or Section 508 compliance.
+
+- Colour contrast is checked: `scripts/contrast-audit.mjs` tests every token pair (102 of 106 pass, 4 documented exemptions).
+- The automated axe check in Storybook runs only on your machine. It isn't a CI gate yet.
+- There has been no manual audit with a keyboard and screen readers.
+- There's no conformance report (a VPAT, also called an ACR). A 508 claim needs one.
+
 ## How to extend
 
 See [AGENTS.md § Workflow: adding a new component](./AGENTS.md#workflow-adding-a-new-component).

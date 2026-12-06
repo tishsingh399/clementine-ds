@@ -9,7 +9,8 @@
     ".": "./src/index.ts"
   },
   "scripts": {
-    "build": "tsc --noEmit"
+    "build": "tsc --noEmit",
+    "prepack": "node ../../scripts/build-package-docs.mjs"
   },
   "dependencies": {
     "@clementine-ds/tokens": "workspace:*",

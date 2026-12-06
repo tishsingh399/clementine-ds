@@ -98,6 +98,21 @@ clementine-ds/
 └── AGENTS.md                         ← you are here
 ```
 
+## Docs and AI skill in the npm package
+
+`@clementine-ds/ui` ships its own docs and an AI skill, generated from `specs/` by `pnpm docs:package`:
+
+- `docs/components/<name>.md`: one per spec, stamped with the package version
+- `skills/clementine-ds/SKILL.md`: the rules above plus an index of every component
+
+Because they ship in the package, an AI tool reads the docs for the version you installed. To use the skill in a project, link it where your tool looks for skills:
+
+```bash
+ln -s ../../node_modules/@clementine-ds/ui/skills/clementine-ds .claude/skills/clementine-ds
+```
+
+Never edit the generated files. Edit the spec and run `pnpm docs:package`. `pnpm docs:package:check` (part of `pnpm validate` and the Contract gates) fails when they drift.
+
 ## Spec frontmatter: what each field means
 
 | Field | Purpose | Who reads it |

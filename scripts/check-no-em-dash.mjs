@@ -5,7 +5,7 @@
 import { execSync } from 'node:child_process';
 import { readFileSync } from 'node:fs';
 
-const EM = '—';
+const EM = '\u2014';
 const SKIP = [/^pnpm-lock\.yaml$/, /(^|\/)\.turbo\//, /\.(png|jpe?g|gif|webp|ico|woff2?|ttf|zip|pdf)$/i];
 
 const files = execSync('git ls-files', { encoding: 'utf8' }).split('\n').filter((f) => f && !SKIP.some((re) => re.test(f)));

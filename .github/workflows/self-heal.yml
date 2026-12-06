@@ -96,6 +96,8 @@ jobs:
           # Moves a spec's last_verified only when its evidence passes on this
           # commit; a spec that fails keeps its old date and is reported below.
           skip verify-specs    || node scripts/verify-specs.mjs ${DOM_REPORT:+--dom "$DOM_REPORT" --dom-commit "$DOM_COMMIT"}
+          # Last: specs above may have changed (last_verified), and the packaged docs copy them.
+          skip package-docs    || pnpm docs:package
           git checkout -- apps/observatory/parity-report.json 2>/dev/null || true
 
       - name: Anything to heal?
