@@ -62,6 +62,9 @@ jobs:
       - name: Doc counts in sync (F9/F10)
         run: node scripts/inject-counts.mjs --check
 
+      - name: Packaged docs + AI skill match specs
+        run: pnpm docs:package:check
+
       - name: Spec links resolve (F13)
         run: node scripts/check-spec-links.mjs
 
