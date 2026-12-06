@@ -90,8 +90,10 @@ export function CommandPalette({
       padding={0}
       size="lg"
       yOffset="12vh"
-      aria-label={label}
-      styles={{ content: { background: 'var(--cds-command-palette-bg)' } }}
+      // The title names the dialog (Mantine wires aria-labelledby to it); the
+      // header stays hidden because the palette has no visible title bar.
+      title={label}
+      styles={{ header: { display: 'none' }, content: { background: 'var(--cds-command-palette-bg)' } }}
     >
       <TextInput
         data-autofocus
@@ -108,18 +110,19 @@ export function CommandPalette({
         onKeyDown={onKeyDown}
         role="combobox"
         aria-label={label}
-        aria-expanded
-        aria-controls={`${id}-list`}
+        aria-expanded={ordered.length > 0}
+        aria-controls={ordered.length > 0 ? `${id}-list` : undefined}
         aria-autocomplete="list"
         aria-activedescendant={ordered[current] ? optionId(ordered[current]) : undefined}
         style={{ borderBottom: '1px solid var(--cds-command-palette-border)' }}
       />
-      <div id={`${id}-list`} role="listbox" aria-label={label} style={{ maxHeight: 360, overflowY: 'auto', padding: 'var(--mantine-spacing-xs)' }}>
-        {ordered.length === 0 && (
-          <Text size="sm" p="md" ta="center" style={{ color: 'var(--cds-command-palette-empty)' }}>
-            {emptyLabel}
-          </Text>
-        )}
+      {/* A listbox must hold options, so the empty state sits outside it and is announced. */}
+      {ordered.length === 0 && (
+        <Text role="status" size="sm" p="md" ta="center" style={{ color: 'var(--cds-command-palette-empty)' }}>
+          {emptyLabel}
+        </Text>
+      )}
+      <div id={`${id}-list`} role="listbox" aria-label={label} hidden={ordered.length === 0} style={{ maxHeight: 360, overflowY: 'auto', padding: 'var(--mantine-spacing-xs)' }}>
         {groups.map(([group, groupItems]) => (
             <div key={group} role="group" aria-labelledby={group ? `${id}-g-${group}` : undefined}>
               {group && (
