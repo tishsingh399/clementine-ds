@@ -67,6 +67,7 @@ jobs:
 
       - run: pnpm install --frozen-lockfile
       - run: pnpm --filter @clementine-ds/tokens build
+      - run: pnpm --filter @clementine-ds/elements build
       - run: pnpm size
 
   # axe (WCAG 2.0 A + AA) on every Storybook story, whole page so portaled

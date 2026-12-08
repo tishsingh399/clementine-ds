@@ -315,6 +315,16 @@
       "fg": "nav.text-muted",
       "bg": "nav.hover",
       "kind": "text"
+    },
+    {
+      "fg": "text.contrast.on-bright",
+      "bg": "accent.brand-hover",
+      "kind": "text"
+    },
+    {
+      "fg": "text.secondary",
+      "bg": "accent.brand-subtle",
+      "kind": "text"
     }
   ],
   "exempt": {

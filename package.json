@@ -50,6 +50,18 @@
       "path": "packages/tokens/dist/primitives.js",
       "limit": "10 KB",
       "gzip": true
+    },
+    {
+      "name": "@clementine-ds/elements. All elements with Lit",
+      "path": "packages/elements/dist/index.js",
+      "limit": "15 KB",
+      "gzip": true
+    },
+    {
+      "name": "@clementine-ds/elements. One element (button) with Lit",
+      "path": "packages/elements/dist/button.js",
+      "limit": "8 KB",
+      "gzip": true
     }
   ],
   "devDependencies": {

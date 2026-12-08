@@ -309,10 +309,12 @@
         "alert.bg.success",
         "alert.bg.warning",
         "alert.bg.error",
+        "alert.bg.brand",
         "alert.border.info",
         "alert.border.success",
         "alert.border.warning",
         "alert.border.error",
+        "alert.border.brand",
         "alert.fg.title",
         "alert.fg.body",
         "alert.icon.info",
@@ -332,6 +334,11 @@
         "billing"
       ],
       "sources": {
+        "web": {
+          "path": "packages/elements/src/alert.ts",
+          "tag": "cl-alert",
+          "underlying_library": "lit"
+        },
         "react": {
           "path": "packages/ui/src/components/Alert.tsx",
           "underlying_library": "mantine",
@@ -716,6 +723,11 @@
       ],
       "pages_used_in": [],
       "sources": {
+        "web": {
+          "path": "packages/elements/src/small.ts",
+          "tag": "cl-badge",
+          "underlying_library": "lit"
+        },
         "react": {
           "path": "packages/ui/src/components/Badge.tsx",
           "underlying_library": "mantine",
@@ -869,14 +881,18 @@
         "button.bg-destructive.hover",
         "button.bg-outline.default",
         "button.bg-outline.hover",
+        "button.bg-brand.default",
+        "button.bg-brand.hover",
         "button.fg.on-filled",
         "button.fg.on-outline",
         "button.fg.on-subtle",
+        "button.fg.on-brand",
         "button.fg.disabled",
         "button.border.default",
         "button.border.hover",
         "button.border.focus",
         "button.radius",
+        "button.radius-pill",
         "button.height.sm",
         "button.height.md",
         "button.height.lg"
@@ -893,6 +909,11 @@
         "list-view"
       ],
       "sources": {
+        "web": {
+          "path": "packages/elements/src/button.ts",
+          "tag": "cl-button",
+          "underlying_library": "lit"
+        },
         "react": {
           "path": "packages/ui/src/components/Button.tsx",
           "underlying_library": "mantine",
@@ -2903,6 +2924,11 @@
       "patterns_used_in": [],
       "pages_used_in": [],
       "sources": {
+        "web": {
+          "path": "packages/elements/src/icon-button.ts",
+          "tag": "cl-icon-button",
+          "underlying_library": "lit"
+        },
         "react": {
           "path": "packages/ui/src/components/IconButton.tsx",
           "underlying_library": "mantine",
@@ -3202,6 +3228,11 @@
       "patterns_used_in": [],
       "pages_used_in": [],
       "sources": {
+        "web": {
+          "path": "packages/elements/src/small.ts",
+          "tag": "cl-kbd",
+          "underlying_library": "lit"
+        },
         "react": {
           "path": "packages/ui/src/components/Kbd.tsx",
           "underlying_library": "mantine",
@@ -5043,6 +5074,11 @@
       "patterns_used_in": [],
       "pages_used_in": [],
       "sources": {
+        "web": {
+          "path": "packages/elements/src/segmented-control.ts",
+          "tag": "cl-segmented-control",
+          "underlying_library": "lit"
+        },
         "react": {
           "path": "packages/ui/src/components/SegmentedControl.tsx",
           "underlying_library": "mantine",
@@ -5114,6 +5150,11 @@
       ],
       "pages_used_in": [],
       "sources": {
+        "web": {
+          "path": "packages/elements/src/select.ts",
+          "tag": "cl-select",
+          "underlying_library": "lit"
+        },
         "react": {
           "path": "packages/ui/src/components/Select.tsx",
           "underlying_library": "mantine",
@@ -6064,6 +6105,11 @@
       ],
       "pages_used_in": [],
       "sources": {
+        "web": {
+          "path": "packages/elements/src/text-input.ts",
+          "tag": "cl-text-input",
+          "underlying_library": "lit"
+        },
         "react": {
           "path": "packages/ui/src/components/TextInput.tsx",
           "underlying_library": "mantine",

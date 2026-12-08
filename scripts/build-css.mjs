@@ -55,6 +55,25 @@ const decls = (tokens, table, indent) =>
     .map(([k, v]) => `${indent}${name(k)}: ${resolve(v, table, k)};`)
     .join('\n');
 
+// Component tokens point at semantic tokens, so they are written once as var() references:
+// a theme or brand change to the semantic layer reaches every component without repeating them.
+const componentsDir = join(src, 'components');
+const component = {};
+for (const f of readdirSync(componentsDir).filter((f) => f.endsWith('.json'))) {
+  Object.assign(component, flat(JSON.parse(readFileSync(join(componentsDir, f), 'utf8'))));
+}
+const componentDecls = Object.entries(component)
+  .map(([k, v]) => {
+    const value = String(v).replace(/\{([^}]+)\}/g, (_, ref) => {
+      if (ref in semantic.light || ref in scale) return `var(${name(ref)})`;
+      if (ref in prims) return resolve(prims[ref], semantic.light, k);
+      missing.push(`${k} → {${ref}}`);
+      return `{${ref}}`;
+    });
+    return `  ${name(k)}: ${value};`;
+  })
+  .join('\n');
+
 mkdirSync(out, { recursive: true });
 const brands = readdirSync(join(src, 'brands')).filter((f) => f.endsWith('.json'));
 for (const file of brands) {
@@ -69,6 +88,7 @@ for (const file of brands) {
 :root {
 ${decls(scale, light, '  ')}
 ${decls(light, light, '  ')}
+${componentDecls}
   color-scheme: light;
 }
 @media (prefers-color-scheme: dark) {
@@ -83,7 +103,7 @@ ${decls(dark, dark, '  ')}
 }
 `;
   if (!process.argv.includes('--check')) writeFileSync(join(out, `${id}.css`), css);
-  console.log(`${id}: ${Object.keys(scale).length + Object.keys(light).length} variables`);
+  console.log(`${id}: ${Object.keys(scale).length + Object.keys(light).length + Object.keys(component).length} variables`);
 }
 if (missing.length) {
   console.error(`Unresolved:\n  ${[...new Set(missing)].join('\n  ')}`);

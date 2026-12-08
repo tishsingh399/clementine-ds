@@ -37,6 +37,10 @@
     "brand-subtle": {
       "$value": "{palette-dark.clementine.3}",
       "$type": "color"
+    },
+    "brand-hover": {
+      "$value": "{palette-dark.clementine.10}",
+      "$type": "color"
     }
   },
   "surface": {
