@@ -33,6 +33,10 @@
     "brand": {
       "$value": "{palette.clementine.9}",
       "$type": "color"
+    },
+    "brand-subtle": {
+      "$value": "{palette.clementine.3}",
+      "$type": "color"
     }
   },
   "surface": {
@@ -99,7 +103,7 @@
       "$type": "color"
     },
     "error": {
-      "$value": "{color.red.7}",
+      "$value": "{palette.red.11}",
       "$type": "color"
     },
     "on-inverse": {
@@ -123,10 +127,6 @@
         "$value": "{palette.neutral.12}",
         "$type": "color"
       }
-    },
-    "error": {
-      "$value": "{palette.red.11}",
-      "$type": "color"
     },
     "info": {
       "$value": "{palette.ink.11}",
@@ -410,6 +410,37 @@
     },
     "sky-subtle": {
       "$value": "{category.sky-subtle}",
+      "$type": "color"
+    }
+  },
+  "nav": {
+    "$description": "Navigation rail or sidebar. Brands may make it darker or lighter than the page.",
+    "surface": {
+      "$value": "{palette.neutral.1}",
+      "$type": "color"
+    },
+    "text": {
+      "$value": "{palette.neutral.12}",
+      "$type": "color"
+    },
+    "text-muted": {
+      "$value": "{palette.neutral.11}",
+      "$type": "color"
+    },
+    "border": {
+      "$value": "{palette.neutral.6}",
+      "$type": "color"
+    },
+    "hover": {
+      "$value": "{palette.neutral.4}",
+      "$type": "color"
+    },
+    "selected": {
+      "$value": "{palette.clementine.3}",
+      "$type": "color"
+    },
+    "accent": {
+      "$value": "{palette.clementine.11}",
       "$type": "color"
     }
   }
