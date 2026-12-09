@@ -124,10 +124,18 @@
       "error": {
         "$value": "{feedback.error-subtle}",
         "$type": "color"
+      },
+      "brand": {
+        "$value": "{accent.brand-subtle}",
+        "$type": "color"
       }
     },
     "border": {
       "info": {
+        "$value": "{border.default}",
+        "$type": "color"
+      },
+      "brand": {
         "$value": "{border.default}",
         "$type": "color"
       },
@@ -436,6 +444,16 @@
         "$type": "color"
       }
     },
+    "bg-brand": {
+      "default": {
+        "$value": "{accent.brand}",
+        "$type": "color"
+      },
+      "hover": {
+        "$value": "{accent.brand-hover}",
+        "$type": "color"
+      }
+    },
     "bg-outline": {
       "default": {
         "$value": "{surface.elevated}",
@@ -459,6 +477,10 @@
         "$value": "{text.primary}",
         "$type": "color"
       },
+      "on-brand": {
+        "$value": "{text.contrast.on-bright}",
+        "$type": "color"
+      },
       "disabled": {
         "$value": "{text.tertiary}",
         "$type": "color"
@@ -480,6 +502,10 @@
     },
     "radius": {
       "$value": "{radius.md}",
+      "$type": "dimension"
+    },
+    "radius-pill": {
+      "$value": "{radius.xl}",
       "$type": "dimension"
     },
     "height": {

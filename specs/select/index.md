@@ -45,6 +45,10 @@ checks:
   no_invented_styles: true
 
 sources:
+  web:
+    path: packages/elements/src/select.ts
+    tag: cl-select
+    underlying_library: lit
   react:
     path: packages/ui/src/components/Select.tsx
     underlying_library: mantine

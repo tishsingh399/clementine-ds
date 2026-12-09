@@ -38,6 +38,10 @@ checks:
   no_invented_styles: true
 
 sources:
+  web:
+    path: packages/elements/src/small.ts
+    tag: cl-badge
+    underlying_library: lit
   react:
     path: packages/ui/src/components/Badge.tsx
     underlying_library: mantine

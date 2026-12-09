@@ -32,6 +32,10 @@ checks:
   no_invented_styles: true
 
 sources:
+  web:
+    path: packages/elements/src/segmented-control.ts
+    tag: cl-segmented-control
+    underlying_library: lit
   react:
     path: packages/ui/src/components/SegmentedControl.tsx
     underlying_library: mantine

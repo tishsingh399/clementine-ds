@@ -28,6 +28,10 @@ checks:
   no_invented_styles: true
 
 sources:
+  web:
+    path: packages/elements/src/small.ts
+    tag: cl-kbd
+    underlying_library: lit
   react:
     path: packages/ui/src/components/Kbd.tsx
     underlying_library: mantine

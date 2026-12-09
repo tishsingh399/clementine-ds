@@ -17,8 +17,8 @@ Cursor) can execute this directly. Commands are copy-pasteable and ordered.
 |---|---|
 | Components | **<!-- COUNTS:components -->126<!-- /COUNTS -->**, each shipping token + spec + Storybook story + guidance doc + implementation |
 | Patterns | **22** composed flows in [`patterns/`](./patterns) |
-| Tokens | <!-- COUNTS:primitives -->370<!-- /COUNTS --> primitives · <!-- COUNTS:semantic -->96<!-- /COUNTS --> semantic (light + dark) · **<!-- COUNTS:component-tokens -->668<!-- /COUNTS -->** component tokens |
-| Figma variables | **<!-- COUNTS:component-tokens -->668<!-- /COUNTS -->** code-derived component variables, cascade-aliased, all verified present in Figma (0 missing. `scripts/figma-parity.mjs`); shell variables documented separately |
+| Tokens | <!-- COUNTS:primitives -->394<!-- /COUNTS --> primitives · <!-- COUNTS:semantic -->105<!-- /COUNTS --> semantic (light + dark) · **<!-- COUNTS:component-tokens -->674<!-- /COUNTS -->** component tokens |
+| Figma variables | **<!-- COUNTS:component-tokens -->674<!-- /COUNTS -->** code-derived component variables, cascade-aliased, all verified present in Figma (0 missing. `scripts/figma-parity.mjs`); shell variables documented separately |
 | Figma render | All **<!-- COUNTS:components -->126<!-- /COUNTS -->** drawn as real, token-bound nodes. Across 6 category pages plus the core on the Cover page |
 | Typecheck | `@clementine-ds/ui` and `observatory` both pass `tsc --noEmit` (verified) |
 

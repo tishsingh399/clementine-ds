@@ -28,6 +28,10 @@ checks:
   no_invented_styles: true
 
 sources:
+  web:
+    path: packages/elements/src/icon-button.ts
+    tag: cl-icon-button
+    underlying_library: lit
   react:
     path: packages/ui/src/components/IconButton.tsx
     underlying_library: mantine

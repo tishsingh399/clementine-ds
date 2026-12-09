@@ -1,7 +1,6 @@
 {
   "name": "@clementine-ds/tokens",
-  "version": "0.1.0",
-  "private": true,
+  "version": "0.1.1",
   "type": "module",
   "main": "./dist/primitives.js",
   "types": "./dist/primitives.d.ts",
@@ -14,15 +13,34 @@
     "./semantic-dark": "./src/semantic-dark.json",
     "./primitives-source": "./src/primitives.json",
     "./components": "./src/components.generated.json",
-    "./contrast-pairs": "./contrast-pairs.json"
+    "./contrast-pairs": "./contrast-pairs.json",
+    "./css/*.css": "./dist/css/*.css",
+    "./css/*": "./dist/css/*.css"
   },
   "scripts": {
     "prebuild": "node ../../scripts/build-component-index.mjs",
-    "build": "style-dictionary build --config sd.config.ts",
-    "typecheck": "tsc --noEmit -p tsconfig.json"
+    "build": "style-dictionary build --config sd.config.ts && node ../../scripts/build-css.mjs",
+    "typecheck": "tsc --noEmit -p tsconfig.json",
+    "prepublishOnly": "pnpm build"
   },
   "devDependencies": {
     "style-dictionary": "^4",
     "@tokens-studio/sd-transforms": "^1"
-  }
+  },
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/tishsingh399/clementine-ds.git",
+    "directory": "packages/tokens"
+  },
+  "homepage": "https://github.com/tishsingh399/clementine-ds/tree/main/packages/tokens",
+  "files": [
+    "dist",
+    "src",
+    "contrast-pairs.json"
+  ],
+  "publishConfig": {
+    "access": "public"
+  },
+  "description": "Clementine design tokens: primitives, semantic and component tiers, and one CSS file per brand (--cl-* variables, light and dark)."
 }

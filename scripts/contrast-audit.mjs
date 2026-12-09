@@ -22,6 +22,21 @@ const prims = JSON.parse(readFileSync(join(SRC, 'primitives.json'), 'utf8'));
 const semL = JSON.parse(readFileSync(join(SRC, 'semantic-light.json'), 'utf8'));
 const semD = JSON.parse(readFileSync(join(SRC, 'semantic-dark.json'), 'utf8'));
 
+// --brand <name>: audit with a brand's overrides (packages/tokens/src/brands/<name>.json) applied on top.
+const brandAt = process.argv.indexOf('--brand');
+if (brandAt > 0) {
+  const brand = JSON.parse(readFileSync(join(SRC, 'brands', `${process.argv[brandAt + 1]}.json`), 'utf8'));
+  for (const [sem, mode] of [[semL, brand.light], [semD, brand.dark]]) {
+    for (const [path, value] of Object.entries(mode ?? {})) {
+      const keys = path.split('.');
+      const leaf = keys.pop();
+      let n = sem;
+      for (const k of keys) n = n[k] ??= {};
+      n[leaf] = { $value: value, $type: 'color' };
+    }
+  }
+}
+
 function primHex(path) {
   const parts = path.replace(/^\{|\}$/g, '').split('.');
   let n = prims;
