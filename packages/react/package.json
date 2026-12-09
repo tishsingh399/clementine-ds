@@ -1,6 +1,6 @@
 {
   "name": "@clementine-ds/react",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "React wrappers for @clementine-ds/elements: props in, React-style events out.",
   "license": "MIT",
   "type": "module",

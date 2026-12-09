@@ -1,6 +1,6 @@
 {
   "name": "@clementine-ds/tokens",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "type": "module",
   "main": "./dist/primitives.js",
   "types": "./dist/primitives.d.ts",
@@ -14,6 +14,7 @@
     "./primitives-source": "./src/primitives.json",
     "./components": "./src/components.generated.json",
     "./contrast-pairs": "./contrast-pairs.json",
+    "./css/*.css": "./dist/css/*.css",
     "./css/*": "./dist/css/*.css"
   },
   "scripts": {
