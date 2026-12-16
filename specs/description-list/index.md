@@ -1,9 +1,9 @@
 ---
 component: description-list
-ds_version: clementine-ds@0.1.0 (2026-11-16 verified)
+ds_version: clementine-ds@0.1.0 (2026-12-16 verified)
 status: AI-Ready
-last_verified: 2026-11-16
-verified_commit: cb299743
+last_verified: 2026-12-16
+verified_commit: a7db4b6c
 verified_by: [contract, honesty, token-parity, runtime-tokens, painted-dom]
 
 category: Component
