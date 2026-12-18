@@ -1,5 +1,5 @@
 {
-  "generated_from_last_verified": "2026-11-18T00:00:00.000Z",
+  "generated_from_last_verified": "2026-11-19T00:00:00.000Z",
   "source": "specs/**/index.md",
   "purpose": "Impact graph for agent planning. Generated from Clementine spec frontmatter.",
   "totals": {
@@ -208,10 +208,12 @@
         "alert.bg.success",
         "alert.bg.warning",
         "alert.bg.error",
+        "alert.bg.brand",
         "alert.border.info",
         "alert.border.success",
         "alert.border.warning",
         "alert.border.error",
+        "alert.border.brand",
         "alert.fg.title",
         "alert.fg.body",
         "alert.icon.info",
@@ -585,14 +587,18 @@
         "button.bg-destructive.hover",
         "button.bg-outline.default",
         "button.bg-outline.hover",
+        "button.bg-brand.default",
+        "button.bg-brand.hover",
         "button.fg.on-filled",
         "button.fg.on-outline",
         "button.fg.on-subtle",
+        "button.fg.on-brand",
         "button.fg.disabled",
         "button.border.default",
         "button.border.hover",
         "button.border.focus",
         "button.radius",
+        "button.radius-pill",
         "button.height.sm",
         "button.height.md",
         "button.height.lg"
@@ -4538,6 +4544,9 @@
       "alert.bg.error": [
         "alert"
       ],
+      "alert.bg.brand": [
+        "alert"
+      ],
       "alert.border.info": [
         "alert"
       ],
@@ -4548,6 +4557,9 @@
         "alert"
       ],
       "alert.border.error": [
+        "alert"
+      ],
+      "alert.border.brand": [
         "alert"
       ],
       "alert.fg.title": [
@@ -4745,6 +4757,12 @@
       "button.bg-outline.hover": [
         "button"
       ],
+      "button.bg-brand.default": [
+        "button"
+      ],
+      "button.bg-brand.hover": [
+        "button"
+      ],
       "button.fg.on-filled": [
         "button"
       ],
@@ -4752,6 +4770,9 @@
         "button"
       ],
       "button.fg.on-subtle": [
+        "button"
+      ],
+      "button.fg.on-brand": [
         "button"
       ],
       "button.fg.disabled": [
@@ -4767,6 +4788,9 @@
         "button"
       ],
       "button.radius": [
+        "button"
+      ],
+      "button.radius-pill": [
         "button"
       ],
       "button.height.sm": [
@@ -6764,6 +6788,9 @@
       "apps/storybook/stories/ai/AgentStatus.stories.tsx": [
         "agent-status"
       ],
+      "packages/elements/src/alert.ts": [
+        "alert"
+      ],
       "packages/ui/src/components/Alert.tsx": [
         "alert"
       ],
@@ -6806,6 +6833,10 @@
       "apps/storybook/stories/Avatar.stories.tsx": [
         "avatar"
       ],
+      "packages/elements/src/small.ts": [
+        "badge",
+        "kbd"
+      ],
       "packages/ui/src/components/Badge.tsx": [
         "badge"
       ],
@@ -6823,6 +6854,9 @@
       ],
       "apps/storybook/stories/BulkActionBar.stories.tsx": [
         "bulk-action-bar"
+      ],
+      "packages/elements/src/button.ts": [
+        "button"
       ],
       "packages/ui/src/components/Button.tsx": [
         "button"
@@ -7057,6 +7091,9 @@
       ],
       "apps/storybook/stories/HoverCard.stories.tsx": [
         "hover-card"
+      ],
+      "packages/elements/src/icon-button.ts": [
+        "icon-button"
       ],
       "packages/ui/src/components/IconButton.tsx": [
         "icon-button"
@@ -7304,11 +7341,17 @@
       "apps/storybook/stories/SearchField.stories.tsx": [
         "search-field"
       ],
+      "packages/elements/src/segmented-control.ts": [
+        "segmented-control"
+      ],
       "packages/ui/src/components/SegmentedControl.tsx": [
         "segmented-control"
       ],
       "apps/storybook/stories/SegmentedControl.stories.tsx": [
         "segmented-control"
+      ],
+      "packages/elements/src/select.ts": [
+        "select"
       ],
       "packages/ui/src/components/Select.tsx": [
         "select"
@@ -7417,6 +7460,9 @@
       ],
       "apps/storybook/stories/TagsInput.stories.tsx": [
         "tags-input"
+      ],
+      "packages/elements/src/text-input.ts": [
+        "text-input"
       ],
       "packages/ui/src/components/TextInput.tsx": [
         "text-input"

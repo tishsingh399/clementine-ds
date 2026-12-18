@@ -43,6 +43,10 @@ checks:
   no_invented_styles: true
 
 sources:
+  web:
+    path: packages/elements/src/text-input.ts
+    tag: cl-text-input
+    underlying_library: lit
   react:
     path: packages/ui/src/components/TextInput.tsx
     underlying_library: mantine

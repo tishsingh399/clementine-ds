@@ -4,10 +4,12 @@
       "info":     { "$value": "{surface.subtle}",          "$type": "color" },
       "success":  { "$value": "{feedback.success-subtle}", "$type": "color" },
       "warning":  { "$value": "{feedback.warning-subtle}", "$type": "color" },
-      "error":    { "$value": "{feedback.error-subtle}",   "$type": "color" }
+      "error":    { "$value": "{feedback.error-subtle}",   "$type": "color" },
+      "brand":    { "$value": "{accent.brand-subtle}",     "$type": "color" }
     },
     "border": {
       "info":     { "$value": "{border.default}",  "$type": "color" },
+      "brand":    { "$value": "{border.default}",  "$type": "color" },
       "success":  { "$value": "{feedback.success}", "$type": "color" },
       "warning":  { "$value": "{feedback.warning}", "$type": "color" },
       "error":    { "$value": "{feedback.error}",  "$type": "color" }

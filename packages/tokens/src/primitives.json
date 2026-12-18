@@ -337,6 +337,21 @@
       "10": { "$value": "#da950b", "$type": "color" },
       "11": { "$value": "#855905", "$type": "color" },
       "12": { "$value": "#392401", "$type": "color" }
+    },
+    "lime": {
+      "$description": "Noodle brand ramp. 9 is the brand lime, 10 a mid olive for focus rings and marks on light surfaces, 11 text on lime tints.",
+      "1": { "$value": "#fbfdf4", "$type": "color" },
+      "2": { "$value": "#f5fbe4", "$type": "color" },
+      "3": { "$value": "#e9f6d6", "$type": "color" },
+      "4": { "$value": "#e6f9a6", "$type": "color" },
+      "5": { "$value": "#d9f28a", "$type": "color" },
+      "6": { "$value": "#cdea74", "$type": "color" },
+      "7": { "$value": "#bcdb5c", "$type": "color" },
+      "8": { "$value": "#a6c43c", "$type": "color" },
+      "9": { "$value": "#c6f432", "$type": "color" },
+      "10": { "$value": "#5f8a00", "$type": "color" },
+      "11": { "$value": "#4a6b00", "$type": "color" },
+      "12": { "$value": "#1f2b00", "$type": "color" }
     }
   },
   "palette-dark": {
@@ -423,6 +438,20 @@
       "10": { "$value": "#f5ae39", "$type": "color" },
       "11": { "$value": "#e5b46e", "$type": "color" },
       "12": { "$value": "#fee9ce", "$type": "color" }
+    },
+    "lime": {
+      "1": { "$value": "#141a05", "$type": "color" },
+      "2": { "$value": "#1b2307", "$type": "color" },
+      "3": { "$value": "#243009", "$type": "color" },
+      "4": { "$value": "#2f3a0c", "$type": "color" },
+      "5": { "$value": "#3a4810", "$type": "color" },
+      "6": { "$value": "#475816", "$type": "color" },
+      "7": { "$value": "#5a6e1c", "$type": "color" },
+      "8": { "$value": "#758f24", "$type": "color" },
+      "9": { "$value": "#c6f432", "$type": "color" },
+      "10": { "$value": "#d4f75c", "$type": "color" },
+      "11": { "$value": "#c6f432", "$type": "color" },
+      "12": { "$value": "#ecfcc0", "$type": "color" }
     }
   },
   "elevation": {

@@ -20,6 +20,8 @@
     "spec-token-metadata:check": "node scripts/sync-spec-token-metadata.mjs --check",
     "version:pin": "node scripts/pin-ds-version.mjs",
     "validate:cascade": "node scripts/lint-cascade-direction.mjs",
+    "tokens:css": "node scripts/build-css.mjs",
+    "validate:brands": "node scripts/build-css.mjs --check && node scripts/contrast-audit.mjs --fail --brand clementine && node scripts/contrast-audit.mjs --fail --brand noodle",
     "validate:theme-selectors": "node scripts/check-theme-nested-selectors.mjs",
     "validate:raw-sizes": "node scripts/check-raw-sizes.mjs",
     "validate:figma-parity": "node scripts/figma-parity.mjs --selftest",
@@ -36,7 +38,7 @@
     "validate:state-coverage": "node scripts/check-state-coverage.mjs",
     "lint:ds": "pnpm --filter @clementine-ds/eslint-plugin test",
     "validate:contract": "agentic-spec validate specs/",
-    "validate": "pnpm tokens:index && pnpm tokens:types:check && pnpm agentic:indexes && pnpm validate:contract && pnpm validate:cascade && pnpm validate:runtime-tokens && pnpm validate:theme-selectors && pnpm validate:raw-sizes && pnpm validate:figma-parity && pnpm spec-token-metadata:check && pnpm validate:freshness && pnpm validate:honesty && pnpm validate:links && pnpm validate:behaviors && pnpm validate:state-coverage && pnpm counts:check && pnpm docs:package:check && pnpm validate:no-em-dash",
+    "validate": "pnpm tokens:index && pnpm tokens:types:check && pnpm agentic:indexes && pnpm validate:contract && pnpm validate:cascade && pnpm validate:brands && pnpm validate:runtime-tokens && pnpm validate:theme-selectors && pnpm validate:raw-sizes && pnpm validate:figma-parity && pnpm spec-token-metadata:check && pnpm validate:freshness && pnpm validate:honesty && pnpm validate:links && pnpm validate:behaviors && pnpm validate:state-coverage && pnpm counts:check && pnpm docs:package:check && pnpm validate:no-em-dash",
     "contract": "pnpm validate && node scripts/parity-report.mjs --strict",
     "parity:dom": "node scripts/parity-dom.mjs",
     "parity:dom:states": "node scripts/parity-dom.mjs --state-strict",
@@ -47,6 +49,18 @@
       "name": "@clementine-ds/tokens. Primitives (CJS+ESM)",
       "path": "packages/tokens/dist/primitives.js",
       "limit": "10 KB",
+      "gzip": true
+    },
+    {
+      "name": "@clementine-ds/elements. All elements with Lit",
+      "path": "packages/elements/dist/index.js",
+      "limit": "15 KB",
+      "gzip": true
+    },
+    {
+      "name": "@clementine-ds/elements. One element (button) with Lit",
+      "path": "packages/elements/dist/button.js",
+      "limit": "8 KB",
       "gzip": true
     }
   ],

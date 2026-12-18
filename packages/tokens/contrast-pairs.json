@@ -270,11 +270,66 @@
       "fg": "focus.ring",
       "bg": "action.primary",
       "kind": "ui"
+    },
+    {
+      "fg": "nav.text",
+      "bg": "nav.surface",
+      "kind": "text"
+    },
+    {
+      "fg": "nav.text-muted",
+      "bg": "nav.surface",
+      "kind": "text"
+    },
+    {
+      "fg": "nav.text",
+      "bg": "nav.hover",
+      "kind": "text"
+    },
+    {
+      "fg": "nav.accent",
+      "bg": "nav.selected",
+      "kind": "text"
+    },
+    {
+      "fg": "text.primary",
+      "bg": "action.selected-subtle",
+      "kind": "text"
+    },
+    {
+      "fg": "text.primary",
+      "bg": "accent.brand-subtle",
+      "kind": "text"
+    },
+    {
+      "fg": "text.contrast.on-bright",
+      "bg": "accent.brand",
+      "kind": "text"
+    },
+    {
+      "fg": "focus.ring",
+      "bg": "nav.surface",
+      "kind": "ui"
+    },
+    {
+      "fg": "nav.text-muted",
+      "bg": "nav.hover",
+      "kind": "text"
+    },
+    {
+      "fg": "text.contrast.on-bright",
+      "bg": "accent.brand-hover",
+      "kind": "text"
+    },
+    {
+      "fg": "text.secondary",
+      "bg": "accent.brand-subtle",
+      "kind": "text"
     }
   ],
   "exempt": {
     "border.default|surface.elevated": "decorative divider. WCAG 1.4.11 exempts purely decorative borders (state is carried by border.strong / focus.ring)",
     "focus.ring|action.primary": "offset-mitigated. The focus spec uses a 2px ring with a 2px surface gap, so the ring contrasts against the page (focus.ring|surface.elevated), never directly on the fill",
-    "text.tertiary|surface.subtle": "uncommon pairing + large-AA. Muted text renders on white inputs (4.76:1 ✓); tertiary is supplementary/placeholder, and disabled text is WCAG-exempt"
+    "text.tertiary|surface.subtle": "uncommon pairing + large-AA. Muted text renders on white inputs (4.76:1 \u2713); tertiary is supplementary/placeholder, and disabled text is WCAG-exempt"
   }
 }

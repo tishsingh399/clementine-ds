@@ -1,0 +1,36 @@
+{
+  "$description": "Noodle: Clementine with a lime brand, a lighter page and a sidebar that follows the theme. Overrides semantic tokens only; anything not listed is Clementine's.",
+  "light": {
+    "accent.brand": "{palette.lime.9}",
+    "accent.brand-subtle": "{palette.lime.3}",
+    "action.selected-subtle": "{palette.lime.4}",
+    "action.selected-subtle-hover": "{palette.lime.5}",
+    "focus.ring": "{palette.lime.10}",
+    "border.focus": "{palette.lime.10}",
+    "surface.default": "{palette.neutral.1}",
+    "nav.surface": "{palette.neutral.3}",
+    "nav.border": "{palette.neutral.5}",
+    "nav.hover": "{palette.neutral.4}",
+    "nav.selected": "{palette.lime.4}",
+    "nav.accent": "{palette.lime.11}",
+    "accent.brand-hover": "{palette.lime.8}"
+  },
+  "dark": {
+    "accent.brand": "{palette-dark.lime.9}",
+    "accent.brand-subtle": "{palette-dark.lime.3}",
+    "action.selected-subtle": "{palette-dark.lime.4}",
+    "action.selected-subtle-hover": "{palette-dark.lime.5}",
+    "focus.ring": "{palette-dark.lime.9}",
+    "border.focus": "{palette-dark.lime.9}",
+    "surface.default": "{palette-dark.neutral.3}",
+    "surface.elevated": "{palette-dark.neutral.3}",
+    "surface.subtle": "{palette-dark.neutral.4}",
+    "surface.subtle-hover": "{palette-dark.neutral.5}",
+    "nav.surface": "{palette-dark.neutral.2}",
+    "nav.border": "{palette-dark.neutral.5}",
+    "nav.hover": "{palette-dark.neutral.4}",
+    "nav.selected": "{palette-dark.lime.4}",
+    "nav.accent": "{palette-dark.lime.9}",
+    "accent.brand-hover": "{palette-dark.lime.10}"
+  }
+}

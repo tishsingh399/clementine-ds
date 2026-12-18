@@ -2,7 +2,7 @@
 component: alert
 ds_version: clementine-ds@0.1.0 (2026-12-06 verified)
 status: AI-Ready
-last_verified: 2026-12-06
+last_verified: 2026-12-08
 verified_commit: fb2a984b
 verified_by: [contract, honesty, token-parity, runtime-tokens, painted-dom]
 
@@ -22,10 +22,12 @@ token_contract:
   - alert.bg.success
   - alert.bg.warning
   - alert.bg.error
+  - alert.bg.brand
   - alert.border.info
   - alert.border.success
   - alert.border.warning
   - alert.border.error
+  - alert.border.brand
   - alert.fg.title
   - alert.fg.body
   - alert.icon.info
@@ -44,6 +46,10 @@ checks:
   no_invented_styles: true
 
 sources:
+  web:
+    path: packages/elements/src/alert.ts
+    tag: cl-alert
+    underlying_library: lit
   react:
     path: packages/ui/src/components/Alert.tsx
     underlying_library: mantine

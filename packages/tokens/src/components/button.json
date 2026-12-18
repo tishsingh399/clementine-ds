@@ -10,6 +10,10 @@
       "default":     { "$value": "{action.destructive}",       "$type": "color" },
       "hover":       { "$value": "{action.destructive-hover}", "$type": "color" }
     },
+    "bg-brand": {
+      "default":     { "$value": "{accent.brand}",       "$type": "color" },
+      "hover":       { "$value": "{accent.brand-hover}", "$type": "color" }
+    },
     "bg-outline": {
       "default":     { "$value": "{surface.elevated}", "$type": "color" },
       "hover":       { "$value": "{surface.subtle}",   "$type": "color" }
@@ -18,6 +22,7 @@
       "on-filled":   { "$value": "{text.on-action}", "$type": "color" },
       "on-outline":  { "$value": "{text.primary}",   "$type": "color" },
       "on-subtle":   { "$value": "{text.primary}",   "$type": "color" },
+      "on-brand":    { "$value": "{text.contrast.on-bright}", "$type": "color" },
       "disabled":    { "$value": "{text.tertiary}",  "$type": "color" }
     },
     "border": {
@@ -26,6 +31,7 @@
       "focus":       { "$value": "{focus.ring}",        "$type": "color" }
     },
     "radius":        { "$value": "{radius.md}", "$type": "dimension" },
+    "radius-pill":   { "$value": "{radius.xl}", "$type": "dimension" },
     "height": {
       "sm":          { "$value": "32px", "$type": "dimension" },
       "md":          { "$value": "40px", "$type": "dimension" },

@@ -2,7 +2,7 @@
 component: button
 ds_version: clementine-ds@0.1.0 (2026-11-17 verified)
 status: AI-Ready
-last_verified: 2026-12-01
+last_verified: 2026-12-08
 verified_commit: 78fc74e8
 verified_by: [contract, honesty, token-parity, runtime-tokens, painted-dom]
 verified_gaps: 3
@@ -26,14 +26,18 @@ token_contract:
   - button.bg-destructive.hover
   - button.bg-outline.default
   - button.bg-outline.hover
+  - button.bg-brand.default
+  - button.bg-brand.hover
   - button.fg.on-filled
   - button.fg.on-outline
   - button.fg.on-subtle
+  - button.fg.on-brand
   - button.fg.disabled
   - button.border.default
   - button.border.hover
   - button.border.focus
   - button.radius
+  - button.radius-pill
   - button.height.sm
   - button.height.md
   - button.height.lg
@@ -48,6 +52,10 @@ checks:
   no_invented_styles: true
 
 sources:
+  web:
+    path: packages/elements/src/button.ts
+    tag: cl-button
+    underlying_library: lit
   react:
     path: packages/ui/src/components/Button.tsx
     underlying_library: mantine

@@ -21,6 +21,8 @@ import { fileURLToPath } from 'node:url';
 const root = join(dirname(fileURLToPath(import.meta.url)), '..');
 const componentsDir = join(root, 'packages/tokens/src/components');
 const runtimeDir = join(root, 'packages/ui/src');
+// The web components (Lit) read the same component tokens as --cl-* CSS variables.
+const elementsDir = join(root, 'packages/elements/src');
 
 // var form (button-fg-on-subtle) → { component, name: 'button.fg.on-subtle' }
 const byVar = new Map();
@@ -66,9 +68,10 @@ function* files(dir) {
 const violations = [];
 const noSpec = new Set();
 let checked = 0;
-for (const file of files(runtimeDir)) {
+const sources = [[runtimeDir, /--cds-([a-z0-9-]+)/g], [elementsDir, /--cl-([a-z0-9-]+)/g]];
+for (const [dir, pattern] of sources) for (const file of files(dir)) {
   readFileSync(file, 'utf8').split('\n').forEach((line, i) => {
-    for (const m of line.matchAll(/--cds-([a-z0-9-]+)/g)) {
+    for (const m of line.matchAll(pattern)) {
       const hit = byVar.get(m[1]);
       if (!hit) continue; // semantic var, or a template like --cds-button-height-${size}
       checked++;
