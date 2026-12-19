@@ -1,9 +1,9 @@
 ---
 component: kanban-board
-ds_version: clementine-ds@0.1.0 (2026-11-19 verified)
+ds_version: clementine-ds@0.1.0 (2026-12-19 verified)
 status: AI-Ready
-last_verified: 2026-11-19
-verified_commit: f35e1cbf
+last_verified: 2026-12-19
+verified_commit: 0326d3e1
 verified_by: [contract, honesty, token-parity, runtime-tokens, painted-dom]
 
 category: Component
