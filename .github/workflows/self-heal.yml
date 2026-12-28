@@ -100,6 +100,13 @@ jobs:
           skip package-docs    || pnpm docs:package
           git checkout -- apps/observatory/parity-report.json 2>/dev/null || true
 
+      - name: Check every spec for the report
+        # Before the heal commit: that commit moves HEAD, and verify-specs rejects
+        # a painted-DOM report made on any other commit.
+        if: always()
+        run: |
+          node scripts/verify-specs.mjs --dry-run ${DOM_REPORT:+--dom "$DOM_REPORT" --dom-commit "$DOM_COMMIT"} > /tmp/verify.txt 2>&1 || true
+
       - name: Anything to heal?
         id: diff
         run: |
@@ -153,8 +160,8 @@ jobs:
         run: |
           node scripts/parity-report.mjs > /tmp/parity.txt 2>&1 || true
           node scripts/check-spec-honesty.mjs > /tmp/honesty.txt 2>&1 || true
-          node scripts/verify-specs.mjs --dry-run ${DOM_REPORT:+--dom "$DOM_REPORT" --dom-commit "$DOM_COMMIT"} > /tmp/verify.txt 2>&1 || true
-          FAILING=$(grep -c 'not re-verified. ' /tmp/verify.txt || true)
+          # -F: as a regex the dot also matches the comma in the healthy "0 not re-verified, ".
+          FAILING=$(grep -cF 'not re-verified. ' /tmp/verify.txt || true)
           # The nightly health report, on every run, good nights included.
           {
             echo "## Nightly health"
