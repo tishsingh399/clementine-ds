@@ -128,6 +128,7 @@ jobs:
         env:
           GH_TOKEN: ${{ secrets.LOOP_TOKEN || github.token }}
           LOOP_TOKEN_PRESENT: ${{ secrets.LOOP_TOKEN != '' }}
+          RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
         run: |
           BRANCH="loop/heal-$(date -u +%Y%m%d-%H%M)"
           git config user.name  "clementine-loop"
@@ -137,9 +138,21 @@ jobs:
           git push origin "$BRANCH"
           gh label create self-heal --force --color F97316 \
             --description "Opened by the self-healing loop" >/dev/null 2>&1 || true
+          {
+            echo "**You don't need to do anything.** This merges itself once the checks pass."
+            echo ""
+            echo "The nightly job found files that no longer matched their source, so it regenerated them. Scripts made these changes; nobody edited them by hand."
+            echo ""
+            echo "**Files updated:**"
+            git diff --name-only HEAD~1 | sed 's/.*/- `&`/'
+            echo ""
+            echo "**Only step in if** a check fails or a change looks wrong. Closing this without merging opens a task to write down why, so the job stops repeating it."
+            echo ""
+            echo "[See the nightly run]($RUN_URL)"
+          } > /tmp/pr.md
           PR_URL=$(gh pr create --base main --head "$BRANCH" --label self-heal \
-            --title "loop: heal mechanical drift" \
-            --body "Opened automatically by the Self-heal workflow. The diff below is the output of deterministic fixers (tokens:index, tokens:types, agentic:indexes, counts, verify-specs). No hand-written changes. The independent Contract gates check must pass on this exact commit before auto-merge completes. Reject this PR (close without merging) and the Loop encode workflow will file an 'encode the rule' task.")
+            --title "Nightly auto-update: generated files refreshed, no action needed" \
+            --body-file /tmp/pr.md)
           # If LOOP_TOKEN authored the PR, normal pull_request checks run
           # natively. If the workflow token authored it, ask the independent
           # gate to inspect the branch because workflow-token PRs do not
@@ -157,6 +170,7 @@ jobs:
         if: always()
         env:
           GH_TOKEN: ${{ github.token }}
+          RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
         run: |
           node scripts/parity-report.mjs > /tmp/parity.txt 2>&1 || true
           node scripts/check-spec-honesty.mjs > /tmp/honesty.txt 2>&1 || true
@@ -172,17 +186,30 @@ jobs:
             echo '```'
           } >> "$GITHUB_STEP_SUMMARY"
           BELOW=$(grep -oE '[0-9]+ below' /tmp/parity.txt | grep -oE '^[0-9]+' || echo 0)
-          WARNS=$(grep -oE '[0-9]+ warning' /tmp/honesty.txt | grep -oE '^[0-9]+' || echo 0)
+          # Errors (✗) are the severe findings, warnings (⚠︎) the mild ones. Report both.
+          WARNS=$(grep -cE '^ *(✗|⚠︎) ' /tmp/honesty.txt || true)
           if [ "${BELOW:-0}" -gt 0 ] || [ "${WARNS:-0}" -gt 0 ] || [ "${FAILING:-0}" -gt 0 ]; then
-            TITLE="loop: judgment-class findings need a human or an agent"
+            TITLE="Action needed: components do not match their specs"
             {
-              echo "Found by the nightly loop. These are NOT auto-fixed by design."
+              echo "The nightly check found components that don't match their spec. It can't tell whether the code or the spec is wrong, so someone has to decide."
+              echo ""
+              echo "**What's wrong:**"
+              grep -hE '^ *(✗|⚠︎) ' /tmp/parity.txt /tmp/honesty.txt | sed -E 's/^ *(✗|⚠︎) */- /' || true
+              grep -F 'not re-verified. ' /tmp/verify.txt | sed 's/^ *not re-verified\. */- Failed its nightly check. /' || true
+              echo ""
+              echo "**How to fix it:** for each component named above, compare \`specs/<component>/index.md\` with its code in \`packages/ui/src/components\`, and correct whichever is wrong. Or give Claude Code the link to this issue and ask it to fix the findings."
+              echo ""
+              echo "Close this issue once it's fixed. If the problem is still there, the next nightly run will report it again."
+              echo ""
+              echo "<details><summary>Full check output</summary>"
               echo ""
               echo '```'
               cat /tmp/parity.txt
-              grep '⚠︎' /tmp/honesty.txt || true
-              grep -E 'verify-specs|not re-verified' /tmp/verify.txt || true
+              cat /tmp/verify.txt
               echo '```'
+              echo "</details>"
+              echo ""
+              echo "[See the nightly run]($RUN_URL)"
             } > /tmp/body.md
             EXISTING=$(gh issue list --state open --search "$TITLE in:title" --json number --jq '.[0].number')
             if [ -n "$EXISTING" ]; then
