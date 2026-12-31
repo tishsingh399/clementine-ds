@@ -1,9 +1,9 @@
 ---
 component: button
-ds_version: clementine-ds@0.1.0 (2026-11-17 verified)
+ds_version: clementine-ds@0.1.0 (2026-12-31 verified)
 status: AI-Ready
-last_verified: 2026-12-01
-verified_commit: 78fc74e8
+last_verified: 2026-12-31
+verified_commit: 2e289da9
 verified_by: [contract, honesty, token-parity, runtime-tokens, painted-dom]
 verified_gaps: 3
 
